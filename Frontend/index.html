@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Академический КУБ</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">
+          <img src="assets/tisbi_logo.webp" alt="Логотип колледжа ТИСБИ">
+        </div>
+        <div class="brand-text">
+          <strong>Академический КУБ</strong>
+          <small>КОЛЛЕДЖ ТИСБИ · КАЗАНЬ</small>
+        </div>
+      </div>
+      <div class="top-status"><span class="status-dot"></span><span id="systemStatus">Система готова</span></div>
+      <button class="tools-launcher" id="campusToolsOpen" type="button">
+        <span class="tools-launcher-icon" aria-hidden="true">▦</span>
+        <span>Календарь и кабинеты</span>
+      </button>
+      <div class="mode-switch" aria-label="Режим обработки">
+        <button class="active" data-mode="mock">Имитация ИИ</button>
+        <button data-mode="manual">Ручной режим</button>
+        <button data-mode="replay">Demo Replay</button>
+        <button data-mode="server" title="Включится после подключения backend" disabled>Сервер</button>
+      </div>
+    </header>
+
+    <section class="workspace">
+      <aside class="left-panel">
+        <h2 class="panel-title">Новая задача</h2>
+        <select class="role-select" id="roleSelect" aria-label="Роль">
+          <option value="student">Студент</option>
+          <option value="teacher">Преподаватель</option>
+          <option value="curator">Куратор</option>
+          <option value="council">Студсовет</option>
+        </select>
+        <div class="field-grid">
+          <label class="field">
+            <span>Группа</span>
+            <input id="groupInput" type="text" placeholder="Например, ИС-21">
+          </label>
+          <label class="field">
+            <span>Предмет</span>
+            <input id="subjectInput" type="text" placeholder="Например, информатика">
+          </label>
+          <label class="field field-wide">
+            <span>Срок или дата</span>
+            <input id="deadlineInput" type="text" placeholder="Например, до конца месяца">
+          </label>
+        </div>
+        <label class="field">
+          <span>Что нужно сделать?</span>
+          <textarea class="task-box" id="taskInput" placeholder="Опишите задачу...">Проверить план закрытия долгов и пропусков и подготовить результат для консультации.</textarea>
+        </label>
+        <label class="field">
+          <span>Дополнительные данные</span>
+          <textarea class="context-box" id="contextInput" placeholder="Черновик, список долгов, пожелания, ограничения или другая информация"></textarea>
+        </label>
+        <p class="mode-hint" id="modeHint">Демо-режим: покажем пример работы агентов. Ответ не генерируется настоящей нейросетью.</p>
+        <button class="run-button" id="runButton">Запустить имитацию</button>
+
+        <div class="presets">
+          <h2 class="panel-title presets-title">Быстрые сценарии</h2>
+          <button class="preset" data-prompt="Составить план закрытия долгов и пропусков на ближайшие две недели.">
+            <span class="preset-icon">01</span>
+            <span>План закрытия долгов и пропусков</span>
+          </button>
+          <button class="preset" data-prompt="Проверить черновик пояснительной записки и подготовить тест к теме проекта.">
+            <span class="preset-icon">02</span>
+            <span>Проверка работы и тест к теме</span>
+          </button>
+          <button class="preset" data-prompt="Составить план мероприятия без накладок на учебное расписание.">
+            <span class="preset-icon">03</span>
+            <span>План мероприятия</span>
+          </button>
+          <button class="preset" data-prompt="Подготовить план консультации и пересдачи с учётом правил колледжа.">
+            <span class="preset-icon">04</span>
+            <span>Консультация и пересдача</span>
+          </button>
+        </div>
+        <section class="college-card" aria-label="Цифровой офис колледжа ТИСБИ">
+          <div class="college-card-heading">
+            <span class="college-card-icon">Т</span>
+            <div>
+              <strong>Цифровой офис ТИСБИ</strong>
+              <small>Помощник учебного сообщества</small>
+            </div>
+          </div>
+          <div class="college-tags">
+            <span>Учёба</span>
+            <span>Расписание</span>
+            <span>Студсовет</span>
+          </div>
+          <div class="college-stats">
+            <div><strong>05</strong><small>агентов</small></div>
+            <div><strong>05</strong><small>зон офиса</small></div>
+            <div><strong>04</strong><small>сценария</small></div>
+          </div>
+        </section>
+      </aside>
+
+      <section class="scene" aria-label="Трёхмерная сцена офиса">
+        <div class="scene-label">
+          <span class="status-dot"></span>
+          <span>Учебный офис ТИСБИ · 5 зон</span>
+          <span class="scene-live-badge" id="sceneAnimationStatus">Загрузка анимации</span>
+        </div>
+        <model-viewer
+          id="officeViewer"
+          src="assets/Academic_KUB_V9_LIVE_OFFICE/office_demo.glb"
+          alt="Трёхмерная модель учебного офиса ТИСБИ"
+          aria-label="Трёхмерная модель учебного офиса ТИСБИ"
+          camera-controls
+          interaction-prompt="none"
+          touch-action="pan-y"
+          autoplay
+          animation-name="Office_Day_64s"
+          interpolation-decay="200"
+          exposure="1"
+          shadow-intensity=".35"
+          environment-image="neutral"
+          camera-orbit="35deg 67deg auto"
+          field-of-view="35deg"
+          ar-status="not-presenting"
+        >
+          <div slot="progress-bar"></div>
+        </model-viewer>
+
+        <svg class="trajectory-overlay" id="trajectoryOverlay" aria-hidden="true">
+          <defs>
+            <radialGradient id="trajectoryFloorGradient">
+              <stop offset="0" stop-color="#57d8ff" stop-opacity=".42"></stop>
+              <stop offset=".62" stop-color="#43bbf4" stop-opacity=".24"></stop>
+              <stop offset="1" stop-color="#43bbf4" stop-opacity="0"></stop>
+            </radialGradient>
+            <marker id="trajectoryArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 0 L 10 5 L 0 10 z"></path>
+            </marker>
+          </defs>
+          <polygon class="trajectory-glow" id="trajectoryGlow"></polygon>
+          <polygon class="trajectory-outline" id="trajectoryOutline"></polygon>
+          <path class="trajectory-shadow" id="trajectoryShadow"></path>
+          <path class="trajectory-line" id="trajectoryPath"></path>
+          <circle class="trajectory-destination" id="trajectoryDestination" r="5"></circle>
+        </svg>
+
+        <div class="camera-tools" aria-label="Камера">
+          <button data-camera="35deg 67deg auto" data-label="Весь офис">Весь офис</button>
+          <button data-camera="5deg 70deg auto" data-label="Переговорная">Переговорная</button>
+          <button data-camera="60deg 62deg auto" data-label="Учебный блок">Учебный блок</button>
+          <button class="camera-follow-toggle active" id="cameraFollowToggle" type="button" aria-pressed="true">Следовать за активным агентом</button>
+        </div>
+
+        <div class="agent-badge hidden" id="agentBadge">
+          <i></i>
+          <span id="badgeText">Координатор принимает задачу</span>
+        </div>
+
+        <div class="player">
+          <button class="play-button" id="playButton" aria-label="Запустить">▶</button>
+          <div class="progress-wrap">
+            <div class="progress-label"><span id="stepCounter">Шаг 1 из 5</span><span id="stepName">Координатор</span></div>
+            <div class="progress-track"><span id="progressBar"></span></div>
+          </div>
+          <button class="speed-button" id="speedButton">1×</button>
+        </div>
+      </section>
+
+      <aside class="right-panel">
+        <div class="tabs">
+          <button class="tab active" data-tab="timeline">Журнал шагов</button>
+          <button class="tab" data-tab="result">Готовый результат</button>
+        </div>
+
+        <div class="tab-content active" id="timeline">
+          <div class="timeline" id="timelineSteps">
+            <p class="empty-state">Заполните задачу и нажмите «Запустить имитацию» или выберите ручной режим.</p>
+          </div>
+        </div>
+
+        <div class="tab-content" id="result">
+          <div class="result">
+            <div class="result-card">
+              <div class="result-heading">
+                <h3 id="resultTitle">Результат появится здесь</h3>
+                <span class="result-label" id="resultLabel">Ожидание</span>
+              </div>
+              <p class="result-note" id="resultNote">Сначала заполните задачу и запустите демо-агентов или выберите ручной режим.</p>
+              <pre class="result-text" id="resultText"></pre>
+              <label class="field manual-result-field" id="manualResultField" hidden>
+                <span>Ваш результат / заметки</span>
+                <textarea class="manual-result-input" id="manualResultInput" placeholder="Заполните итог вручную. Этот текст можно скопировать или скачать."></textarea>
+              </label>
+              <div class="result-actions">
+                <button id="copyButton">Копировать</button>
+                <button class="primary" id="downloadButton">Скачать .md</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="campus-modal" id="campusModal" hidden>
+      <section class="campus-window" role="dialog" aria-modal="true" aria-labelledby="campusWindowTitle">
+        <header class="campus-window-header">
+          <div class="campus-window-brand">
+            <span class="campus-window-icon" aria-hidden="true">Т</span>
+            <div>
+              <p>КОЛЛЕДЖ ТИСБИ · КАЗАНЬ</p>
+              <h2 id="campusWindowTitle">Календарь и кабинеты</h2>
+            </div>
+          </div>
+          <button class="window-close" id="campusToolsClose" type="button" aria-label="Закрыть окно">×</button>
+        </header>
+
+        <div class="campus-demo-note">
+          <strong>Демо-данные</strong>
+          <span>События, занятость аудиторий и бронирования пока примерные и хранятся только в этой вкладке.</span>
+        </div>
+
+        <div class="campus-window-tabs" role="tablist" aria-label="Инструменты колледжа">
+          <button class="campus-window-tab active" id="calendarTabButton" type="button" data-window-tab="calendar" role="tab" aria-selected="true">Календарь событий</button>
+          <button class="campus-window-tab" id="roomsTabButton" type="button" data-window-tab="rooms" role="tab" aria-selected="false">Свободные кабинеты</button>
+        </div>
+
+        <section class="campus-window-content active" id="calendarPanel" role="tabpanel" aria-labelledby="calendarTabButton">
+          <div class="calendar-toolbar">
+            <div class="month-controls">
+              <button class="month-arrow" id="calendarPrevious" type="button" aria-label="Предыдущий месяц">‹</button>
+              <h3 id="calendarMonthLabel"></h3>
+              <button class="month-arrow" id="calendarNext" type="button" aria-label="Следующий месяц">›</button>
+              <button class="today-button" id="calendarToday" type="button">Сегодня</button>
+            </div>
+            <label class="calendar-filter-label">
+              <span>Показать</span>
+              <select id="calendarFilter">
+                <option value="all">Все события</option>
+                <option value="council">Студсовет</option>
+                <option value="students">Для студентов</option>
+                <option value="holiday">Праздничные дни</option>
+                <option value="college">События колледжа</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="calendar-layout">
+            <div class="calendar-main">
+              <div class="calendar-weekdays" aria-hidden="true">
+                <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+              </div>
+              <div class="calendar-grid" id="calendarGrid" aria-label="Календарь месяца"></div>
+              <div class="calendar-legend">
+                <span><i class="legend-dot council"></i>Студсовет</span>
+                <span><i class="legend-dot student"></i>Студенческое</span>
+                <span><i class="legend-dot holiday"></i>Праздник</span>
+                <span><i class="legend-dot free"></i>Свободно в демо</span>
+              </div>
+            </div>
+
+            <aside class="calendar-day-panel">
+              <p class="calendar-panel-kicker">ВЫБРАННАЯ ДАТА</p>
+              <h3 id="calendarSelectedDate">Выберите день</h3>
+              <div id="calendarDayEvents" class="calendar-day-events"></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="campus-window-content" id="roomsPanel" role="tabpanel" aria-labelledby="roomsTabButton" hidden>
+          <div class="rooms-toolbar">
+            <div>
+              <h3>Занятость учебных помещений</h3>
+              <p>Выберите дату, чтобы посмотреть демонстрационные свободные слоты.</p>
+            </div>
+            <label class="room-date-label">
+              <span>Дата</span>
+              <input id="roomDateInput" type="date">
+            </label>
+          </div>
+          <div class="rooms-summary" id="roomsSummary"></div>
+          <div class="rooms-grid" id="roomsGrid"></div>
+          <p class="rooms-footnote">Нажатие на свободное время создаёт временную демо-бронь в открытой вкладке. Нажмите «Моя бронь» повторно, чтобы снять её. Для реального бронирования потребуется сервер.</p>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
