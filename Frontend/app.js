@@ -76,6 +76,7 @@ let currentTitle = "";
 
 const viewer = document.querySelector("#officeViewer");
 const sceneAnimationStatus = document.querySelector("#sceneAnimationStatus");
+const lightingDebugToggle = document.querySelector("#lightingDebugToggle");
 const badge = document.querySelector("#agentBadge");
 const badgeText = document.querySelector("#badgeText");
 const progressBar = document.querySelector("#progressBar");
@@ -100,6 +101,57 @@ const resultText = document.querySelector("#resultText");
 const manualResultField = document.querySelector("#manualResultField");
 const manualResultInput = document.querySelector("#manualResultInput");
 
+let lightingMode = "auto";
+
+function getNightLevel(date) {
+  const minutes = date.getHours() * 60 + date.getMinutes();
+  const duskStart = 18 * 60;
+  const nightStart = 21 * 60;
+  const dawnStart = 5 * 60;
+  const sunriseEnd = 7 * 60;
+
+  if (minutes >= duskStart && minutes < nightStart) {
+    return (minutes - duskStart) / (nightStart - duskStart);
+  }
+  if (minutes >= nightStart || minutes < dawnStart) return 1;
+  if (minutes < sunriseEnd) {
+    return 1 - (minutes - dawnStart) / (sunriseEnd - dawnStart);
+  }
+  return 0;
+}
+
+function updateOfficeLighting() {
+  const nightLevel = lightingMode === "night"
+    ? 1
+    : lightingMode === "day"
+      ? 0
+      : getNightLevel(new Date());
+  scene.classList.toggle("is-night", nightLevel >= 0.5);
+  viewer.style.filter = `brightness(${1 - nightLevel * 0.42}) saturate(${1 - nightLevel * 0.18})`;
+
+  const modeLabel = lightingMode === "auto"
+    ? "авто"
+    : lightingMode === "night"
+      ? "ночь"
+      : "день";
+  lightingDebugToggle.textContent = `DEBUG · Свет: ${modeLabel}`;
+  lightingDebugToggle.setAttribute("aria-pressed", String(lightingMode !== "auto"));
+}
+
+lightingDebugToggle.addEventListener("click", () => {
+  lightingMode = lightingMode === "auto"
+    ? "night"
+    : lightingMode === "night"
+      ? "day"
+      : "auto";
+  updateOfficeLighting();
+});
+updateOfficeLighting();
+window.setInterval(updateOfficeLighting, 60_000);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) updateOfficeLighting();
+});
+
 function initializeOfficeAnimation() {
   const animations = viewer.availableAnimations || [];
   if (!animations.length) {
@@ -107,15 +159,17 @@ function initializeOfficeAnimation() {
     return;
   }
 
-  const animationName = animations.includes("Office_Day_64s") ? "Office_Day_64s" : animations[0];
+  const animationName = animations.includes("Office_Day_V12_130s")
+    ? "Office_Day_V12_130s"
+    : animations[0];
   viewer.animationName = animationName;
   viewer.timeScale = speed;
   viewer.play();
   animationAvailable = true;
   sceneAnimationPlaying = true;
   playButton.textContent = "Ⅱ";
-  sceneAnimationStatus.textContent = animationName === "Office_Day_64s"
-    ? "Живая сцена · 64 сек"
+  sceneAnimationStatus.textContent = animationName === "Office_Day_V12_130s"
+    ? "Живая сцена · 130 сек"
     : "Анимация запущена";
 }
 
@@ -652,7 +706,7 @@ function startPlayback(scenario, restartAnimation = false) {
     viewer.timeScale = speed;
     viewer.play();
     sceneAnimationPlaying = true;
-    sceneAnimationStatus.textContent = "Живая сцена · 64 сек";
+    sceneAnimationStatus.textContent = "Живая сцена · 130 сек";
   }
   playing = true;
   playButton.textContent = "Ⅱ";
@@ -687,7 +741,7 @@ playButton.addEventListener("click", () => {
     viewer.timeScale = speed;
     viewer.play();
     sceneAnimationPlaying = true;
-    sceneAnimationStatus.textContent = "Живая сцена · 64 сек";
+    sceneAnimationStatus.textContent = "Живая сцена · 130 сек";
     playButton.textContent = "Ⅱ";
     systemStatus.textContent = "Демо-анимация офиса";
   } else {

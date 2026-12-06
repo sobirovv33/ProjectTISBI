@@ -100,7 +100,7 @@
           </div>
           <div class="college-stats">
             <div><strong>05</strong><small>агентов</small></div>
-            <div><strong>05</strong><small>зон офиса</small></div>
+            <div><strong>07</strong><small>зон офиса</small></div>
             <div><strong>04</strong><small>сценария</small></div>
           </div>
         </section>
@@ -109,19 +109,19 @@
       <section class="scene" aria-label="Трёхмерная сцена офиса">
         <div class="scene-label">
           <span class="status-dot"></span>
-          <span>Учебный офис ТИСБИ · 5 зон</span>
+          <span>Учебный офис ТИСБИ · 7 зон</span>
           <span class="scene-live-badge" id="sceneAnimationStatus">Загрузка анимации</span>
         </div>
         <model-viewer
           id="officeViewer"
-          src="assets/Academic_KUB_V9_LIVE_OFFICE/office_demo.glb"
+          src="assets/Academic_KUB_V15/office_demo.glb"
           alt="Трёхмерная модель учебного офиса ТИСБИ"
           aria-label="Трёхмерная модель учебного офиса ТИСБИ"
           camera-controls
           interaction-prompt="none"
           touch-action="pan-y"
           autoplay
-          animation-name="Office_Day_64s"
+          animation-name="Office_Day_V12_130s"
           interpolation-decay="200"
           exposure="1"
           shadow-intensity=".35"
@@ -156,6 +156,7 @@
           <button data-camera="5deg 70deg auto" data-label="Переговорная">Переговорная</button>
           <button data-camera="60deg 62deg auto" data-label="Учебный блок">Учебный блок</button>
           <button class="camera-follow-toggle active" id="cameraFollowToggle" type="button" aria-pressed="true">Следовать за активным агентом</button>
+          <button class="lighting-debug-toggle" id="lightingDebugToggle" type="button" aria-pressed="false" title="Временный переключатель для проверки освещения">DEBUG · Свет: авто</button>
         </div>
 
         <div class="agent-badge hidden" id="agentBadge">

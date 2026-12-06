@@ -392,6 +392,7 @@
         linear-gradient(90deg, rgba(220,230,234,.55) 1px, transparent 1px),
         #f0f7fc;
       background-size: 24px 24px;
+      transition: background-color 3s ease;
     }
 
     model-viewer {
@@ -399,6 +400,19 @@
       height: 100%;
       --poster-color: transparent;
       --progress-bar-color: var(--blue);
+      transition: filter 3s ease;
+    }
+
+    .scene.is-night {
+      background:
+        linear-gradient(rgba(147,171,193,.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(147,171,193,.12) 1px, transparent 1px),
+        #182b3d;
+      background-size: 24px 24px;
+    }
+
+    .scene.is-night model-viewer {
+      filter: brightness(.58) saturate(.82);
     }
 
     .trajectory-anchor {
@@ -520,6 +534,17 @@
       background: #e8f4ff;
       color: #236da9;
       font-weight: 700;
+    }
+
+    .camera-tools button.lighting-debug-toggle {
+      border-style: dashed;
+      border-color: #d49a50;
+      color: #8c5a18;
+      font-weight: 700;
+    }
+
+    .camera-tools button.lighting-debug-toggle[aria-pressed="true"] {
+      background: #fff3dc;
     }
 
     .agent-badge {
