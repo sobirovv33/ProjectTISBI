@@ -1,0 +1,45 @@
+{
+  "office_runtime.glb": {
+    "triangles": 83566,
+    "mesh_nodes": 991,
+    "clips": 35,
+    "animation_channels_and_original_binary_preserved": true
+  },
+  "office_demo.glb": {
+    "triangles": 83566,
+    "mesh_nodes": 991,
+    "clips": 1,
+    "animation_channels_and_original_binary_preserved": true
+  },
+  "office_closed.glb": {
+    "triangles": 83818,
+    "mesh_nodes": 1012,
+    "clips": 1,
+    "animation_channels_and_original_binary_preserved": true
+  },
+  "characters/Coordinator.glb": {
+    "clips": 7,
+    "mesh_nodes": 52,
+    "bytes": 153828
+  },
+  "characters/Curator.glb": {
+    "clips": 7,
+    "mesh_nodes": 53,
+    "bytes": 143264
+  },
+  "characters/Methodist.glb": {
+    "clips": 7,
+    "mesh_nodes": 58,
+    "bytes": 160640
+  },
+  "characters/Planner.glb": {
+    "clips": 7,
+    "mesh_nodes": 54,
+    "bytes": 141464
+  },
+  "characters/Reviewer.glb": {
+    "clips": 7,
+    "mesh_nodes": 58,
+    "bytes": 168488
+  }
+}

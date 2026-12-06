@@ -1,0 +1,114 @@
+{
+  "office_demo.glb": {
+    "triangles": 92515,
+    "mesh_nodes": 1027,
+    "clips": 1,
+    "bounds": [
+      [
+        -9.6,
+        -0.5,
+        -6.2
+      ],
+      [
+        9.6,
+        3.55,
+        6.24
+      ]
+    ],
+    "roof_present": false,
+    "waypoints": [
+      "WP_StairTop",
+      "WP_StairBottom",
+      "WP_MeetingRoom",
+      "WP_CuratorRoom",
+      "WP_ScheduleRoom",
+      "WP_MethodRoom",
+      "WP_Reception",
+      "WP_Toilet",
+      "WP_ToiletDoor",
+      "WP_Kitchen"
+    ],
+    "original_animation_channels_and_binary_unchanged": true
+  },
+  "office_runtime.glb": {
+    "triangles": 92515,
+    "mesh_nodes": 1027,
+    "clips": 35,
+    "bounds": [
+      [
+        -9.6,
+        -0.5,
+        -6.2
+      ],
+      [
+        9.6,
+        3.55,
+        6.24
+      ]
+    ],
+    "roof_present": false,
+    "waypoints": [
+      "WP_StairTop",
+      "WP_StairBottom",
+      "WP_MeetingRoom",
+      "WP_CuratorRoom",
+      "WP_ScheduleRoom",
+      "WP_MethodRoom",
+      "WP_Reception",
+      "WP_Toilet",
+      "WP_ToiletDoor",
+      "WP_Kitchen"
+    ],
+    "original_animation_channels_and_binary_unchanged": true
+  },
+  "office_closed.glb": {
+    "triangles": 92767,
+    "mesh_nodes": 1048,
+    "clips": 1,
+    "bounds": [
+      [
+        -9.6,
+        -0.5,
+        -6.2
+      ],
+      [
+        9.6,
+        4.04,
+        6.32
+      ]
+    ],
+    "roof_present": true,
+    "waypoints": [
+      "WP_StairTop",
+      "WP_StairBottom",
+      "WP_MeetingRoom",
+      "WP_CuratorRoom",
+      "WP_ScheduleRoom",
+      "WP_MethodRoom",
+      "WP_Reception",
+      "WP_Toilet",
+      "WP_ToiletDoor",
+      "WP_Kitchen"
+    ],
+    "original_animation_channels_and_binary_unchanged": true
+  },
+  "roof.glb": {
+    "triangles": 252,
+    "mesh_nodes": 21,
+    "clips": 0,
+    "bounds": [
+      [
+        -9.59,
+        2.595,
+        -6.0
+      ],
+      [
+        9.59,
+        4.04,
+        6.32
+      ]
+    ],
+    "roof_present": true,
+    "waypoints": []
+  }
+}
