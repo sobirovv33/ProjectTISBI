@@ -35,10 +35,8 @@
         <span class="theme-toggle-icon" aria-hidden="true">☾</span>
       </button>
       <div class="mode-switch" aria-label="Режим обработки">
-        <button class="active" data-mode="mock">Имитация ИИ</button>
+        <button class="active" data-mode="mock">Сценарий</button>
         <button data-mode="manual">Ручной режим</button>
-        <button data-mode="replay">Demo Replay</button>
-        <button data-mode="server" title="Включится после подключения backend" disabled>Сервер</button>
       </div>
     </header>
 
@@ -73,8 +71,8 @@
           <span>Дополнительные данные</span>
           <textarea class="context-box" id="contextInput" placeholder="Черновик, список долгов, пожелания, ограничения или другая информация"></textarea>
         </label>
-        <p class="mode-hint" id="modeHint">Демо-режим: покажем пример работы агентов. Ответ не генерируется настоящей нейросетью.</p>
-        <button class="run-button" id="runButton">Запустить имитацию</button>
+        <p class="mode-hint" id="modeHint">Локальный сценарий показывает пример работы агентов и не использует ИИ-сервис.</p>
+        <button class="run-button" id="runButton">Запустить сценарий</button>
 
         <div class="presets">
           <h2 class="panel-title presets-title">Быстрые сценарии</h2>
@@ -110,7 +108,7 @@
           </div>
           <div class="college-stats">
             <div><strong>13</strong><small>агентов</small></div>
-            <div><strong>14</strong><small>кабинетов</small></div>
+            <div><strong>11</strong><small>кабинетов</small></div>
             <div><strong>04</strong><small>сценария</small></div>
           </div>
         </section>
@@ -119,7 +117,7 @@
       <section class="scene" aria-label="Трёхмерная сцена учебного корпуса">
         <div class="scene-label">
           <span class="status-dot"></span>
-          <span>Учебный корпус ТИСБИ · 14 кабинетов</span>
+          <span>Учебный корпус ТИСБИ</span>
           <span class="scene-live-badge" id="sceneAnimationStatus">Загрузка модели</span>
         </div>
         <canvas
@@ -148,11 +146,8 @@
         </svg>
 
         <div class="camera-tools" aria-label="Камера">
-          <button data-camera="35deg 67deg auto" data-label="Весь корпус">Весь корпус</button>
-          <button data-camera="5deg 70deg auto" data-label="Кабинеты 101-105">Кабинеты 101-105</button>
-          <button data-camera="60deg 62deg auto" data-label="Кабинеты 106-112">Кабинеты 106-112</button>
+          <button data-camera="35deg 67deg auto">Весь корпус</button>
           <button class="camera-follow-toggle" id="cameraFollowToggle" type="button" aria-pressed="false">Следовать за активным агентом</button>
-          <button class="lighting-debug-toggle" id="lightingDebugToggle" type="button" aria-pressed="false" title="Временный переключатель для проверки освещения">DEBUG · Свет: авто</button>
         </div>
 
         <div class="agent-badge hidden" id="agentBadge">
@@ -178,7 +173,7 @@
 
         <div class="tab-content active" id="timeline">
           <div class="timeline" id="timelineSteps">
-            <p class="empty-state">Заполните задачу и нажмите «Запустить имитацию» или выберите ручной режим.</p>
+            <p class="empty-state">Заполните задачу и запустите сценарий или выберите ручной режим.</p>
           </div>
         </div>
 
@@ -189,7 +184,7 @@
                 <h3 id="resultTitle">Результат появится здесь</h3>
                 <span class="result-label" id="resultLabel">Ожидание</span>
               </div>
-              <p class="result-note" id="resultNote">Сначала заполните задачу и запустите демо-агентов или выберите ручной режим.</p>
+              <p class="result-note" id="resultNote">Сначала заполните задачу и запустите сценарий или выберите ручной режим.</p>
               <pre class="result-text" id="resultText"></pre>
               <label class="field manual-result-field" id="manualResultField" hidden>
                 <span>Ваш результат / заметки</span>
@@ -218,10 +213,7 @@
           <button class="window-close" id="campusToolsClose" type="button" aria-label="Закрыть окно">×</button>
         </header>
 
-        <div class="campus-demo-note">
-          <strong>Демо-данные</strong>
-          <span>События, занятость аудиторий и бронирования пока примерные и хранятся только в этой вкладке.</span>
-        </div>
+        <p class="campus-info-note">События и занятость показаны для примера. Личная отметка не подтверждает бронирование.</p>
 
         <div class="campus-window-tabs" role="tablist" aria-label="Инструменты колледжа">
           <button class="campus-window-tab active" id="calendarTabButton" type="button" data-window-tab="calendar" role="tab" aria-selected="true">Календарь событий</button>
@@ -258,7 +250,7 @@
                 <span><i class="legend-dot council"></i>Студсовет</span>
                 <span><i class="legend-dot student"></i>Студенческое</span>
                 <span><i class="legend-dot holiday"></i>Праздник</span>
-                <span><i class="legend-dot free"></i>Свободно в демо</span>
+                <span><i class="legend-dot free"></i>Свободно</span>
               </div>
             </div>
 
@@ -274,7 +266,7 @@
           <div class="rooms-toolbar">
             <div>
               <h3>Занятость учебных помещений</h3>
-              <p>Выберите дату, чтобы посмотреть демонстрационные свободные слоты.</p>
+              <p>Выберите дату, чтобы посмотреть свободные интервалы.</p>
             </div>
             <label class="room-date-label">
               <span>Дата</span>
@@ -283,7 +275,7 @@
           </div>
           <div class="rooms-summary" id="roomsSummary"></div>
           <div class="rooms-grid" id="roomsGrid"></div>
-          <p class="rooms-footnote">Нажатие на свободное время создаёт временную демо-бронь в открытой вкладке. Нажмите «Моя бронь» повторно, чтобы снять её. Для реального бронирования потребуется сервер.</p>
+          <p class="rooms-footnote">Нажмите свободный интервал, чтобы поставить или снять личную отметку. Она не является подтверждением бронирования.</p>
         </section>
       </section>
     </div>

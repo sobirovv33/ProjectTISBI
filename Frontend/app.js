@@ -1,8 +1,5 @@
 import { OfficeScene } from "./office-scene.js";
 
-// Set the backend origin when /api/tasks is ready; this enables the server mode.
-const API_BASE_URL = "";
-
 const agents = [];
 const scenarioAgentRoutes = {
   debts: ["Coordinator", "TeamLeaders", "Science", "Volunteer", "Coordinator"],
@@ -15,20 +12,12 @@ const stepActions = ["Talk", "Think", "Work", "Listen", "Talk"];
 
 const modeCopy = {
   mock: {
-    hint: "Демо-режим: покажем пример работы агентов. Ответ не генерируется настоящей нейросетью.",
-    button: "Запустить имитацию"
+    hint: "Локальный сценарий показывает пример работы агентов и не использует ИИ-сервис.",
+    button: "Запустить сценарий"
   },
   manual: {
     hint: "Ручной режим: заполните данные, сформируйте черновик и внесите итог самостоятельно. Агенты не запускаются.",
     button: "Подготовить ручной черновик"
-  },
-  replay: {
-    hint: "Оффлайн-демо: локальный пример формируется без сервера и нейросети. Введённая задача попадёт в отчёт.",
-    button: "Воспроизвести демо"
-  },
-  server: {
-    hint: "Задача и введённые данные отправляются на серверный обработчик.",
-    button: "Отправить на сервер"
   }
 };
 
@@ -46,7 +35,6 @@ let currentTitle = "";
 const viewer = document.querySelector("#officeViewer");
 const officeScene = new OfficeScene(viewer);
 const sceneAnimationStatus = document.querySelector("#sceneAnimationStatus");
-const lightingDebugToggle = document.querySelector("#lightingDebugToggle");
 const badge = document.querySelector("#agentBadge");
 const badgeText = document.querySelector("#badgeText");
 const progressBar = document.querySelector("#progressBar");
@@ -72,8 +60,6 @@ const resultText = document.querySelector("#resultText");
 const manualResultField = document.querySelector("#manualResultField");
 const manualResultInput = document.querySelector("#manualResultInput");
 runButton.disabled = true;
-
-let lightingMode = "auto";
 
 function setTheme(theme) {
   const isDark = theme === "dark";
@@ -108,31 +94,11 @@ function getNightLevel(date) {
 }
 
 function updateOfficeLighting() {
-  const nightLevel = lightingMode === "night"
-    ? 1
-    : lightingMode === "day"
-      ? 0
-      : getNightLevel(new Date());
+  const nightLevel = getNightLevel(new Date());
   scene.classList.toggle("is-night", nightLevel >= 0.5);
   viewer.style.filter = `brightness(${1 - nightLevel * 0.42}) saturate(${1 - nightLevel * 0.18})`;
-
-  const modeLabel = lightingMode === "auto"
-    ? "авто"
-    : lightingMode === "night"
-      ? "ночь"
-      : "день";
-  lightingDebugToggle.textContent = `DEBUG · Свет: ${modeLabel}`;
-  lightingDebugToggle.setAttribute("aria-pressed", String(lightingMode !== "auto"));
 }
 
-lightingDebugToggle.addEventListener("click", () => {
-  lightingMode = lightingMode === "auto"
-    ? "night"
-    : lightingMode === "night"
-      ? "day"
-      : "auto";
-  updateOfficeLighting();
-});
 updateOfficeLighting();
 window.setInterval(updateOfficeLighting, 60_000);
 document.addEventListener("visibilitychange", () => {
@@ -183,7 +149,6 @@ function setMode(mode) {
   clearActiveTrajectory();
   currentMode = mode;
   runButton.disabled = mode !== "manual" && agents.length === 0;
-  document.querySelector('[data-mode="server"]').disabled = !API_BASE_URL;
   document.querySelectorAll(".mode-switch button").forEach(button => {
     button.classList.toggle("active", button.dataset.mode === mode);
   });
@@ -195,7 +160,7 @@ function setMode(mode) {
     badge.classList.add("hidden");
     systemStatus.textContent = "Ручной режим";
   } else {
-    systemStatus.textContent = mode === "replay" ? "Demo Replay готов" : "Демо-агенты готовы";
+    systemStatus.textContent = "Сценарий готов";
   }
 }
 
@@ -208,7 +173,7 @@ function identifyScenario(prompt) {
   return "general";
 }
 
-function makeScenario(payload, replay) {
+function makeScenario(payload) {
   const kind = identifyScenario(payload.prompt);
   const groupLine = payload.group ? `Группа: ${payload.group}` : "Группа: не указана";
   const subjectLine = payload.subject ? `Предмет: ${payload.subject}` : "Предмет: не указан";
@@ -298,7 +263,7 @@ function makeScenario(payload, replay) {
   const markdown = [
     `# ${scenario.title}`,
     "",
-    "> Демонстрационная имитация. Это не ответ нейросети и не проверка базы знаний колледжа.",
+    "> Примерный сценарий сформирован по шаблону. Проверьте сроки и требования у ответственных сотрудников.",
     "",
     `- ${groupLine}`,
     `- ${subjectLine}`,
@@ -315,16 +280,14 @@ function makeScenario(payload, replay) {
     "",
     "## Что нужно подтвердить",
     "- Актуальные правила, расписание, даты и требования у ответственного преподавателя или куратора.",
-    "- Если нужен разбор документа, приложить его текст или файл в будущей версии приложения.",
+    "- Для точного разбора вставьте текст документа в поле дополнительных данных.",
     ""
   ].join("\n");
 
   return {
     title: scenario.title,
-    label: replay ? "DEMO REPLAY" : "ИМИТАЦИЯ",
-    note: replay
-      ? "Оффлайн-пример сформирован локально, а не загружен из сохранённого прогона или ответа нейросети."
-      : "Примерный результат сформирован локальными правилами по ключевым словам. Проверьте факты и требования.",
+    label: "ПРИМЕР",
+    note: "План сформирован по шаблону. Проверьте факты, даты и требования перед использованием.",
     markdown,
     steps: scenario.steps.map((description, index) => {
       const agent = agents.find(item => item.routeId === scenarioAgentRoutes[kind][index]);
@@ -373,60 +336,9 @@ function makeManualDraft(payload) {
   };
 }
 
-async function submitTaskToServer(payload) {
-  const response = await fetch(`${API_BASE_URL}/api/tasks`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload)
-  });
-
-  if (!response.ok) {
-    throw new Error(`Сервер вернул ошибку ${response.status}.`);
-  }
-
-  const data = await response.json();
-  if (!Array.isArray(data.steps) || !data.final_deliverable) {
-    throw new Error("Сервер вернул ответ в неподдерживаемом формате.");
-  }
-
-  const legacyAgentIds = {
-    coordinator: "Coordinator",
-    methodist: "Science",
-    planner: "TeamLeaders",
-    curator: "Volunteer",
-    reviewer: "Media"
-  };
-  const finalDeliverable = typeof data.final_deliverable === "string"
-    ? data.final_deliverable
-    : JSON.stringify(data.final_deliverable, null, 2);
-
-  return {
-    title: data.title || "Результат задачи",
-    label: "СЕРВЕР",
-    note: "Результат получен от серверного обработчика.",
-    markdown: finalDeliverable,
-    steps: data.steps.map((step, index) => {
-      const serverAgentId = String(step.agent_id || "").toLowerCase();
-      const agent = agents.find(item => item.zone === String(step.target_zone || ""))
-        || agents.find(item => item.routeId.toLowerCase() === serverAgentId)
-        || agents.find(item => item.routeId === legacyAgentIds[serverAgentId])
-        || agents[index % agents.length];
-      return {
-        ...agent,
-        routeId: agent.routeId,
-        name: step.agent_name || agent.name,
-        zone: step.target_zone || step.zone || agent.zone,
-        badge: step.status_badge || step.speech,
-        description: step.findings || step.speech || "Шаг завершён."
-      };
-    })
-  };
-}
-
 async function processTask(payload, mode) {
   if (mode === "manual") return makeManualDraft(payload);
-  if (mode === "server") return submitTaskToServer(payload);
-  return makeScenario(payload, mode === "replay");
+  return makeScenario(payload);
 }
 
 function renderTimeline(scenario, manual = false) {
@@ -696,7 +608,7 @@ function stopPlayback(status = "Пауза", pauseScene = true) {
   } else if (!pauseScene && officeScene.taskActive) {
     officeScene.finishTask();
     sceneAnimationPlaying = false;
-    sceneAnimationStatus.textContent = "Ожидание · свободная жизнь";
+    sceneAnimationStatus.textContent = "Агенты готовы";
   }
   playButton.textContent = "▶";
   systemStatus.textContent = status;
@@ -719,7 +631,7 @@ function startPlayback(scenario, restartAnimation = false) {
   }
   playing = true;
   playButton.textContent = "Ⅱ";
-  systemStatus.textContent = "Демо-агенты выполняют задачу";
+  systemStatus.textContent = "Сценарий выполняется";
   timer = setInterval(() => {
     if (currentStep >= scenario.steps.length - 1) {
       playing = false;
@@ -728,9 +640,9 @@ function startPlayback(scenario, restartAnimation = false) {
       clearActiveTrajectory();
       officeScene.finishTask();
       sceneAnimationPlaying = false;
-      sceneAnimationStatus.textContent = "Ожидание · свободная жизнь";
+      sceneAnimationStatus.textContent = "Агенты готовы";
       playButton.textContent = "▶";
-      systemStatus.textContent = "Демо-результат готов";
+      systemStatus.textContent = "Сценарий завершён";
       document.querySelector('[data-tab="result"]').click();
       return;
     }
@@ -886,14 +798,10 @@ const roomDateInput = document.querySelector("#roomDateInput");
 const roomsGrid = document.querySelector("#roomsGrid");
 const roomsSummary = document.querySelector("#roomsSummary");
 
-const roomDefinitions = [
-  { name: "Кабинет 214", type: "Учебная аудитория", building: "Учебный корпус", capacity: "30 мест" },
-  { name: "Кабинет 305", type: "Компьютерный класс", building: "Учебный корпус", capacity: "24 места" },
-  { name: "Кабинет 108", type: "Переговорная", building: "Административный корпус", capacity: "12 мест" },
-  { name: "Актовый зал", type: "Мероприятия и встречи", building: "Главный корпус", capacity: "100 мест" }
-];
+const roomDefinitions = ["101", "102", "103", "104", "105", "106", "108", "109", "110", "111", "114"]
+  .map(number => ({ name: `Кабинет ${number}`, building: "Учебный корпус" }));
 const roomTimes = ["09:00", "10:30", "12:00", "14:00", "15:30", "17:00"];
-const demoRoomBookings = new Set();
+const localRoomMarks = new Set();
 let calendarMonth = new Date(new Date().getFullYear(), new Date().getMonth(), 1);
 let selectedCalendarDate = new Date();
 selectedCalendarDate.setHours(12, 0, 0, 0);
@@ -905,20 +813,20 @@ function makeDateKey(date) {
   return `${year}-${month}-${day}`;
 }
 
-function getDemoEvents(date) {
+function getCalendarEvents(date) {
   const month = date.toLocaleDateString("ru-RU", { month: "long" });
   const examplesByDay = {
     5: [{ type: "council", title: "Рабочая встреча студсовета", time: "15:30", audience: "Студенческий совет" }],
     12: [{ type: "students", title: "Встреча студенческого клуба", time: "16:00", audience: "Студенты и актив" }],
     18: [{ type: "council", title: "Планирование мероприятий", time: "14:00", audience: "Студенческий совет" }],
-    20: [{ type: "holiday", title: "Праздничный день студентов · демо", time: "Весь день", audience: "Студенты" }],
-    26: [{ type: "college", title: "День открытых дверей · демо", time: "12:00", audience: "Колледж и гости" }]
+    20: [{ type: "holiday", title: "Праздничный день студентов", time: "Весь день", audience: "Студенты" }],
+    26: [{ type: "college", title: "День открытых дверей", time: "12:00", audience: "Колледж и гости" }]
   };
   return (examplesByDay[date.getDate()] || []).map(event => ({ ...event, month }));
 }
 
 function getVisibleEvents(date) {
-  const events = getDemoEvents(date);
+  const events = getCalendarEvents(date);
   const type = calendarFilter.value;
   return type === "all" ? events : events.filter(event => event.type === type);
 }
@@ -932,14 +840,14 @@ function renderCalendarDetails() {
   });
   calendarDayEvents.replaceChildren();
 
-  const allEvents = getDemoEvents(selectedCalendarDate);
+  const allEvents = getCalendarEvents(selectedCalendarDate);
   const visibleEvents = getVisibleEvents(selectedCalendarDate);
   if (!visibleEvents.length) {
     const note = document.createElement("p");
     note.className = "calendar-free-note";
     note.textContent = allEvents.length
       ? "Для выбранного фильтра событий нет. На эту дату могут быть другие события, скрытые фильтром."
-      : "Свободно по демонстрационному плану. Перед организацией проверьте официальное расписание колледжа.";
+      : "По отображаемому календарю событий нет. Проверьте актуальное расписание колледжа.";
     calendarDayEvents.append(note);
     return;
   }
@@ -977,7 +885,7 @@ function renderCalendar() {
 
   for (let day = 1; day <= daysInMonth; day += 1) {
     const date = new Date(year, month, day, 12);
-    const allEvents = getDemoEvents(date);
+    const allEvents = getCalendarEvents(date);
     const visibleEvents = getVisibleEvents(date);
     const dateKey = makeDateKey(date);
     const button = document.createElement("button");
@@ -986,7 +894,7 @@ function renderCalendar() {
     button.classList.toggle("is-today", dateKey === makeDateKey(new Date()));
     button.classList.toggle("is-selected", dateKey === makeDateKey(selectedCalendarDate));
     if (visibleEvents.length) button.classList.add(`has-${visibleEvents[0].type}`);
-    button.setAttribute("aria-label", `${date.toLocaleDateString("ru-RU", { day: "numeric", month: "long" })}, ${visibleEvents.map(event => event.title).join(", ") || (allEvents.length ? "Другие события скрыты фильтром" : "свободно по демо-плану")}`);
+    button.setAttribute("aria-label", `${date.toLocaleDateString("ru-RU", { day: "numeric", month: "long" })}, ${visibleEvents.map(event => event.title).join(", ") || (allEvents.length ? "Другие события скрыты фильтром" : "событий нет")}`);
 
     const number = document.createElement("span");
     number.className = "calendar-day-number";
@@ -1024,7 +932,7 @@ function renderCalendar() {
 
 function getRoomSlotState(date, roomIndex, slotIndex) {
   const key = `${makeDateKey(date)}-${roomIndex}-${slotIndex}`;
-  if (demoRoomBookings.has(key)) return { key, state: "booked", label: "Моя бронь" };
+  if (localRoomMarks.has(key)) return { key, state: "booked", label: "Моя отметка" };
 
   const weekday = date.getDay();
   const occupied = (date.getDate() + roomIndex * 2 + slotIndex * 3) % 6 === 0
@@ -1054,12 +962,9 @@ function renderRooms() {
     const title = document.createElement("h4");
     title.textContent = room.name;
     const description = document.createElement("p");
-    description.textContent = `${room.type} · ${room.building}`;
+    description.textContent = room.building;
     textGroup.append(title, description);
-    const capacity = document.createElement("span");
-    capacity.className = "room-capacity";
-    capacity.textContent = room.capacity;
-    heading.append(textGroup, capacity);
+    heading.append(textGroup);
 
     const slots = document.createElement("div");
     slots.className = "room-slots";
@@ -1078,10 +983,10 @@ function renderRooms() {
       button.append(status);
       if (slot.state !== "occupied") {
         button.addEventListener("click", () => {
-          if (demoRoomBookings.has(slot.key)) {
-            demoRoomBookings.delete(slot.key);
+          if (localRoomMarks.has(slot.key)) {
+            localRoomMarks.delete(slot.key);
           } else {
-            demoRoomBookings.add(slot.key);
+            localRoomMarks.add(slot.key);
           }
           renderRooms();
         });
@@ -1093,7 +998,7 @@ function renderRooms() {
     roomsGrid.append(card);
   });
 
-  roomsSummary.textContent = `${date.toLocaleDateString("ru-RU", { weekday: "long", day: "numeric", month: "long" })}: ${freeCount} свободных слотов · ${occupiedCount} занято в демо-расписании.`;
+  roomsSummary.textContent = `${date.toLocaleDateString("ru-RU", { weekday: "long", day: "numeric", month: "long" })}: ${roomDefinitions.length} кабинетов · ${freeCount} свободных слотов · ${occupiedCount} занято.`;
 }
 
 function setCampusTab(tabName) {

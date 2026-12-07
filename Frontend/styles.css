@@ -529,17 +529,6 @@
       font-weight: 700;
     }
 
-    .camera-tools button.lighting-debug-toggle {
-      border-style: dashed;
-      border-color: #d49a50;
-      color: #8c5a18;
-      font-weight: 700;
-    }
-
-    .camera-tools button.lighting-debug-toggle[aria-pressed="true"] {
-      background: #fff3dc;
-    }
-
     .agent-badge {
       position: absolute;
       z-index: 5;
@@ -873,27 +862,14 @@
 
     .window-close:hover { background: #edf6ff; }
 
-    .campus-demo-note {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      margin: 16px 20px 12px;
-      border: 1px solid #d5e8f7;
-      border-radius: 8px;
-      padding: 9px 11px;
-      background: #eff7ff;
-      color: #64839e;
+    .campus-info-note {
+      margin: 12px 20px;
+      border-left: 3px solid #78a7c8;
+      padding: 8px 11px;
+      background: #f4f8fb;
+      color: #648099;
       font-size: 10px;
-    }
-
-    .campus-demo-note strong {
-      flex: 0 0 auto;
-      border-radius: 99px;
-      padding: 4px 7px;
-      background: #dceeff;
-      color: #2672b2;
-      font-size: 9px;
-      text-transform: uppercase;
+      line-height: 1.45;
     }
 
     .campus-window-tabs {
@@ -1163,15 +1139,6 @@
 
     .room-card h4 { margin: 0; font-size: 12px; }
     .room-card p { margin: 4px 0 10px; color: #7891a5; font-size: 9px; }
-
-    .room-capacity {
-      flex: 0 0 auto;
-      border-radius: 99px;
-      padding: 4px 7px;
-      background: #eef7ff;
-      color: #4d81a8;
-      font-size: 8px;
-    }
 
     .room-slots {
       display: grid;
@@ -1593,8 +1560,6 @@
     :root[data-theme="dark"] .scene-label { background: rgba(25, 39, 55, .94); }
     :root[data-theme="dark"] .scene-live-badge { background: #203a52; color: #9bd0ff; }
     :root[data-theme="dark"] .camera-tools button.camera-follow-toggle.active { border-color: #47749a; background: #203c55; color: #a9d8ff; }
-    :root[data-theme="dark"] .camera-tools button.lighting-debug-toggle { border-color: #725b3c; color: #e4bd7d; }
-    :root[data-theme="dark"] .camera-tools button.lighting-debug-toggle[aria-pressed="true"] { background: #3a3023; }
     :root[data-theme="dark"] .agent-badge { background: rgba(15, 35, 55, .96); }
     :root[data-theme="dark"] .progress-track { background: #304357; }
     :root[data-theme="dark"] .speed-button { color: #a8b8c9; }
@@ -1619,9 +1584,8 @@
     :root[data-theme="dark"] .campus-window-brand p { color: #8eacc7; }
     :root[data-theme="dark"] .campus-window-icon { background: #203b55; color: #8bc8ff; }
     :root[data-theme="dark"] .window-close:hover { background: #263b51; }
-    :root[data-theme="dark"] .campus-demo-note,
+    :root[data-theme="dark"] .campus-info-note,
     :root[data-theme="dark"] .rooms-summary { border-color: #2b455d; background: #192d41; color: #a9bfd4; }
-    :root[data-theme="dark"] .campus-demo-note strong { background: #203b55; color: #a8d7ff; }
     :root[data-theme="dark"] .campus-window-tabs { border-color: #2b4057; }
     :root[data-theme="dark"] .campus-window-tab { color: #9aadc2; }
     :root[data-theme="dark"] .campus-window-tab.active { color: #8bc8ff; }
@@ -1641,7 +1605,6 @@
     :root[data-theme="dark"] .calendar-event-card[data-type="holiday"] { border-left-color: #79baff; }
     :root[data-theme="dark"] .calendar-event-card[data-type="students"] { border-left-color: #79c3e4; }
     :root[data-theme="dark"] .calendar-free-note { border-color: #354d64; }
-    :root[data-theme="dark"] .room-capacity { background: #203a52; color: #a9d8ff; }
     :root[data-theme="dark"] .room-slot { border-color: #35536d; background: #1b344a; color: #a9d8ff; }
     :root[data-theme="dark"] .room-slot:hover:not(:disabled) { border-color: #5c8cb3; background: #25445f; }
     :root[data-theme="dark"] .room-slot.occupied { border-color: #304256; background: #202c38; color: #8d9daf; }
@@ -1700,7 +1663,7 @@
       .campus-window { max-height: calc(100vh - 16px); border-radius: 12px; }
       .campus-window-header { padding: 13px; }
       .campus-window-brand h2 { font-size: 15px; }
-      .campus-demo-note { align-items: flex-start; margin: 10px 12px; line-height: 1.4; }
+      .campus-info-note { margin: 10px 12px; line-height: 1.4; }
       .campus-window-tabs { padding: 0 12px; }
       .campus-window-tab { flex: 1; padding: 11px 5px; font-size: 10px; }
       .campus-window-content { padding: 12px; }
