@@ -85,11 +85,11 @@
             <span>Консультация и пересдача</span>
           </button>
         </div>
-        <section class="college-card" aria-label="Цифровой офис колледжа ТИСБИ">
+        <section class="college-card" aria-label="Цифровой кампус колледжа ТИСБИ">
           <div class="college-card-heading">
             <span class="college-card-icon">Т</span>
             <div>
-              <strong>Цифровой офис ТИСБИ</strong>
+              <strong>Цифровой кампус ТИСБИ</strong>
               <small>Помощник учебного сообщества</small>
             </div>
           </div>
@@ -100,29 +100,26 @@
           </div>
           <div class="college-stats">
             <div><strong>05</strong><small>агентов</small></div>
-            <div><strong>07</strong><small>зон офиса</small></div>
+            <div><strong>14</strong><small>кабинетов</small></div>
             <div><strong>04</strong><small>сценария</small></div>
           </div>
         </section>
       </aside>
 
-      <section class="scene" aria-label="Трёхмерная сцена офиса">
+      <section class="scene" aria-label="Трёхмерная сцена учебного корпуса">
         <div class="scene-label">
           <span class="status-dot"></span>
-          <span>Учебный офис ТИСБИ · 7 зон</span>
-          <span class="scene-live-badge" id="sceneAnimationStatus">Загрузка анимации</span>
+          <span>Учебный корпус ТИСБИ · 14 кабинетов</span>
+          <span class="scene-live-badge" id="sceneAnimationStatus">Загрузка модели</span>
         </div>
         <model-viewer
           id="officeViewer"
-          src="assets/Academic_KUB_V15/office_demo.glb"
-          alt="Трёхмерная модель учебного офиса ТИСБИ"
-          aria-label="Трёхмерная модель учебного офиса ТИСБИ"
+          src="assets/TISBI_College.glb"
+          alt="Трёхмерная модель учебного корпуса ТИСБИ"
+          aria-label="Трёхмерная модель учебного корпуса ТИСБИ"
           camera-controls
           interaction-prompt="none"
           touch-action="pan-y"
-          autoplay
-          animation-name="Office_Day_V12_130s"
-          interpolation-decay="200"
           exposure="1"
           shadow-intensity=".35"
           environment-image="neutral"
@@ -152,9 +149,9 @@
         </svg>
 
         <div class="camera-tools" aria-label="Камера">
-          <button data-camera="35deg 67deg auto" data-label="Весь офис">Весь офис</button>
-          <button data-camera="5deg 70deg auto" data-label="Переговорная">Переговорная</button>
-          <button data-camera="60deg 62deg auto" data-label="Учебный блок">Учебный блок</button>
+          <button data-camera="35deg 67deg auto" data-label="Весь корпус">Весь корпус</button>
+          <button data-camera="5deg 70deg auto" data-label="Кабинеты 101-104">Кабинеты 101-104</button>
+          <button data-camera="60deg 62deg auto" data-label="Кабинеты 109-114">Кабинеты 109-114</button>
           <button class="camera-follow-toggle active" id="cameraFollowToggle" type="button" aria-pressed="true">Следовать за активным агентом</button>
           <button class="lighting-debug-toggle" id="lightingDebugToggle" type="button" aria-pressed="false" title="Временный переключатель для проверки освещения">DEBUG · Свет: авто</button>
         </div>

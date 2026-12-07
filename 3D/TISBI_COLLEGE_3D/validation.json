@@ -1,0 +1,23 @@
+{
+  "glb_file_bytes": 1191148,
+  "mesh_nodes": 2751,
+  "triangles": 57402,
+  "workstations": 52,
+  "numbered_rooms": 14,
+  "navigation_nodes": 19,
+  "embedded_images": 73,
+  "cross_passage_width_approx_m": 2.3,
+  "checked": [
+    "glb header and repeat import",
+    "all 14 rooms and workstations",
+    "restrooms, medical and vending waypoint nodes",
+    "embedded texture images",
+    "no roof",
+    "Python script syntax"
+  ],
+  "not_checked": [
+    "Blender native import execution",
+    "actual measured building dimensions",
+    "real-time FPS"
+  ]
+}

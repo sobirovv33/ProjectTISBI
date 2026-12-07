@@ -155,22 +155,22 @@ document.addEventListener("visibilitychange", () => {
 function initializeOfficeAnimation() {
   const animations = viewer.availableAnimations || [];
   if (!animations.length) {
-    sceneAnimationStatus.textContent = "Анимация не найдена";
+    animationAvailable = false;
+    sceneAnimationPlaying = false;
+    sceneAnimationStatus.textContent = "Архитектурная модель";
+    playButton.textContent = "▶";
+    playButton.title = "Воспроизвести шаги сценария";
     return;
   }
 
-  const animationName = animations.includes("Office_Day_V12_130s")
-    ? "Office_Day_V12_130s"
-    : animations[0];
+  const animationName = animations[0];
   viewer.animationName = animationName;
   viewer.timeScale = speed;
   viewer.play();
   animationAvailable = true;
   sceneAnimationPlaying = true;
   playButton.textContent = "Ⅱ";
-  sceneAnimationStatus.textContent = animationName === "Office_Day_V12_130s"
-    ? "Живая сцена · 130 сек"
-    : "Анимация запущена";
+  sceneAnimationStatus.textContent = "Анимация запущена";
 }
 
 viewer.addEventListener("load", initializeOfficeAnimation);
