@@ -4,7 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Академический КУБ</title>
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"
+      }
+    }
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,6 +30,9 @@
       <button class="tools-launcher" id="campusToolsOpen" type="button">
         <span class="tools-launcher-icon" aria-hidden="true">▦</span>
         <span>Календарь и кабинеты</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Включить тёмную тему" title="Включить тёмную тему">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
       </button>
       <div class="mode-switch" aria-label="Режим обработки">
         <button class="active" data-mode="mock">Имитация ИИ</button>
@@ -99,7 +109,7 @@
             <span>Студсовет</span>
           </div>
           <div class="college-stats">
-            <div><strong>05</strong><small>агентов</small></div>
+            <div><strong>13</strong><small>агентов</small></div>
             <div><strong>14</strong><small>кабинетов</small></div>
             <div><strong>04</strong><small>сценария</small></div>
           </div>
@@ -112,23 +122,12 @@
           <span>Учебный корпус ТИСБИ · 14 кабинетов</span>
           <span class="scene-live-badge" id="sceneAnimationStatus">Загрузка модели</span>
         </div>
-        <model-viewer
+        <canvas
           id="officeViewer"
-          src="assets/TISBI_College.glb"
           alt="Трёхмерная модель учебного корпуса ТИСБИ"
           aria-label="Трёхмерная модель учебного корпуса ТИСБИ"
-          camera-controls
-          interaction-prompt="none"
-          touch-action="pan-y"
-          exposure="1"
-          shadow-intensity=".35"
-          environment-image="neutral"
-          camera-orbit="35deg 67deg auto"
-          field-of-view="35deg"
-          ar-status="not-presenting"
-        >
-          <div slot="progress-bar"></div>
-        </model-viewer>
+          role="img"
+        ></canvas>
 
         <svg class="trajectory-overlay" id="trajectoryOverlay" aria-hidden="true">
           <defs>
@@ -150,9 +149,9 @@
 
         <div class="camera-tools" aria-label="Камера">
           <button data-camera="35deg 67deg auto" data-label="Весь корпус">Весь корпус</button>
-          <button data-camera="5deg 70deg auto" data-label="Кабинеты 101-104">Кабинеты 101-104</button>
-          <button data-camera="60deg 62deg auto" data-label="Кабинеты 109-114">Кабинеты 109-114</button>
-          <button class="camera-follow-toggle active" id="cameraFollowToggle" type="button" aria-pressed="true">Следовать за активным агентом</button>
+          <button data-camera="5deg 70deg auto" data-label="Кабинеты 101-105">Кабинеты 101-105</button>
+          <button data-camera="60deg 62deg auto" data-label="Кабинеты 106-112">Кабинеты 106-112</button>
+          <button class="camera-follow-toggle" id="cameraFollowToggle" type="button" aria-pressed="false">Следовать за активным агентом</button>
           <button class="lighting-debug-toggle" id="lightingDebugToggle" type="button" aria-pressed="false" title="Временный переключатель для проверки освещения">DEBUG · Свет: авто</button>
         </div>
 
@@ -290,6 +289,6 @@
     </div>
   </main>
 
-  <script src="app.js" defer></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>

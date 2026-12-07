@@ -1,48 +1,17 @@
+import { OfficeScene } from "./office-scene.js";
+
 // Set the backend origin when /api/tasks is ready; this enables the server mode.
 const API_BASE_URL = "";
 
-const agents = [
-  { name: "Координатор", zone: "Reception", routeId: "Coordinator", badge: "Координатор принимает задачу" },
-  { name: "Методист", zone: "MethodRoom", routeId: "Methodist", badge: "Методист разбирает требования" },
-  { name: "Планировщик", zone: "ScheduleRoom", routeId: "Planner", badge: "Планировщик собирает ограничения" },
-  { name: "Куратор", zone: "CuratorRoom", routeId: "Curator", badge: "Куратор готовит план действий" },
-  { name: "Ревьюер", zone: "MeetingRoom", routeId: "Reviewer", badge: "Ревьюер проверяет результат" }
-];
-
-const AGENT_HEAD_OFFSET = 1.15;
-
-// Movement entries are [startSeconds, endSeconds, targetX, targetY, targetZ] from routes.json.
-const agentRoutes = {
-  Coordinator: {
-    initial: [-7.15, 0.09, 2.75],
-    moves: [
-      [3, 5.998, -4.95, 0.09, 2.75], [5.998, 7.496, -4.95, 0.09, 1.65],
-      [7.496, 14.241, 0, 0.09, 1.65], [14.241, 16.121, 0, 0.09, 0.27],
-      [16.121, 16.479, 0, 0.29, 0.1], [16.479, 17.229, 0, 0.44, -0.43],
-      [17.229, 17.854, 0, 0.6, -0.86], [17.854, 19, 0, 0.56, -1.7],
-      [33, 34.289, 0, 0.6, -0.86], [34.289, 34.992, 0, 0.44, -0.43],
-      [34.992, 35.837, 0, 0.29, 0.1], [35.837, 36.239, 0, 0.09, 0.27],
-      [36.239, 38.354, 0, 0.09, 1.65], [38.354, 45.942, -4.95, 0.09, 1.65],
-      [45.942, 47.628, -4.95, 0.09, 2.75], [47.628, 51, -7.15, 0.09, 2.75]
-    ]
-  },
-  Methodist: {
-    initial: [-6.7, 0.56, -1.7],
-    moves: [[2, 7, -3.05, 0.56, -1.7], [13, 18, -6.7, 0.56, -1.7]]
-  },
-  Planner: {
-    initial: [-1.6, 0.56, -1.7],
-    moves: [[50, 53, -0.25, 0.56, -1.7], [56, 60, -1.6, 0.56, -1.7]]
-  },
-  Curator: {
-    initial: [2.15, 0.56, -1.7],
-    moves: [[9, 12, 3.72, 0.56, -1.7], [27, 30, 2.15, 0.56, -1.7]]
-  },
-  Reviewer: {
-    initial: [6.8, 0.56, -1.7],
-    moves: [[9, 12, 5.1, 0.56, -1.7], [27, 30, 6.8, 0.56, -1.7]]
-  }
+const agents = [];
+const scenarioAgentRoutes = {
+  debts: ["Coordinator", "TeamLeaders", "Science", "Volunteer", "Coordinator"],
+  event: ["Coordinator", "Culture", "Volunteer", "Sport", "Media"],
+  document: ["Coordinator", "Science", "TeamLeaders", "Media", "Science"],
+  consultation: ["Coordinator", "Science", "Doctor", "TeamLeaders", "Coordinator"],
+  general: ["Coordinator", "TeamLeaders", "Science", "Volunteer", "Coordinator"]
 };
+const stepActions = ["Talk", "Think", "Work", "Listen", "Talk"];
 
 const modeCopy = {
   mock: {
@@ -70,11 +39,12 @@ let timer = null;
 let speed = 1;
 let animationAvailable = false;
 let sceneAnimationPlaying = false;
-let cameraFollowEnabled = true;
+let cameraFollowEnabled = false;
 let currentMarkdown = "";
 let currentTitle = "";
 
 const viewer = document.querySelector("#officeViewer");
+const officeScene = new OfficeScene(viewer);
 const sceneAnimationStatus = document.querySelector("#sceneAnimationStatus");
 const lightingDebugToggle = document.querySelector("#lightingDebugToggle");
 const badge = document.querySelector("#agentBadge");
@@ -94,14 +64,31 @@ const trajectoryOutline = document.querySelector("#trajectoryOutline");
 const trajectoryDestination = document.querySelector("#trajectoryDestination");
 const scene = document.querySelector(".scene");
 const timelineSteps = document.querySelector("#timelineSteps");
+const themeToggle = document.querySelector("#themeToggle");
 const resultTitle = document.querySelector("#resultTitle");
 const resultLabel = document.querySelector("#resultLabel");
 const resultNote = document.querySelector("#resultNote");
 const resultText = document.querySelector("#resultText");
 const manualResultField = document.querySelector("#manualResultField");
 const manualResultInput = document.querySelector("#manualResultInput");
+runButton.disabled = true;
 
 let lightingMode = "auto";
+
+function setTheme(theme) {
+  const isDark = theme === "dark";
+  document.documentElement.dataset.theme = isDark ? "dark" : "light";
+  themeToggle.setAttribute("aria-label", isDark ? "Включить светлую тему" : "Включить тёмную тему");
+  themeToggle.title = isDark ? "Включить светлую тему" : "Включить тёмную тему";
+  themeToggle.querySelector(".theme-toggle-icon").textContent = isDark ? "☀" : "☾";
+  localStorage.setItem("tisbi-theme", theme);
+}
+
+const savedTheme = localStorage.getItem("tisbi-theme");
+setTheme(savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+themeToggle.addEventListener("click", () => {
+  setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+});
 
 function getNightLevel(date) {
   const minutes = date.getHours() * 60 + date.getMinutes();
@@ -152,34 +139,34 @@ document.addEventListener("visibilitychange", () => {
   if (!document.hidden) updateOfficeLighting();
 });
 
-function initializeOfficeAnimation() {
-  const animations = viewer.availableAnimations || [];
-  if (!animations.length) {
-    animationAvailable = false;
-    sceneAnimationPlaying = false;
-    sceneAnimationStatus.textContent = "Архитектурная модель";
+fetch("assets/v6_scene_data.json")
+  .then(response => {
+    if (!response.ok) throw new Error(`Не удалось загрузить данные сцены (${response.status}).`);
+    return response.json();
+  })
+  .then(sceneData => {
+    agents.push(...sceneData.agents.map(item => ({
+      name: item.label,
+      zone: item.room,
+      routeId: item.id,
+      badge: `${item.label} · кабинет ${item.room}`
+    })));
+    runButton.disabled = false;
+    return officeScene.load("assets/college_runtime_v6.glb", sceneData);
+  })
+  .then(() => {
+    animationAvailable = true;
+    officeScene.startIdleAnimations();
+    sceneAnimationStatus.textContent = "13 агентов · ожидание";
     playButton.textContent = "▶";
     playButton.title = "Воспроизвести шаги сценария";
-    return;
-  }
-
-  const animationName = animations[0];
-  viewer.animationName = animationName;
-  viewer.timeScale = speed;
-  viewer.play();
-  animationAvailable = true;
-  sceneAnimationPlaying = true;
-  playButton.textContent = "Ⅱ";
-  sceneAnimationStatus.textContent = "Анимация запущена";
-}
-
-viewer.addEventListener("load", initializeOfficeAnimation);
-viewer.addEventListener("error", () => {
-  animationAvailable = false;
-  sceneAnimationPlaying = false;
-  sceneAnimationStatus.textContent = "Не удалось загрузить сцену";
-});
-if (viewer.loaded) initializeOfficeAnimation();
+  })
+  .catch(error => {
+    animationAvailable = false;
+    sceneAnimationPlaying = false;
+    sceneAnimationStatus.textContent = "Не удалось загрузить сцену V6";
+    systemStatus.textContent = error instanceof Error ? error.message : "Ошибка загрузки 3D-модели.";
+  });
 
 function collectTask() {
   return {
@@ -195,6 +182,7 @@ function collectTask() {
 function setMode(mode) {
   clearActiveTrajectory();
   currentMode = mode;
+  runButton.disabled = mode !== "manual" && agents.length === 0;
   document.querySelector('[data-mode="server"]').disabled = !API_BASE_URL;
   document.querySelectorAll(".mode-switch button").forEach(button => {
     button.classList.toggle("active", button.dataset.mode === mode);
@@ -338,7 +326,16 @@ function makeScenario(payload, replay) {
       ? "Оффлайн-пример сформирован локально, а не загружен из сохранённого прогона или ответа нейросети."
       : "Примерный результат сформирован локальными правилами по ключевым словам. Проверьте факты и требования.",
     markdown,
-    steps: scenario.steps.map((description, index) => ({ ...agents[index], description }))
+    steps: scenario.steps.map((description, index) => {
+      const agent = agents.find(item => item.routeId === scenarioAgentRoutes[kind][index]);
+      if (!agent) throw new Error(`Для сценария не найден агент ${scenarioAgentRoutes[kind][index]}.`);
+      return {
+        ...agent,
+        zone: `Кабинет ${agent.zone}`,
+        description,
+        action: stepActions[index]
+      };
+    })
   };
 }
 
@@ -392,12 +389,12 @@ async function submitTaskToServer(payload) {
     throw new Error("Сервер вернул ответ в неподдерживаемом формате.");
   }
 
-  const agentNames = {
-    coordinator: "Координатор",
-    methodist: "Методист",
-    planner: "Планировщик",
-    curator: "Куратор",
-    reviewer: "Ревьюер"
+  const legacyAgentIds = {
+    coordinator: "Coordinator",
+    methodist: "Science",
+    planner: "TeamLeaders",
+    curator: "Volunteer",
+    reviewer: "Media"
   };
   const finalDeliverable = typeof data.final_deliverable === "string"
     ? data.final_deliverable
@@ -409,10 +406,15 @@ async function submitTaskToServer(payload) {
     note: "Результат получен от серверного обработчика.",
     markdown: finalDeliverable,
     steps: data.steps.map((step, index) => {
-      const agent = agents.find(item => item.zone === step.target_zone) || agents[index % agents.length];
+      const serverAgentId = String(step.agent_id || "").toLowerCase();
+      const agent = agents.find(item => item.zone === String(step.target_zone || ""))
+        || agents.find(item => item.routeId.toLowerCase() === serverAgentId)
+        || agents.find(item => item.routeId === legacyAgentIds[serverAgentId])
+        || agents[index % agents.length];
       return {
         ...agent,
-        name: agentNames[step.agent_id] || step.agent_name || agent.name,
+        routeId: agent.routeId,
+        name: step.agent_name || agent.name,
         zone: step.target_zone || step.zone || agent.zone,
         badge: step.status_badge || step.speech,
         description: step.findings || step.speech || "Шаг завершён."
@@ -491,35 +493,35 @@ function renderStep(index, scenario) {
   stepCounter.textContent = `Шаг ${currentStep + 1} из ${scenario.steps.length}`;
   stepName.textContent = step.name;
   progressBar.style.width = `${((currentStep + 1) / scenario.steps.length) * 100}%`;
-  if (cameraFollowEnabled) focusCameraOnStep(step);
+  if (cameraFollowEnabled && animationAvailable) focusCameraOnStep(step);
   activateTrajectory(step);
   clearTimeout(badge.hideTimer);
   badge.hideTimer = setTimeout(() => badge.classList.add("hidden"), 3200);
 }
 
 function getAgentForStep(step) {
-  return agents.find(item => item.zone === step.zone) || agents[currentStep % agents.length];
+  return agents.find(item => item.routeId === step.routeId)
+    || agents.find(item => item.zone === String(step.zone || "").replace(/^Кабинет /, ""))
+    || agents[currentStep % agents.length];
 }
 
-function updateCameraTarget(position) {
-  const [x, y, z] = position;
-  const target = `${x.toFixed(2)}m ${(y + AGENT_HEAD_OFFSET).toFixed(2)}m ${z.toFixed(2)}m`;
-  if (viewer.getAttribute("camera-target") !== target) {
-    viewer.setAttribute("camera-target", target);
-  }
+function updateCameraTarget(role) {
+  officeScene.setFollowAgent(role);
 }
 
 function focusCameraOnStep(step) {
   const agent = getAgentForStep(step);
-  updateCameraTarget(getRoutePosition(agentRoutes[agent.routeId], viewer.currentTime).position);
+  updateCameraTarget(agent.routeId);
 }
 
 function setCameraFollowEnabled(enabled) {
   cameraFollowEnabled = enabled;
   cameraFollowToggle.classList.toggle("active", enabled);
   cameraFollowToggle.setAttribute("aria-pressed", String(enabled));
-  if (enabled && activeScenario?.steps?.[currentStep]) {
+  if (enabled && animationAvailable && activeScenario?.steps?.[currentStep]) {
     focusCameraOnStep(activeScenario.steps[currentStep]);
+  } else if (!enabled) {
+    officeScene.setFollowTarget(null);
   }
 }
 
@@ -527,76 +529,56 @@ cameraFollowToggle.addEventListener("click", () => {
   setCameraFollowEnabled(!cameraFollowEnabled);
 });
 
-viewer.addEventListener("camera-change", event => {
-  if (event.detail?.source === "user-interaction") setCameraFollowEnabled(false);
-});
+officeScene.addEventListener("user-interaction", () => setCameraFollowEnabled(false));
 
-function getRoutePosition(route, time) {
-  let position = route.initial;
-  for (const [segmentIndex, [start, end, targetX, targetY, targetZ]] of route.moves.entries()) {
-    if (time < start) break;
-    if (time < end) {
-      const progress = (time - start) / (end - start);
+function getPathLength(points) {
+  return points.slice(1).reduce((length, point, index) => {
+    const previous = points[index];
+    return length + Math.hypot(point[0] - previous[0], point[1] - previous[1], point[2] - previous[2]);
+  }, 0);
+}
+
+function simplifyPath(points) {
+  if (points.length < 3) return points;
+  const simplified = [points[0]];
+  for (let index = 1; index < points.length - 1; index += 1) {
+    const previous = simplified[simplified.length - 1];
+    const current = points[index];
+    const next = points[index + 1];
+    const firstX = current[0] - previous[0];
+    const firstZ = current[2] - previous[2];
+    const nextX = next[0] - current[0];
+    const nextZ = next[2] - current[2];
+    const straight = Math.abs(firstX * nextZ - firstZ * nextX) < 1e-8
+      && firstX * nextX + firstZ * nextZ > 0
+      && Math.abs(current[1] - previous[1]) < 1e-8
+      && Math.abs(next[1] - current[1]) < 1e-8;
+    if (!straight) simplified.push(current);
+  }
+  simplified.push(points[points.length - 1]);
+  return simplified;
+}
+
+function getPositionOnPath(points, progress) {
+  const lengths = points.slice(1).map((point, index) => {
+    const previous = points[index];
+    return Math.hypot(point[0] - previous[0], point[1] - previous[1], point[2] - previous[2]);
+  });
+  const totalLength = lengths.reduce((sum, length) => sum + length, 0);
+  let distance = totalLength * progress;
+  for (let index = 0; index < lengths.length; index += 1) {
+    if (distance <= lengths[index] || index === lengths.length - 1) {
+      const start = points[index];
+      const end = points[index + 1];
+      const segmentProgress = lengths[index] ? distance / lengths[index] : 1;
       return {
-        position: position.map((coordinate, index) => coordinate + ([targetX, targetY, targetZ][index] - coordinate) * progress),
-        segmentStart: position,
-        destination: [targetX, targetY, targetZ],
-        progress,
-        segmentIndex
+        position: start.map((coordinate, axis) => coordinate + (end[axis] - coordinate) * segmentProgress),
+        yaw: Math.atan2(end[0] - start[0], end[2] - start[2])
       };
     }
-    position = [targetX, targetY, targetZ];
+    distance -= lengths[index];
   }
-  return { position, destination: null };
-}
-
-function createTrajectoryAnchor(position) {
-  const name = `hotspot-trajectory-${trajectoryAnchorSequence++}`;
-  const anchor = document.createElement("span");
-  anchor.className = "trajectory-anchor";
-  anchor.slot = name;
-  anchor.dataset.position = position.map(coordinate => `${coordinate.toFixed(3)}m`).join(" ");
-  anchor.dataset.normal = "0m 1m 0m";
-  anchor.setAttribute("aria-hidden", "true");
-  viewer.append(anchor);
-  return { name, element: anchor };
-}
-
-function removeTrajectoryAnchors() {
-  if (!activeTrajectoryAnchors) return;
-  activeTrajectoryAnchors.points.forEach(anchor => anchor.element.remove());
-  activeTrajectoryAnchors = null;
-}
-
-function ensureTrajectoryAnchors(routeState) {
-  if (activeTrajectoryAnchors?.segmentIndex === routeState.segmentIndex) return true;
-
-  removeTrajectoryAnchors();
-  const [x, y, z] = routeState.destination;
-  const floorY = Math.max(0.01, y - 0.08);
-  const positions = [
-    routeState.segmentStart,
-    routeState.destination,
-    [x - 0.65, floorY, z - 0.55],
-    [x + 0.65, floorY, z - 0.55],
-    [x + 0.65, floorY, z + 0.55],
-    [x - 0.65, floorY, z + 0.55]
-  ];
-  activeTrajectoryAnchors = {
-    segmentIndex: routeState.segmentIndex,
-    points: positions.map(createTrajectoryAnchor)
-  };
-  return false;
-}
-
-function getHotspotPoint(name, sceneRect) {
-  const hotspot = viewer.queryHotspot(name);
-  if (!hotspot) return null;
-  const viewerRect = viewer.getBoundingClientRect();
-  return {
-    x: viewerRect.left - sceneRect.left + hotspot.canvasPosition.x,
-    y: viewerRect.top - sceneRect.top + hotspot.canvasPosition.y
-  };
+  return { position: points[points.length - 1], yaw: 0 };
 }
 
 function hideTrajectory() {
@@ -604,31 +586,26 @@ function hideTrajectory() {
 }
 
 function drawTrajectory() {
-  if (!activeTrajectoryRoute || !viewer.loaded) return;
-
-  const routeState = getRoutePosition(activeTrajectoryRoute, viewer.currentTime);
-  if (!routeState.destination) {
-    hideTrajectory();
-    removeTrajectoryAnchors();
-    return;
-  }
-  if (!ensureTrajectoryAnchors(routeState)) return;
+  if (!activeTrajectoryRoute || !animationAvailable) return;
 
   const sceneRect = scene.getBoundingClientRect();
   trajectoryOverlay.setAttribute("viewBox", `0 0 ${sceneRect.width} ${sceneRect.height}`);
-  const [startAnchor, endAnchor, ...floorAnchors] = activeTrajectoryAnchors.points;
-  const segmentStart = getHotspotPoint(startAnchor.name, sceneRect);
-  const end = getHotspotPoint(endAnchor.name, sceneRect);
-  const corners = floorAnchors.map(anchor => getHotspotPoint(anchor.name, sceneRect));
-  if (!segmentStart || !end || corners.some(point => !point)) {
+  const projectedRoute = activeTrajectoryRoute.points
+    .map(position => officeScene.project(position))
+    .filter(Boolean);
+  const destination = activeTrajectoryRoute.destination;
+  const corners = [
+    [destination[0] - 1.05, 0.025, destination[2] - 0.8],
+    [destination[0] + 1.05, 0.025, destination[2] - 0.8],
+    [destination[0] + 1.05, 0.025, destination[2] + 0.8],
+    [destination[0] - 1.05, 0.025, destination[2] + 0.8]
+  ].map(position => officeScene.project(position));
+  const end = officeScene.project(destination);
+  if (projectedRoute.length < 2 || !end || corners.some(point => !point)) {
     hideTrajectory();
     return;
   }
-  const start = {
-    x: segmentStart.x + (end.x - segmentStart.x) * routeState.progress,
-    y: segmentStart.y + (end.y - segmentStart.y) * routeState.progress
-  };
-  const line = `M ${start.x} ${start.y} L ${end.x} ${end.y}`;
+  const line = projectedRoute.map((point, index) => `${index ? "L" : "M"} ${point.x} ${point.y}`).join(" ");
   const floorPoints = corners.map(point => `${point.x},${point.y}`).join(" ");
 
   trajectoryPath.setAttribute("d", line);
@@ -642,31 +619,58 @@ function drawTrajectory() {
 
 function updateTrajectoryFrame() {
   if (!activeTrajectoryRoute) return;
-  if (!viewer.loaded) {
+  if (!animationAvailable) {
     trajectoryFrame = requestAnimationFrame(updateTrajectoryFrame);
     return;
   }
 
-  const routeState = getRoutePosition(activeTrajectoryRoute, viewer.currentTime);
-  if (cameraFollowEnabled) updateCameraTarget(routeState.position);
-  if (!routeState.destination) {
-    hideTrajectory();
-    removeTrajectoryAnchors();
-    trajectoryFrame = requestAnimationFrame(updateTrajectoryFrame);
-    return;
+  const activeStep = activeScenario?.steps?.[currentStep];
+  const progress = Math.min(1, Math.max(0,
+    (officeScene.currentTime - activeTrajectoryRoute.startTime) / activeTrajectoryRoute.duration
+  ));
+  const agent = activeTrajectoryRoute.agent;
+  const position = getPositionOnPath(activeTrajectoryRoute.points, progress);
+  if (officeScene.taskActive) {
+    officeScene.setAgentPosition(agent.routeId, position.position);
+    officeScene.setAgentYaw(agent.routeId, position.yaw);
+    officeScene.setCharacterAction(agent.routeId, progress < 1 ? "Walk" : activeStep?.action || "Talk");
   }
 
+  if (cameraFollowEnabled && activeStep) updateCameraTarget(getAgentForStep(activeStep).routeId);
   drawTrajectory();
   trajectoryFrame = requestAnimationFrame(updateTrajectoryFrame);
 }
 
 function activateTrajectory(step) {
   if (trajectoryFrame !== null) cancelAnimationFrame(trajectoryFrame);
+  trajectoryFrame = null;
   hideTrajectory();
-  removeTrajectoryAnchors();
+  if (!animationAvailable) return;
+  const stepIndex = activeScenario?.steps?.indexOf(step) ?? currentStep;
   const agent = getAgentForStep(step);
-  activeTrajectoryRoute = agentRoutes[agent.routeId];
-  if (activeTrajectoryRoute) {
+  if (lastTaskAgent && lastTaskAgent.routeId !== agent.routeId) {
+    officeScene.setCharacterAction(lastTaskAgent.routeId, "Idle", 0.3);
+  }
+  lastTaskAgent = agent;
+  const receivingAgent = activeScenario.steps[(stepIndex + 1) % activeScenario.steps.length];
+  const start = officeScene.getAgentPosition(agent.routeId);
+  const destination = officeScene.getAgentApproach(getAgentForStep(receivingAgent).routeId);
+  const gridRoute = officeScene.planRoute(start, destination);
+  if (!gridRoute) throw new Error(`Не удалось построить маршрут до кабинета ${getAgentForStep(receivingAgent).zone}.`);
+  const rawPoints = [start, ...gridRoute, destination].filter((point, index, list) => (
+    index === 0 || Math.hypot(...point.map((coordinate, axis) => coordinate - list[index - 1][axis])) > 0.01
+  ));
+  const points = simplifyPath(rawPoints);
+  const length = getPathLength(points);
+  activeTrajectoryRoute = {
+    agent,
+    points,
+    destination,
+    startTime: officeScene.currentTime,
+    duration: Math.min(2.2, Math.max(0.8, length / 3.2))
+  };
+  if (cameraFollowEnabled) updateCameraTarget(agent.routeId);
+  if (trajectoryFrame === null) {
     trajectoryFrame = requestAnimationFrame(updateTrajectoryFrame);
   }
 }
@@ -676,20 +680,23 @@ function clearActiveTrajectory() {
   trajectoryFrame = null;
   activeTrajectoryRoute = null;
   hideTrajectory();
-  removeTrajectoryAnchors();
 }
 
-viewer.addEventListener("camera-change", drawTrajectory);
+officeScene.addEventListener("camera-change", drawTrajectory);
 window.addEventListener("resize", drawTrajectory);
 
 function stopPlayback(status = "Пауза", pauseScene = true) {
   playing = false;
   clearInterval(timer);
   timer = null;
-  if (pauseScene && animationAvailable) {
-    viewer.pause();
+  if (pauseScene && sceneAnimationPlaying) {
+    officeScene.setPaused(true);
     sceneAnimationPlaying = false;
     sceneAnimationStatus.textContent = "Анимация на паузе";
+  } else if (!pauseScene && officeScene.taskActive) {
+    officeScene.finishTask();
+    sceneAnimationPlaying = false;
+    sceneAnimationStatus.textContent = "Ожидание · свободная жизнь";
   }
   playButton.textContent = "▶";
   systemStatus.textContent = status;
@@ -702,11 +709,13 @@ function startPlayback(scenario, restartAnimation = false) {
     restartAnimation = true;
   }
   if (animationAvailable) {
-    if (restartAnimation) viewer.currentTime = 0;
-    viewer.timeScale = speed;
-    viewer.play();
+    const agent = getAgentForStep(scenario.steps[currentStep]);
+    officeScene.setTimeScale(speed);
+    officeScene.startTask(restartAnimation, agent.routeId);
+    lastTaskAgent = null;
+    activateTrajectory(scenario.steps[currentStep]);
     sceneAnimationPlaying = true;
-    sceneAnimationStatus.textContent = "Живая сцена · 130 сек";
+    sceneAnimationStatus.textContent = "Агенты выполняют задачу";
   }
   playing = true;
   playButton.textContent = "Ⅱ";
@@ -716,9 +725,12 @@ function startPlayback(scenario, restartAnimation = false) {
       playing = false;
       clearInterval(timer);
       timer = null;
-      playButton.textContent = sceneAnimationPlaying ? "Ⅱ" : "▶";
-      systemStatus.textContent = "Демо-результат готов";
       clearActiveTrajectory();
+      officeScene.finishTask();
+      sceneAnimationPlaying = false;
+      sceneAnimationStatus.textContent = "Ожидание · свободная жизнь";
+      playButton.textContent = "▶";
+      systemStatus.textContent = "Демо-результат готов";
       document.querySelector('[data-tab="result"]').click();
       return;
     }
@@ -728,32 +740,23 @@ function startPlayback(scenario, restartAnimation = false) {
 
 let activeScenario = null;
 let activeTrajectoryRoute = null;
-let activeTrajectoryAnchors = null;
-let trajectoryAnchorSequence = 0;
 let trajectoryFrame = null;
+let lastTaskAgent = null;
 
 playButton.addEventListener("click", () => {
   if (sceneAnimationPlaying || playing) {
     stopPlayback();
   } else if (activeScenario) {
     startPlayback(activeScenario);
-  } else if (animationAvailable) {
-    viewer.timeScale = speed;
-    viewer.play();
-    sceneAnimationPlaying = true;
-    sceneAnimationStatus.textContent = "Живая сцена · 130 сек";
-    playButton.textContent = "Ⅱ";
-    systemStatus.textContent = "Демо-анимация офиса";
   } else {
-    systemStatus.textContent = "Анимация сцены недоступна";
+    systemStatus.textContent = animationAvailable ? "Сначала запустите задачу." : "Анимация сцены недоступна";
   }
 });
 
 document.querySelectorAll(".camera-tools button[data-camera]").forEach(button => {
   button.addEventListener("click", () => {
     setCameraFollowEnabled(false);
-    viewer.setAttribute("camera-target", "auto");
-    viewer.setAttribute("camera-orbit", button.dataset.camera);
+    officeScene.setCameraOrbit(button.dataset.camera);
   });
 });
 
@@ -783,7 +786,7 @@ document.querySelectorAll(".tab").forEach(button => {
 document.querySelector("#speedButton").addEventListener("click", event => {
   speed = speed === 1 ? 1.5 : speed === 1.5 ? 2 : 1;
   event.currentTarget.textContent = `${speed}×`;
-  if (animationAvailable) viewer.timeScale = speed;
+  if (animationAvailable) officeScene.setTimeScale(speed);
   if (playing && activeScenario) {
     stopPlayback("Пауза");
     startPlayback(activeScenario);

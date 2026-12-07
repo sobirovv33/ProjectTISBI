@@ -1,0 +1,110 @@
+Параллельные события, не последовательные сцены.
+00:02 – 00:44 | Задание: Culture | Coordinator, Culture
+00:04 – 00:59 | Санузел: Ecology | Ecology
+00:05 – 00:27 | Автомат: Media | Media
+00:07 – 00:45 | Встреча в 109 | Volunteer, TeamLeaders
+00:09 – 00:20 | Свободное действие: Security | Security
+00:14 – 01:45 | Патруль охраны | Guard
+00:20 – 01:50 | Совместный обед 114 | Sport, Art, Science
+00:28 – 01:54 | Медпункт: осмотр и выздоровление | Doctor, Esports
+00:44 – 00:50 | Завершение задачи: Culture | Culture
+01:22 – 02:34 | Задание: Science | Coordinator, Science
+01:27 – 01:42 | Свободное действие: Culture | Culture
+01:53 – 02:04 | Свободное действие: Guard | Guard
+01:57 – 02:11 | Свободное действие: Culture | Culture
+02:10 – 02:26 | Свободное действие: Doctor | Doctor
+02:20 – 02:26 | Завершение задачи: Science | Science
+02:25 – 03:57 | Патруль охраны | Guard
+02:28 – 03:16 | Санузел: Culture | Culture
+02:37 – 03:26 | Задание: Volunteer | Coordinator, Volunteer
+02:42 – 02:56 | Свободное действие: Science | Science
+02:43 – 02:57 | Свободное действие: Doctor | Doctor
+03:10 – 03:39 | Санузел: Science | Science
+03:23 – 03:39 | Свободное действие: Doctor | Doctor
+03:26 – 03:32 | Завершение задачи: Volunteer | Volunteer
+03:28 – 04:20 | Задание: Sport | Coordinator, Sport
+03:29 – 03:41 | Свободное действие: Culture | Culture
+03:46 – 03:58 | Свободное действие: Volunteer | Volunteer
+03:51 – 04:20 | Санузел: Science | Science
+04:00 – 04:18 | Свободное действие: Doctor | Doctor
+04:01 – 04:49 | Санузел: Culture | Culture
+04:04 – 04:52 | Санузел: Volunteer | Volunteer
+04:17 – 05:48 | Патруль охраны | Guard
+04:19 – 04:24 | Завершение задачи: Sport | Sport
+04:24 – 04:53 | Задание: Ecology | Coordinator, Ecology
+04:31 – 04:45 | Свободное действие: Sport | Sport
+04:35 – 05:04 | Санузел: Science | Science
+04:46 – 05:02 | Свободное действие: Doctor | Doctor
+04:57 – 05:39 | Задание: Art | Coordinator, Art
+04:59 – 05:12 | Свободное действие: Sport | Sport
+05:00 – 05:05 | Завершение задачи: Ecology | Ecology
+05:01 – 05:51 | Автомат: Culture | Culture
+05:04 – 05:53 | Санузел: Volunteer | Volunteer
+05:19 – 05:34 | Свободное действие: Ecology | Ecology
+05:22 – 05:58 | Санузел: Science | Science
+05:24 – 06:01 | Автомат: Sport | Sport
+05:29 – 05:45 | Свободное действие: Doctor | Doctor
+05:39 – 05:45 | Завершение задачи: Art | Art
+05:42 – 06:50 | Задание: Media | Coordinator, Media
+05:44 – 06:01 | Свободное действие: Ecology | Ecology
+05:57 – 06:12 | Свободное действие: Art | Art
+06:11 – 06:27 | Свободное действие: Culture | Culture
+06:11 – 07:01 | Санузел: Ecology | Ecology
+06:11 – 06:23 | Свободное действие: Volunteer | Volunteer
+06:13 – 07:44 | Патруль охраны | Guard
+06:14 – 07:09 | Санузел: Sport | Sport
+06:16 – 06:28 | Свободное действие: Science | Science
+06:22 – 07:10 | Автомат: Art | Art
+06:32 – 06:46 | Свободное действие: Volunteer | Volunteer
+06:37 – 06:42 | Завершение задачи: Media | Media
+06:48 – 07:17 | Санузел: Science | Science
+06:52 – 07:05 | Свободное действие: Media | Media
+06:53 – 07:58 | Задание: Esports | Coordinator, Esports
+07:05 – 07:53 | Санузел: Volunteer | Volunteer
+07:09 – 07:27 | Свободное действие: Ecology | Ecology
+07:19 – 08:06 | Санузел: Media | Media
+07:20 – 07:33 | Свободное действие: Sport | Sport
+07:25 – 07:41 | Свободное действие: Art | Art
+07:39 – 08:43 | Автомат: Ecology | Ecology
+07:44 – 07:50 | Завершение задачи: Esports | Esports
+07:50 – 08:02 | Свободное действие: Sport | Sport
+08:01 – 08:52 | Задание: TeamLeaders | Coordinator, TeamLeaders
+08:04 – 08:19 | Свободное действие: Esports | Esports
+08:11 – 09:01 | Санузел: Volunteer | Volunteer
+08:13 – 09:44 | Патруль охраны | Guard
+08:16 – 08:29 | Свободное действие: Sport | Sport
+08:17 – 09:05 | Автомат: Art | Art
+08:20 – 08:43 | Автомат: Media | Media
+08:37 – 09:35 | Санузел: Esports | Esports
+08:47 – 08:53 | Завершение задачи: TeamLeaders | TeamLeaders
+08:56 – 09:26 | Задание: Security | Coordinator, Security
+09:00 – 09:42 | Санузел: Media | Media
+09:07 – 09:21 | Свободное действие: TeamLeaders | TeamLeaders
+09:08 – 10:03 | Санузел: Ecology | Ecology
+09:15 – 09:29 | Свободное действие: Art | Art
+09:32 – 09:37 | Завершение задачи: Security | Security
+09:35 – 09:49 | Свободное действие: Coordinator | Coordinator
+09:36 – 10:11 | Автомат: TeamLeaders | TeamLeaders
+09:44 – 09:57 | Свободное действие: Art | Art
+09:48 – 10:02 | Свободное действие: Esports | Esports
+09:50 – 10:04 | Свободное действие: Security | Security
+09:54 – 10:41 | Санузел: Media | Media
+10:10 – 11:51 | Патруль охраны | Guard
+10:14 – 10:59 | Санузел: Security | Security
+10:19 – 11:18 | Санузел: Esports | Esports
+10:20 – 11:08 | Автомат: Art | Art
+10:20 – 10:32 | Свободное действие: TeamLeaders | TeamLeaders
+10:21 – 10:36 | Свободное действие: Coordinator | Coordinator
+10:29 – 11:19 | Санузел: Ecology | Ecology
+10:47 – 11:00 | Свободное действие: TeamLeaders | TeamLeaders
+10:53 – 11:09 | Свободное действие: Coordinator | Coordinator
+11:00 – 11:13 | Свободное действие: Media | Media
+11:06 – 11:41 | Автомат: TeamLeaders | TeamLeaders
+11:11 – 11:24 | Свободное действие: Security | Security
+11:23 – 12:11 | Санузел: Media | Media
+11:25 – 11:43 | Свободное действие: Coordinator | Coordinator
+11:27 – 12:06 | Автомат: Esports | Esports
+11:48 – 12:48 | Автомат: Security | Security
+11:52 – 12:27 | Автомат: TeamLeaders | TeamLeaders
+12:01 – 12:16 | Свободное действие: Coordinator | Coordinator
+12:13 – 12:24 | Свободное действие: Guard | Guard

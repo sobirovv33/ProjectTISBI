@@ -1,0 +1,383 @@
+[
+  {
+    "file": "college_runtime.glb",
+    "animation_count": 411,
+    "all_animation_channels_and_original_binary_unchanged": true,
+    "camera_mounts": [
+      {
+        "camera": 1,
+        "wall": "ARCH_Wall_043_last",
+        "pivot": [
+          6.694999997019768,
+          2.23,
+          4.640000023841858
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 2,
+        "wall": "ARCH_Wall_041_body0",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          4.639999971389771
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 3,
+        "wall": "ARCH_Wall_044_last",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          11.559999992847443
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 4,
+        "wall": "ARCH_Wall_050_last",
+        "pivot": [
+          6.694999997019768,
+          2.23,
+          14.340000047683715
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 5,
+        "wall": "ARCH_Wall_051_last",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          21.059999952316286
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 6,
+        "wall": "ARCH_Wall_036_last",
+        "pivot": [
+          5.305000002980232,
+          2.23,
+          14.560000011920929
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 7,
+        "wall": "ARCH_Wall_062_last",
+        "pivot": [
+          18.994999997019768,
+          2.23,
+          24.310000095367432
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 8,
+        "wall": "ARCH_Wall_015_last",
+        "pivot": [
+          21.105000002980233,
+          2.23,
+          31.25
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      }
+    ],
+    "door_openings": [
+      "107",
+      "106",
+      "105",
+      "WT",
+      "MT",
+      "MED",
+      "108",
+      "109",
+      "110",
+      "111",
+      "104",
+      "103",
+      "102",
+      "101",
+      "114",
+      "113",
+      "112",
+      "EXTRA",
+      "ENTRANCE",
+      "GUARD"
+    ],
+    "skirting_pieces": 53,
+    "nodes_added": 257
+  },
+  {
+    "file": "college_demo.glb",
+    "animation_count": 1,
+    "all_animation_channels_and_original_binary_unchanged": true,
+    "camera_mounts": [
+      {
+        "camera": 1,
+        "wall": "ARCH_Wall_043_last",
+        "pivot": [
+          6.694999997019768,
+          2.23,
+          4.640000023841858
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 2,
+        "wall": "ARCH_Wall_041_body0",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          4.639999971389771
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 3,
+        "wall": "ARCH_Wall_044_last",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          11.559999992847443
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 4,
+        "wall": "ARCH_Wall_050_last",
+        "pivot": [
+          6.694999997019768,
+          2.23,
+          14.340000047683715
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 5,
+        "wall": "ARCH_Wall_051_last",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          21.059999952316286
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 6,
+        "wall": "ARCH_Wall_036_last",
+        "pivot": [
+          5.305000002980232,
+          2.23,
+          14.560000011920929
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 7,
+        "wall": "ARCH_Wall_062_last",
+        "pivot": [
+          18.994999997019768,
+          2.23,
+          24.310000095367432
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 8,
+        "wall": "ARCH_Wall_015_last",
+        "pivot": [
+          21.105000002980233,
+          2.23,
+          31.25
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      }
+    ],
+    "door_openings": [
+      "107",
+      "106",
+      "105",
+      "WT",
+      "MT",
+      "MED",
+      "108",
+      "109",
+      "110",
+      "111",
+      "104",
+      "103",
+      "102",
+      "101",
+      "114",
+      "113",
+      "112",
+      "EXTRA",
+      "ENTRANCE",
+      "GUARD"
+    ],
+    "skirting_pieces": 53,
+    "nodes_added": 257
+  },
+  {
+    "file": "college_parallel_tracks.glb",
+    "animation_count": 15,
+    "all_animation_channels_and_original_binary_unchanged": true,
+    "camera_mounts": [
+      {
+        "camera": 1,
+        "wall": "ARCH_Wall_043_last",
+        "pivot": [
+          6.694999997019768,
+          2.23,
+          4.640000023841858
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 2,
+        "wall": "ARCH_Wall_041_body0",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          4.639999971389771
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 3,
+        "wall": "ARCH_Wall_044_last",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          11.559999992847443
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 4,
+        "wall": "ARCH_Wall_050_last",
+        "pivot": [
+          6.694999997019768,
+          2.23,
+          14.340000047683715
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 5,
+        "wall": "ARCH_Wall_051_last",
+        "pivot": [
+          16.70500000298023,
+          2.23,
+          21.059999952316286
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 6,
+        "wall": "ARCH_Wall_036_last",
+        "pivot": [
+          5.305000002980232,
+          2.23,
+          14.560000011920929
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 7,
+        "wall": "ARCH_Wall_062_last",
+        "pivot": [
+          18.994999997019768,
+          2.23,
+          24.310000095367432
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": -90.0,
+        "clearance_m_including_v6_trim": 0.1
+      },
+      {
+        "camera": 8,
+        "wall": "ARCH_Wall_015_last",
+        "pivot": [
+          21.105000002980233,
+          2.23,
+          31.25
+        ],
+        "clearance_m": 0.1,
+        "axis_yaw_deg": 90.0,
+        "clearance_m_including_v6_trim": 0.1
+      }
+    ],
+    "door_openings": [
+      "107",
+      "106",
+      "105",
+      "WT",
+      "MT",
+      "MED",
+      "108",
+      "109",
+      "110",
+      "111",
+      "104",
+      "103",
+      "102",
+      "101",
+      "114",
+      "113",
+      "112",
+      "EXTRA",
+      "ENTRANCE",
+      "GUARD"
+    ],
+    "skirting_pieces": 53,
+    "nodes_added": 257
+  }
+]

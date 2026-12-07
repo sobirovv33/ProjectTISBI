@@ -1,0 +1,8834 @@
+{
+  "agents": [
+    {
+      "id": "Coordinator",
+      "room": "101",
+      "label": "Координатор",
+      "node": "Agent_Coordinator",
+      "home_xyz": [
+        21.7,
+        0.23454800374126433,
+        22.445
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Culture",
+      "room": "102",
+      "label": "Культ-масс",
+      "node": "Agent_Culture",
+      "home_xyz": [
+        21.7,
+        0.26871399585890765,
+        11.885
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Volunteer",
+      "room": "103",
+      "label": "Волонтёрство",
+      "node": "Agent_Volunteer",
+      "home_xyz": [
+        21.8,
+        0.27573200222396854,
+        8.805
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Sport",
+      "room": "104",
+      "label": "Спорт",
+      "node": "Agent_Sport",
+      "home_xyz": [
+        21.8,
+        0.2266499975323677,
+        5.905
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Esports",
+      "room": "105",
+      "label": "Киберспорт",
+      "node": "Agent_Esports",
+      "home_xyz": [
+        19.919999999999998,
+        0.2497499976754189,
+        -1.8149999999999997
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Media",
+      "room": "106",
+      "label": "Медиа",
+      "node": "Agent_Media",
+      "home_xyz": [
+        11.560000000000002,
+        0.24251200364732745,
+        -1.8149999999999997
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Science",
+      "room": "107",
+      "label": "Наука",
+      "node": "Agent_Science",
+      "home_xyz": [
+        2.2,
+        0.22290999493122093,
+        3.525
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "TeamLeaders",
+      "room": "108",
+      "label": "Тим-лидеры",
+      "node": "Agent_TeamLeaders",
+      "home_xyz": [
+        13.96,
+        0.21862000392913816,
+        5.785
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Art",
+      "room": "110",
+      "label": "Рисование",
+      "node": "Agent_Art",
+      "home_xyz": [
+        12.440000000000001,
+        0.27632599595379825,
+        15.485
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Security",
+      "room": "111",
+      "label": "ССБ",
+      "node": "Agent_Security",
+      "home_xyz": [
+        10.920000000000002,
+        0.20255999465703955,
+        20.365
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Ecology",
+      "room": "112",
+      "label": "Экология",
+      "node": "Agent_Ecology",
+      "home_xyz": [
+        11.850000000000001,
+        0.27205800225472454,
+        27.555
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Doctor",
+      "room": "MED",
+      "label": "Доктор",
+      "node": "Agent_Doctor",
+      "home_xyz": [
+        1.1,
+        0.21883999487638467,
+        21.055
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    },
+    {
+      "id": "Guard",
+      "room": "GUARD",
+      "label": "Охранник",
+      "node": "Agent_Guard",
+      "home_xyz": [
+        23.68,
+        0.15633999562144268,
+        29.305
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Think",
+        "Wave",
+        "Work",
+        "Listen",
+        "SitDown",
+        "SitIdle",
+        "StandUp",
+        "Typing",
+        "Read",
+        "Write",
+        "DrinkCoffee",
+        "Handshake",
+        "PhoneCall",
+        "Celebrate",
+        "WalkUpstairs",
+        "WalkDownstairs",
+        "Eat",
+        "BuyDrink",
+        "Headache",
+        "Examine",
+        "GivePill",
+        "TakePill",
+        "WashHands",
+        "WatchCameras",
+        "FreeGesture"
+      ]
+    }
+  ],
+  "duration_seconds": 780.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Начало: все за рабочими местами",
+      "start": 0
+    },
+    {
+      "scene": 2,
+      "title": "Задание: Culture",
+      "start": 2.0
+    },
+    {
+      "scene": 6,
+      "title": "Санузел: Ecology",
+      "start": 4.0
+    },
+    {
+      "scene": 4,
+      "title": "Автомат: Media",
+      "start": 5.0
+    },
+    {
+      "scene": 3,
+      "title": "Встреча в 109",
+      "start": 7.0
+    },
+    {
+      "scene": 9,
+      "title": "Свободное действие: Security",
+      "start": 9.0
+    },
+    {
+      "scene": 8,
+      "title": "Патруль охраны",
+      "start": 14.5
+    },
+    {
+      "scene": 5,
+      "title": "Совместный обед 114",
+      "start": 20.0
+    },
+    {
+      "scene": 7,
+      "title": "Медпункт: осмотр и выздоровление",
+      "start": 28.0
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Задание: Culture",
+      "participants": [
+        "Coordinator",
+        "Culture"
+      ],
+      "start": 2.0,
+      "end": 44.75,
+      "start_by_agent": {
+        "Coordinator": 2.0,
+        "Culture": 18.25
+      }
+    },
+    {
+      "name": "Санузел: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 4.0,
+      "end": 59.375,
+      "start_by_agent": {
+        "Ecology": 4.0
+      }
+    },
+    {
+      "name": "Автомат: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 5.0,
+      "end": 27.25,
+      "start_by_agent": {
+        "Media": 5.0
+      }
+    },
+    {
+      "name": "Встреча в 109",
+      "participants": [
+        "Volunteer",
+        "TeamLeaders"
+      ],
+      "start": 7.0,
+      "end": 45.125,
+      "start_by_agent": {
+        "Volunteer": 7.0,
+        "TeamLeaders": 10.875
+      }
+    },
+    {
+      "name": "Свободное действие: Security",
+      "participants": [
+        "Security"
+      ],
+      "start": 9.0,
+      "end": 20.5,
+      "start_by_agent": {
+        "Security": 9.0
+      }
+    },
+    {
+      "name": "Патруль охраны",
+      "participants": [
+        "Guard"
+      ],
+      "start": 14.5,
+      "end": 105.5,
+      "start_by_agent": {
+        "Guard": 14.5
+      }
+    },
+    {
+      "name": "Совместный обед 114",
+      "participants": [
+        "Sport",
+        "Art",
+        "Science"
+      ],
+      "start": 20.0,
+      "end": 110.25,
+      "start_by_agent": {
+        "Sport": 20.0,
+        "Art": 20.625,
+        "Science": 22.5
+      }
+    },
+    {
+      "name": "Медпункт: осмотр и выздоровление",
+      "participants": [
+        "Doctor",
+        "Esports"
+      ],
+      "start": 28.0,
+      "end": 114.75,
+      "start_by_agent": {
+        "Doctor": 57.875,
+        "Esports": 28.0
+      }
+    },
+    {
+      "name": "Завершение задачи: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 44.75,
+      "end": 50.25,
+      "start_by_agent": {
+        "Culture": 44.75
+      }
+    },
+    {
+      "name": "Задание: Science",
+      "participants": [
+        "Coordinator",
+        "Science"
+      ],
+      "start": 82.5,
+      "end": 154.5,
+      "start_by_agent": {
+        "Coordinator": 82.5,
+        "Science": 112.125
+      }
+    },
+    {
+      "name": "Свободное действие: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 87.75,
+      "end": 102.0,
+      "start_by_agent": {
+        "Culture": 87.75
+      }
+    },
+    {
+      "name": "Свободное действие: Guard",
+      "participants": [
+        "Guard"
+      ],
+      "start": 113.75,
+      "end": 124.375,
+      "start_by_agent": {
+        "Guard": 113.75
+      }
+    },
+    {
+      "name": "Свободное действие: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 117.875,
+      "end": 131.0,
+      "start_by_agent": {
+        "Culture": 117.875
+      }
+    },
+    {
+      "name": "Свободное действие: Doctor",
+      "participants": [
+        "Doctor"
+      ],
+      "start": 130.0,
+      "end": 146.875,
+      "start_by_agent": {
+        "Doctor": 130.0
+      }
+    },
+    {
+      "name": "Завершение задачи: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 140.625,
+      "end": 146.125,
+      "start_by_agent": {
+        "Science": 140.625
+      }
+    },
+    {
+      "name": "Патруль охраны",
+      "participants": [
+        "Guard"
+      ],
+      "start": 145.625,
+      "end": 237.0,
+      "start_by_agent": {
+        "Guard": 145.625
+      }
+    },
+    {
+      "name": "Санузел: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 148.75,
+      "end": 196.875,
+      "start_by_agent": {
+        "Culture": 148.75
+      }
+    },
+    {
+      "name": "Задание: Volunteer",
+      "participants": [
+        "Coordinator",
+        "Volunteer"
+      ],
+      "start": 157.75,
+      "end": 206.5,
+      "start_by_agent": {
+        "Coordinator": 157.75,
+        "Volunteer": 179.125
+      }
+    },
+    {
+      "name": "Свободное действие: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 162.5,
+      "end": 176.5,
+      "start_by_agent": {
+        "Science": 162.5
+      }
+    },
+    {
+      "name": "Свободное действие: Doctor",
+      "participants": [
+        "Doctor"
+      ],
+      "start": 163.0,
+      "end": 177.5,
+      "start_by_agent": {
+        "Doctor": 163.0
+      }
+    },
+    {
+      "name": "Санузел: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 190.25,
+      "end": 219.375,
+      "start_by_agent": {
+        "Science": 190.25
+      }
+    },
+    {
+      "name": "Свободное действие: Doctor",
+      "participants": [
+        "Doctor"
+      ],
+      "start": 203.0,
+      "end": 219.0,
+      "start_by_agent": {
+        "Doctor": 203.0
+      }
+    },
+    {
+      "name": "Завершение задачи: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 206.75,
+      "end": 212.25,
+      "start_by_agent": {
+        "Volunteer": 206.75
+      }
+    },
+    {
+      "name": "Задание: Sport",
+      "participants": [
+        "Coordinator",
+        "Sport"
+      ],
+      "start": 208.75,
+      "end": 260.0,
+      "start_by_agent": {
+        "Coordinator": 208.75,
+        "Sport": 227.75
+      }
+    },
+    {
+      "name": "Свободное действие: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 209.25,
+      "end": 221.875,
+      "start_by_agent": {
+        "Culture": 209.25
+      }
+    },
+    {
+      "name": "Свободное действие: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 226.875,
+      "end": 238.75,
+      "start_by_agent": {
+        "Volunteer": 226.875
+      }
+    },
+    {
+      "name": "Санузел: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 231.625,
+      "end": 260.75,
+      "start_by_agent": {
+        "Science": 231.625
+      }
+    },
+    {
+      "name": "Свободное действие: Doctor",
+      "participants": [
+        "Doctor"
+      ],
+      "start": 240.75,
+      "end": 258.75,
+      "start_by_agent": {
+        "Doctor": 240.75
+      }
+    },
+    {
+      "name": "Санузел: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 241.5,
+      "end": 289.625,
+      "start_by_agent": {
+        "Culture": 241.5
+      }
+    },
+    {
+      "name": "Санузел: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 244.125,
+      "end": 292.0,
+      "start_by_agent": {
+        "Volunteer": 244.125
+      }
+    },
+    {
+      "name": "Патруль охраны",
+      "participants": [
+        "Guard"
+      ],
+      "start": 257.125,
+      "end": 348.125,
+      "start_by_agent": {
+        "Guard": 257.125
+      }
+    },
+    {
+      "name": "Завершение задачи: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 259.25,
+      "end": 264.75,
+      "start_by_agent": {
+        "Sport": 259.25
+      }
+    },
+    {
+      "name": "Задание: Ecology",
+      "participants": [
+        "Coordinator",
+        "Ecology"
+      ],
+      "start": 264.0,
+      "end": 293.25,
+      "start_by_agent": {
+        "Coordinator": 264.0,
+        "Ecology": 269.5
+      }
+    },
+    {
+      "name": "Свободное действие: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 271.625,
+      "end": 285.25,
+      "start_by_agent": {
+        "Sport": 271.625
+      }
+    },
+    {
+      "name": "Санузел: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 275.5,
+      "end": 304.625,
+      "start_by_agent": {
+        "Science": 275.5
+      }
+    },
+    {
+      "name": "Свободное действие: Doctor",
+      "participants": [
+        "Doctor"
+      ],
+      "start": 286.5,
+      "end": 302.0,
+      "start_by_agent": {
+        "Doctor": 286.5
+      }
+    },
+    {
+      "name": "Задание: Art",
+      "participants": [
+        "Coordinator",
+        "Art"
+      ],
+      "start": 297.125,
+      "end": 339.625,
+      "start_by_agent": {
+        "Coordinator": 297.125,
+        "Art": 311.5
+      }
+    },
+    {
+      "name": "Свободное действие: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 299.125,
+      "end": 312.625,
+      "start_by_agent": {
+        "Sport": 299.125
+      }
+    },
+    {
+      "name": "Завершение задачи: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 300.125,
+      "end": 305.625,
+      "start_by_agent": {
+        "Ecology": 300.125
+      }
+    },
+    {
+      "name": "Автомат: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 301.75,
+      "end": 351.75,
+      "start_by_agent": {
+        "Culture": 301.75
+      }
+    },
+    {
+      "name": "Санузел: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 304.25,
+      "end": 353.625,
+      "start_by_agent": {
+        "Volunteer": 304.25
+      }
+    },
+    {
+      "name": "Свободное действие: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 319.0,
+      "end": 334.875,
+      "start_by_agent": {
+        "Ecology": 319.0
+      }
+    },
+    {
+      "name": "Санузел: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 322.5,
+      "end": 358.375,
+      "start_by_agent": {
+        "Science": 322.5
+      }
+    },
+    {
+      "name": "Автомат: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 324.5,
+      "end": 361.5,
+      "start_by_agent": {
+        "Sport": 324.5
+      }
+    },
+    {
+      "name": "Свободное действие: Doctor",
+      "participants": [
+        "Doctor"
+      ],
+      "start": 329.25,
+      "end": 345.25,
+      "start_by_agent": {
+        "Doctor": 329.25
+      }
+    },
+    {
+      "name": "Завершение задачи: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 339.625,
+      "end": 345.125,
+      "start_by_agent": {
+        "Art": 339.625
+      }
+    },
+    {
+      "name": "Задание: Media",
+      "participants": [
+        "Coordinator",
+        "Media"
+      ],
+      "start": 342.75,
+      "end": 410.25,
+      "start_by_agent": {
+        "Coordinator": 342.75,
+        "Media": 369.625
+      }
+    },
+    {
+      "name": "Свободное действие: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 344.125,
+      "end": 361.125,
+      "start_by_agent": {
+        "Ecology": 344.125
+      }
+    },
+    {
+      "name": "Свободное действие: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 357.25,
+      "end": 372.375,
+      "start_by_agent": {
+        "Art": 357.25
+      }
+    },
+    {
+      "name": "Свободное действие: Culture",
+      "participants": [
+        "Culture"
+      ],
+      "start": 371.375,
+      "end": 387.25,
+      "start_by_agent": {
+        "Culture": 371.375
+      }
+    },
+    {
+      "name": "Санузел: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 371.625,
+      "end": 421.125,
+      "start_by_agent": {
+        "Ecology": 371.625
+      }
+    },
+    {
+      "name": "Свободное действие: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 371.875,
+      "end": 383.625,
+      "start_by_agent": {
+        "Volunteer": 371.875
+      }
+    },
+    {
+      "name": "Патруль охраны",
+      "participants": [
+        "Guard"
+      ],
+      "start": 373.625,
+      "end": 464.625,
+      "start_by_agent": {
+        "Guard": 373.625
+      }
+    },
+    {
+      "name": "Санузел: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 374.125,
+      "end": 429.0,
+      "start_by_agent": {
+        "Sport": 374.125
+      }
+    },
+    {
+      "name": "Свободное действие: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 376.0,
+      "end": 388.25,
+      "start_by_agent": {
+        "Science": 376.0
+      }
+    },
+    {
+      "name": "Автомат: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 382.875,
+      "end": 430.625,
+      "start_by_agent": {
+        "Art": 382.875
+      }
+    },
+    {
+      "name": "Свободное действие: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 392.5,
+      "end": 406.875,
+      "start_by_agent": {
+        "Volunteer": 392.5
+      }
+    },
+    {
+      "name": "Завершение задачи: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 397.125,
+      "end": 402.625,
+      "start_by_agent": {
+        "Media": 397.125
+      }
+    },
+    {
+      "name": "Санузел: Science",
+      "participants": [
+        "Science"
+      ],
+      "start": 408.125,
+      "end": 437.25,
+      "start_by_agent": {
+        "Science": 408.125
+      }
+    },
+    {
+      "name": "Свободное действие: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 412.25,
+      "end": 425.0,
+      "start_by_agent": {
+        "Media": 412.25
+      }
+    },
+    {
+      "name": "Задание: Esports",
+      "participants": [
+        "Coordinator",
+        "Esports"
+      ],
+      "start": 413.0,
+      "end": 478.875,
+      "start_by_agent": {
+        "Coordinator": 413.0,
+        "Esports": 441.875
+      }
+    },
+    {
+      "name": "Санузел: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 425.5,
+      "end": 473.375,
+      "start_by_agent": {
+        "Volunteer": 425.5
+      }
+    },
+    {
+      "name": "Свободное действие: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 429.625,
+      "end": 447.125,
+      "start_by_agent": {
+        "Ecology": 429.625
+      }
+    },
+    {
+      "name": "Санузел: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 439.25,
+      "end": 486.75,
+      "start_by_agent": {
+        "Media": 439.25
+      }
+    },
+    {
+      "name": "Свободное действие: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 440.375,
+      "end": 453.0,
+      "start_by_agent": {
+        "Sport": 440.375
+      }
+    },
+    {
+      "name": "Свободное действие: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 445.875,
+      "end": 461.125,
+      "start_by_agent": {
+        "Art": 445.875
+      }
+    },
+    {
+      "name": "Автомат: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 459.5,
+      "end": 523.5,
+      "start_by_agent": {
+        "Ecology": 459.5
+      }
+    },
+    {
+      "name": "Завершение задачи: Esports",
+      "participants": [
+        "Esports"
+      ],
+      "start": 464.5,
+      "end": 470.0,
+      "start_by_agent": {
+        "Esports": 464.5
+      }
+    },
+    {
+      "name": "Свободное действие: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 470.375,
+      "end": 482.0,
+      "start_by_agent": {
+        "Sport": 470.375
+      }
+    },
+    {
+      "name": "Задание: TeamLeaders",
+      "participants": [
+        "Coordinator",
+        "TeamLeaders"
+      ],
+      "start": 481.875,
+      "end": 532.875,
+      "start_by_agent": {
+        "Coordinator": 481.875,
+        "TeamLeaders": 500.25
+      }
+    },
+    {
+      "name": "Свободное действие: Esports",
+      "participants": [
+        "Esports"
+      ],
+      "start": 484.625,
+      "end": 499.625,
+      "start_by_agent": {
+        "Esports": 484.625
+      }
+    },
+    {
+      "name": "Санузел: Volunteer",
+      "participants": [
+        "Volunteer"
+      ],
+      "start": 491.875,
+      "end": 541.75,
+      "start_by_agent": {
+        "Volunteer": 491.875
+      }
+    },
+    {
+      "name": "Патруль охраны",
+      "participants": [
+        "Guard"
+      ],
+      "start": 493.375,
+      "end": 584.375,
+      "start_by_agent": {
+        "Guard": 493.375
+      }
+    },
+    {
+      "name": "Свободное действие: Sport",
+      "participants": [
+        "Sport"
+      ],
+      "start": 496.75,
+      "end": 509.875,
+      "start_by_agent": {
+        "Sport": 496.75
+      }
+    },
+    {
+      "name": "Автомат: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 497.5,
+      "end": 545.25,
+      "start_by_agent": {
+        "Art": 497.5
+      }
+    },
+    {
+      "name": "Автомат: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 500.75,
+      "end": 523.0,
+      "start_by_agent": {
+        "Media": 500.75
+      }
+    },
+    {
+      "name": "Санузел: Esports",
+      "participants": [
+        "Esports"
+      ],
+      "start": 517.5,
+      "end": 575.625,
+      "start_by_agent": {
+        "Esports": 517.5
+      }
+    },
+    {
+      "name": "Завершение задачи: TeamLeaders",
+      "participants": [
+        "TeamLeaders"
+      ],
+      "start": 527.875,
+      "end": 533.375,
+      "start_by_agent": {
+        "TeamLeaders": 527.875
+      }
+    },
+    {
+      "name": "Задание: Security",
+      "participants": [
+        "Coordinator",
+        "Security"
+      ],
+      "start": 536.0,
+      "end": 566.0,
+      "start_by_agent": {
+        "Coordinator": 536.0,
+        "Security": 542.375
+      }
+    },
+    {
+      "name": "Санузел: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 540.25,
+      "end": 582.125,
+      "start_by_agent": {
+        "Media": 540.25
+      }
+    },
+    {
+      "name": "Свободное действие: TeamLeaders",
+      "participants": [
+        "TeamLeaders"
+      ],
+      "start": 547.75,
+      "end": 561.75,
+      "start_by_agent": {
+        "TeamLeaders": 547.75
+      }
+    },
+    {
+      "name": "Санузел: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 548.25,
+      "end": 603.625,
+      "start_by_agent": {
+        "Ecology": 548.25
+      }
+    },
+    {
+      "name": "Свободное действие: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 555.5,
+      "end": 569.75,
+      "start_by_agent": {
+        "Art": 555.5
+      }
+    },
+    {
+      "name": "Завершение задачи: Security",
+      "participants": [
+        "Security"
+      ],
+      "start": 572.375,
+      "end": 577.875,
+      "start_by_agent": {
+        "Security": 572.375
+      }
+    },
+    {
+      "name": "Свободное действие: Coordinator",
+      "participants": [
+        "Coordinator"
+      ],
+      "start": 575.0,
+      "end": 589.25,
+      "start_by_agent": {
+        "Coordinator": 575.0
+      }
+    },
+    {
+      "name": "Автомат: TeamLeaders",
+      "participants": [
+        "TeamLeaders"
+      ],
+      "start": 576.5,
+      "end": 611.5,
+      "start_by_agent": {
+        "TeamLeaders": 576.5
+      }
+    },
+    {
+      "name": "Свободное действие: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 584.875,
+      "end": 597.875,
+      "start_by_agent": {
+        "Art": 584.875
+      }
+    },
+    {
+      "name": "Свободное действие: Esports",
+      "participants": [
+        "Esports"
+      ],
+      "start": 588.375,
+      "end": 602.625,
+      "start_by_agent": {
+        "Esports": 588.375
+      }
+    },
+    {
+      "name": "Свободное действие: Security",
+      "participants": [
+        "Security"
+      ],
+      "start": 590.125,
+      "end": 604.375,
+      "start_by_agent": {
+        "Security": 590.125
+      }
+    },
+    {
+      "name": "Санузел: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 594.375,
+      "end": 641.875,
+      "start_by_agent": {
+        "Media": 594.375
+      }
+    },
+    {
+      "name": "Патруль охраны",
+      "participants": [
+        "Guard"
+      ],
+      "start": 610.75,
+      "end": 711.5,
+      "start_by_agent": {
+        "Guard": 610.75
+      }
+    },
+    {
+      "name": "Санузел: Security",
+      "participants": [
+        "Security"
+      ],
+      "start": 614.25,
+      "end": 659.625,
+      "start_by_agent": {
+        "Security": 614.25
+      }
+    },
+    {
+      "name": "Санузел: Esports",
+      "participants": [
+        "Esports"
+      ],
+      "start": 619.875,
+      "end": 678.0,
+      "start_by_agent": {
+        "Esports": 619.875
+      }
+    },
+    {
+      "name": "Автомат: Art",
+      "participants": [
+        "Art"
+      ],
+      "start": 620.5,
+      "end": 668.25,
+      "start_by_agent": {
+        "Art": 620.5
+      }
+    },
+    {
+      "name": "Свободное действие: TeamLeaders",
+      "participants": [
+        "TeamLeaders"
+      ],
+      "start": 620.75,
+      "end": 632.75,
+      "start_by_agent": {
+        "TeamLeaders": 620.75
+      }
+    },
+    {
+      "name": "Свободное действие: Coordinator",
+      "participants": [
+        "Coordinator"
+      ],
+      "start": 621.875,
+      "end": 636.125,
+      "start_by_agent": {
+        "Coordinator": 621.875
+      }
+    },
+    {
+      "name": "Санузел: Ecology",
+      "participants": [
+        "Ecology"
+      ],
+      "start": 629.75,
+      "end": 679.25,
+      "start_by_agent": {
+        "Ecology": 629.75
+      }
+    },
+    {
+      "name": "Свободное действие: TeamLeaders",
+      "participants": [
+        "TeamLeaders"
+      ],
+      "start": 647.25,
+      "end": 660.375,
+      "start_by_agent": {
+        "TeamLeaders": 647.25
+      }
+    },
+    {
+      "name": "Свободное действие: Coordinator",
+      "participants": [
+        "Coordinator"
+      ],
+      "start": 653.625,
+      "end": 669.0,
+      "start_by_agent": {
+        "Coordinator": 653.625
+      }
+    },
+    {
+      "name": "Свободное действие: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 660.125,
+      "end": 673.625,
+      "start_by_agent": {
+        "Media": 660.125
+      }
+    },
+    {
+      "name": "Автомат: TeamLeaders",
+      "participants": [
+        "TeamLeaders"
+      ],
+      "start": 666.375,
+      "end": 701.375,
+      "start_by_agent": {
+        "TeamLeaders": 666.375
+      }
+    },
+    {
+      "name": "Свободное действие: Security",
+      "participants": [
+        "Security"
+      ],
+      "start": 671.125,
+      "end": 684.875,
+      "start_by_agent": {
+        "Security": 671.125
+      }
+    },
+    {
+      "name": "Санузел: Media",
+      "participants": [
+        "Media"
+      ],
+      "start": 683.875,
+      "end": 731.375,
+      "start_by_agent": {
+        "Media": 683.875
+      }
+    },
+    {
+      "name": "Свободное действие: Coordinator",
+      "participants": [
+        "Coordinator"
+      ],
+      "start": 685.875,
+      "end": 703.875,
+      "start_by_agent": {
+        "Coordinator": 685.875
+      }
+    },
+    {
+      "name": "Автомат: Esports",
+      "participants": [
+        "Esports"
+      ],
+      "start": 687.0,
+      "end": 726.25,
+      "start_by_agent": {
+        "Esports": 687.0
+      }
+    },
+    {
+      "name": "Автомат: Security",
+      "participants": [
+        "Security"
+      ],
+      "start": 708.875,
+      "end": 768.625,
+      "start_by_agent": {
+        "Security": 708.875
+      }
+    },
+    {
+      "name": "Автомат: TeamLeaders",
+      "participants": [
+        "TeamLeaders"
+      ],
+      "start": 712.125,
+      "end": 747.125,
+      "start_by_agent": {
+        "TeamLeaders": 712.125
+      }
+    },
+    {
+      "name": "Свободное действие: Coordinator",
+      "participants": [
+        "Coordinator"
+      ],
+      "start": 721.75,
+      "end": 736.25,
+      "start_by_agent": {
+        "Coordinator": 721.75
+      }
+    },
+    {
+      "name": "Свободное действие: Guard",
+      "participants": [
+        "Guard"
+      ],
+      "start": 733.875,
+      "end": 744.875,
+      "start_by_agent": {
+        "Guard": 733.875
+      }
+    }
+  ],
+  "agent_activity": {
+    "Coordinator": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "action": "Typing"
+      },
+      {
+        "start": 2.0,
+        "end": 3.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 3.5,
+        "end": 18.375,
+        "action": "Walk"
+      },
+      {
+        "start": 18.375,
+        "end": 21.125,
+        "action": "Idle"
+      },
+      {
+        "start": 21.125,
+        "end": 23.625,
+        "action": "Talk"
+      },
+      {
+        "start": 23.625,
+        "end": 26.125,
+        "action": "Listen"
+      },
+      {
+        "start": 26.125,
+        "end": 28.375,
+        "action": "Idle"
+      },
+      {
+        "start": 28.375,
+        "end": 43.25,
+        "action": "Walk"
+      },
+      {
+        "start": 43.25,
+        "end": 44.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 44.75,
+        "end": 48.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 48.875,
+        "end": 61.0,
+        "action": "Typing"
+      },
+      {
+        "start": 61.0,
+        "end": 67.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 67.25,
+        "end": 82.5,
+        "action": "Typing"
+      },
+      {
+        "start": 82.5,
+        "end": 84.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 84.0,
+        "end": 116.0,
+        "action": "Walk"
+      },
+      {
+        "start": 116.0,
+        "end": 118.5,
+        "action": "Talk"
+      },
+      {
+        "start": 118.5,
+        "end": 121.0,
+        "action": "Listen"
+      },
+      {
+        "start": 121.0,
+        "end": 153.0,
+        "action": "Walk"
+      },
+      {
+        "start": 153.0,
+        "end": 154.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 154.5,
+        "end": 157.75,
+        "action": "Typing"
+      },
+      {
+        "start": 157.75,
+        "end": 159.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 159.25,
+        "end": 178.125,
+        "action": "Walk"
+      },
+      {
+        "start": 178.125,
+        "end": 181.125,
+        "action": "Idle"
+      },
+      {
+        "start": 181.125,
+        "end": 183.625,
+        "action": "Talk"
+      },
+      {
+        "start": 183.625,
+        "end": 186.125,
+        "action": "Listen"
+      },
+      {
+        "start": 186.125,
+        "end": 205.0,
+        "action": "Walk"
+      },
+      {
+        "start": 205.0,
+        "end": 206.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 206.5,
+        "end": 208.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 208.75,
+        "end": 210.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 210.25,
+        "end": 231.875,
+        "action": "Walk"
+      },
+      {
+        "start": 231.875,
+        "end": 234.375,
+        "action": "Talk"
+      },
+      {
+        "start": 234.375,
+        "end": 236.875,
+        "action": "Listen"
+      },
+      {
+        "start": 236.875,
+        "end": 258.5,
+        "action": "Walk"
+      },
+      {
+        "start": 258.5,
+        "end": 260.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 260.0,
+        "end": 264.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 264.0,
+        "end": 265.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 265.5,
+        "end": 276.125,
+        "action": "Walk"
+      },
+      {
+        "start": 276.125,
+        "end": 278.625,
+        "action": "Talk"
+      },
+      {
+        "start": 278.625,
+        "end": 281.125,
+        "action": "Listen"
+      },
+      {
+        "start": 281.125,
+        "end": 291.75,
+        "action": "Walk"
+      },
+      {
+        "start": 291.75,
+        "end": 293.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 293.25,
+        "end": 295.0,
+        "action": "Typing"
+      },
+      {
+        "start": 295.0,
+        "end": 297.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 297.125,
+        "end": 298.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 298.625,
+        "end": 315.875,
+        "action": "Walk"
+      },
+      {
+        "start": 315.875,
+        "end": 318.375,
+        "action": "Talk"
+      },
+      {
+        "start": 318.375,
+        "end": 320.875,
+        "action": "Listen"
+      },
+      {
+        "start": 320.875,
+        "end": 338.125,
+        "action": "Walk"
+      },
+      {
+        "start": 338.125,
+        "end": 339.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 339.625,
+        "end": 342.75,
+        "action": "Typing"
+      },
+      {
+        "start": 342.75,
+        "end": 344.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 344.25,
+        "end": 374.0,
+        "action": "Walk"
+      },
+      {
+        "start": 374.0,
+        "end": 376.5,
+        "action": "Talk"
+      },
+      {
+        "start": 376.5,
+        "end": 379.0,
+        "action": "Listen"
+      },
+      {
+        "start": 379.0,
+        "end": 408.75,
+        "action": "Walk"
+      },
+      {
+        "start": 408.75,
+        "end": 410.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 410.25,
+        "end": 413.0,
+        "action": "Typing"
+      },
+      {
+        "start": 413.0,
+        "end": 414.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 414.5,
+        "end": 441.375,
+        "action": "Walk"
+      },
+      {
+        "start": 441.375,
+        "end": 444.125,
+        "action": "Idle"
+      },
+      {
+        "start": 444.125,
+        "end": 446.625,
+        "action": "Talk"
+      },
+      {
+        "start": 446.625,
+        "end": 449.125,
+        "action": "Listen"
+      },
+      {
+        "start": 449.125,
+        "end": 450.5,
+        "action": "Idle"
+      },
+      {
+        "start": 450.5,
+        "end": 477.375,
+        "action": "Walk"
+      },
+      {
+        "start": 477.375,
+        "end": 478.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 478.875,
+        "end": 481.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 481.875,
+        "end": 483.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 483.375,
+        "end": 504.875,
+        "action": "Walk"
+      },
+      {
+        "start": 504.875,
+        "end": 507.375,
+        "action": "Talk"
+      },
+      {
+        "start": 507.375,
+        "end": 509.875,
+        "action": "Listen"
+      },
+      {
+        "start": 509.875,
+        "end": 531.375,
+        "action": "Walk"
+      },
+      {
+        "start": 531.375,
+        "end": 532.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 532.875,
+        "end": 533.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 533.125,
+        "end": 536.0,
+        "action": "Typing"
+      },
+      {
+        "start": 536.0,
+        "end": 537.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 537.5,
+        "end": 548.5,
+        "action": "Walk"
+      },
+      {
+        "start": 548.5,
+        "end": 551.0,
+        "action": "Talk"
+      },
+      {
+        "start": 551.0,
+        "end": 553.5,
+        "action": "Listen"
+      },
+      {
+        "start": 553.5,
+        "end": 564.5,
+        "action": "Walk"
+      },
+      {
+        "start": 564.5,
+        "end": 566.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 566.0,
+        "end": 573.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 573.625,
+        "end": 575.0,
+        "action": "Typing"
+      },
+      {
+        "start": 575.0,
+        "end": 576.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 576.5,
+        "end": 580.5,
+        "action": "Walk"
+      },
+      {
+        "start": 580.5,
+        "end": 583.75,
+        "action": "Wave"
+      },
+      {
+        "start": 583.75,
+        "end": 587.75,
+        "action": "Walk"
+      },
+      {
+        "start": 587.75,
+        "end": 589.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 589.25,
+        "end": 601.0,
+        "action": "Typing"
+      },
+      {
+        "start": 601.0,
+        "end": 607.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 607.875,
+        "end": 621.875,
+        "action": "Typing"
+      },
+      {
+        "start": 621.875,
+        "end": 623.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 623.375,
+        "end": 627.375,
+        "action": "Walk"
+      },
+      {
+        "start": 627.375,
+        "end": 630.625,
+        "action": "Think"
+      },
+      {
+        "start": 630.625,
+        "end": 634.625,
+        "action": "Walk"
+      },
+      {
+        "start": 634.625,
+        "end": 636.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 636.125,
+        "end": 637.0,
+        "action": "Typing"
+      },
+      {
+        "start": 637.0,
+        "end": 641.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 641.5,
+        "end": 653.625,
+        "action": "Typing"
+      },
+      {
+        "start": 653.625,
+        "end": 655.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 655.125,
+        "end": 659.125,
+        "action": "Walk"
+      },
+      {
+        "start": 659.125,
+        "end": 663.5,
+        "action": "Think"
+      },
+      {
+        "start": 663.5,
+        "end": 667.5,
+        "action": "Walk"
+      },
+      {
+        "start": 667.5,
+        "end": 669.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 669.0,
+        "end": 673.0,
+        "action": "Typing"
+      },
+      {
+        "start": 673.0,
+        "end": 678.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 678.75,
+        "end": 685.875,
+        "action": "Typing"
+      },
+      {
+        "start": 685.875,
+        "end": 687.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 687.375,
+        "end": 691.375,
+        "action": "Walk"
+      },
+      {
+        "start": 691.375,
+        "end": 698.375,
+        "action": "Think"
+      },
+      {
+        "start": 698.375,
+        "end": 702.375,
+        "action": "Walk"
+      },
+      {
+        "start": 702.375,
+        "end": 703.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 703.875,
+        "end": 721.75,
+        "action": "Typing"
+      },
+      {
+        "start": 721.75,
+        "end": 723.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 723.25,
+        "end": 727.25,
+        "action": "Walk"
+      },
+      {
+        "start": 727.25,
+        "end": 730.75,
+        "action": "Wave"
+      },
+      {
+        "start": 730.75,
+        "end": 734.75,
+        "action": "Walk"
+      },
+      {
+        "start": 734.75,
+        "end": 736.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 736.25,
+        "end": 763.0,
+        "action": "Typing"
+      },
+      {
+        "start": 763.0,
+        "end": 770.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 770.375,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Culture": [
+      {
+        "start": 0.0,
+        "end": 18.25,
+        "action": "Typing"
+      },
+      {
+        "start": 18.25,
+        "end": 19.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 19.75,
+        "end": 21.125,
+        "action": "Walk"
+      },
+      {
+        "start": 21.125,
+        "end": 23.625,
+        "action": "Listen"
+      },
+      {
+        "start": 23.625,
+        "end": 26.125,
+        "action": "Talk"
+      },
+      {
+        "start": 26.125,
+        "end": 27.5,
+        "action": "Walk"
+      },
+      {
+        "start": 27.5,
+        "end": 29.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 29.0,
+        "end": 31.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 31.125,
+        "end": 44.75,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 44.75,
+        "end": 46.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 46.25,
+        "end": 48.75,
+        "action": "Celebrate"
+      },
+      {
+        "start": 48.75,
+        "end": 50.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 50.25,
+        "end": 61.0,
+        "action": "Typing"
+      },
+      {
+        "start": 61.0,
+        "end": 67.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 67.125,
+        "end": 87.75,
+        "action": "Typing"
+      },
+      {
+        "start": 87.75,
+        "end": 89.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 89.25,
+        "end": 92.25,
+        "action": "Walk"
+      },
+      {
+        "start": 92.25,
+        "end": 97.5,
+        "action": "Wave"
+      },
+      {
+        "start": 97.5,
+        "end": 100.5,
+        "action": "Walk"
+      },
+      {
+        "start": 100.5,
+        "end": 102.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 102.0,
+        "end": 115.0,
+        "action": "Typing"
+      },
+      {
+        "start": 115.0,
+        "end": 117.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 117.875,
+        "end": 119.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 119.375,
+        "end": 122.375,
+        "action": "Walk"
+      },
+      {
+        "start": 122.375,
+        "end": 126.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 126.5,
+        "end": 129.5,
+        "action": "Walk"
+      },
+      {
+        "start": 129.5,
+        "end": 131.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 131.0,
+        "end": 133.0,
+        "action": "Typing"
+      },
+      {
+        "start": 133.0,
+        "end": 139.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 139.625,
+        "end": 148.75,
+        "action": "Typing"
+      },
+      {
+        "start": 148.75,
+        "end": 150.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 150.25,
+        "end": 168.25,
+        "action": "Walk"
+      },
+      {
+        "start": 168.25,
+        "end": 172.25,
+        "action": "Idle"
+      },
+      {
+        "start": 172.25,
+        "end": 172.875,
+        "action": "Walk"
+      },
+      {
+        "start": 172.875,
+        "end": 176.875,
+        "action": "WashHands"
+      },
+      {
+        "start": 176.875,
+        "end": 195.375,
+        "action": "Walk"
+      },
+      {
+        "start": 195.375,
+        "end": 196.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 196.875,
+        "end": 205.0,
+        "action": "Typing"
+      },
+      {
+        "start": 205.0,
+        "end": 209.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 209.25,
+        "end": 210.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 210.75,
+        "end": 213.75,
+        "action": "Walk"
+      },
+      {
+        "start": 213.75,
+        "end": 217.375,
+        "action": "Think"
+      },
+      {
+        "start": 217.375,
+        "end": 220.375,
+        "action": "Walk"
+      },
+      {
+        "start": 220.375,
+        "end": 221.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 221.875,
+        "end": 223.0,
+        "action": "Typing"
+      },
+      {
+        "start": 223.0,
+        "end": 230.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 230.875,
+        "end": 241.5,
+        "action": "Typing"
+      },
+      {
+        "start": 241.5,
+        "end": 243.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 243.0,
+        "end": 261.0,
+        "action": "Walk"
+      },
+      {
+        "start": 261.0,
+        "end": 265.0,
+        "action": "Idle"
+      },
+      {
+        "start": 265.0,
+        "end": 265.625,
+        "action": "Walk"
+      },
+      {
+        "start": 265.625,
+        "end": 269.625,
+        "action": "WashHands"
+      },
+      {
+        "start": 269.625,
+        "end": 288.125,
+        "action": "Walk"
+      },
+      {
+        "start": 288.125,
+        "end": 289.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 289.625,
+        "end": 295.0,
+        "action": "Typing"
+      },
+      {
+        "start": 295.0,
+        "end": 301.625,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 301.625,
+        "end": 301.75,
+        "action": "Typing"
+      },
+      {
+        "start": 301.75,
+        "end": 303.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 303.25,
+        "end": 322.75,
+        "action": "Walk"
+      },
+      {
+        "start": 322.75,
+        "end": 325.75,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 325.75,
+        "end": 330.75,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 330.75,
+        "end": 350.25,
+        "action": "Walk"
+      },
+      {
+        "start": 350.25,
+        "end": 351.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 351.75,
+        "end": 355.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 355.125,
+        "end": 367.0,
+        "action": "Typing"
+      },
+      {
+        "start": 367.0,
+        "end": 371.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 371.375,
+        "end": 372.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 372.875,
+        "end": 375.875,
+        "action": "Walk"
+      },
+      {
+        "start": 375.875,
+        "end": 382.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 382.75,
+        "end": 385.75,
+        "action": "Walk"
+      },
+      {
+        "start": 385.75,
+        "end": 387.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 387.25,
+        "end": 391.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 391.875,
+        "end": 403.0,
+        "action": "Typing"
+      },
+      {
+        "start": 403.0,
+        "end": 410.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 410.5,
+        "end": 421.0,
+        "action": "Typing"
+      },
+      {
+        "start": 421.0,
+        "end": 426.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 426.5,
+        "end": 439.0,
+        "action": "Typing"
+      },
+      {
+        "start": 439.0,
+        "end": 443.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 443.125,
+        "end": 457.0,
+        "action": "Typing"
+      },
+      {
+        "start": 457.0,
+        "end": 461.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 461.875,
+        "end": 475.0,
+        "action": "Typing"
+      },
+      {
+        "start": 475.0,
+        "end": 483.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 483.125,
+        "end": 511.0,
+        "action": "Typing"
+      },
+      {
+        "start": 511.0,
+        "end": 516.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 516.25,
+        "end": 529.0,
+        "action": "Typing"
+      },
+      {
+        "start": 529.0,
+        "end": 535.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 535.625,
+        "end": 547.0,
+        "action": "Typing"
+      },
+      {
+        "start": 547.0,
+        "end": 555.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 555.375,
+        "end": 565.0,
+        "action": "Typing"
+      },
+      {
+        "start": 565.0,
+        "end": 570.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 570.125,
+        "end": 601.0,
+        "action": "Typing"
+      },
+      {
+        "start": 601.0,
+        "end": 607.625,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 607.625,
+        "end": 619.0,
+        "action": "Typing"
+      },
+      {
+        "start": 619.0,
+        "end": 627.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 627.5,
+        "end": 637.0,
+        "action": "Typing"
+      },
+      {
+        "start": 637.0,
+        "end": 642.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 642.75,
+        "end": 655.0,
+        "action": "Typing"
+      },
+      {
+        "start": 655.0,
+        "end": 660.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 660.125,
+        "end": 673.0,
+        "action": "Typing"
+      },
+      {
+        "start": 673.0,
+        "end": 678.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 678.25,
+        "end": 709.0,
+        "action": "Typing"
+      },
+      {
+        "start": 709.0,
+        "end": 713.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 713.875,
+        "end": 727.0,
+        "action": "Typing"
+      },
+      {
+        "start": 727.0,
+        "end": 733.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 733.375,
+        "end": 745.0,
+        "action": "Typing"
+      },
+      {
+        "start": 745.0,
+        "end": 752.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 752.375,
+        "end": 763.0,
+        "action": "Typing"
+      },
+      {
+        "start": 763.0,
+        "end": 771.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 771.375,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Volunteer": [
+      {
+        "start": 0.0,
+        "end": 7.0,
+        "action": "Typing"
+      },
+      {
+        "start": 7.0,
+        "end": 8.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 8.5,
+        "end": 18.625,
+        "action": "Walk"
+      },
+      {
+        "start": 18.625,
+        "end": 20.125,
+        "action": "Idle"
+      },
+      {
+        "start": 20.125,
+        "end": 24.125,
+        "action": "Talk"
+      },
+      {
+        "start": 24.125,
+        "end": 28.125,
+        "action": "Listen"
+      },
+      {
+        "start": 28.125,
+        "end": 32.125,
+        "action": "Talk"
+      },
+      {
+        "start": 32.125,
+        "end": 33.5,
+        "action": "Idle"
+      },
+      {
+        "start": 33.5,
+        "end": 43.625,
+        "action": "Walk"
+      },
+      {
+        "start": 43.625,
+        "end": 45.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 45.125,
+        "end": 49.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 49.375,
+        "end": 97.0,
+        "action": "Typing"
+      },
+      {
+        "start": 97.0,
+        "end": 102.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 102.5,
+        "end": 115.0,
+        "action": "Typing"
+      },
+      {
+        "start": 115.0,
+        "end": 119.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 119.25,
+        "end": 169.0,
+        "action": "Typing"
+      },
+      {
+        "start": 169.0,
+        "end": 176.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 176.125,
+        "end": 179.125,
+        "action": "Typing"
+      },
+      {
+        "start": 179.125,
+        "end": 180.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 180.625,
+        "end": 181.125,
+        "action": "Walk"
+      },
+      {
+        "start": 181.125,
+        "end": 183.625,
+        "action": "Listen"
+      },
+      {
+        "start": 183.625,
+        "end": 186.125,
+        "action": "Talk"
+      },
+      {
+        "start": 186.125,
+        "end": 188.375,
+        "action": "Idle"
+      },
+      {
+        "start": 188.375,
+        "end": 188.875,
+        "action": "Walk"
+      },
+      {
+        "start": 188.875,
+        "end": 190.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 190.375,
+        "end": 194.125,
+        "action": "Typing"
+      },
+      {
+        "start": 194.125,
+        "end": 206.75,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 206.75,
+        "end": 208.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 208.25,
+        "end": 210.75,
+        "action": "Celebrate"
+      },
+      {
+        "start": 210.75,
+        "end": 212.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 212.25,
+        "end": 223.0,
+        "action": "Typing"
+      },
+      {
+        "start": 223.0,
+        "end": 226.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 226.875,
+        "end": 228.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 228.375,
+        "end": 231.0,
+        "action": "Walk"
+      },
+      {
+        "start": 231.0,
+        "end": 234.625,
+        "action": "Wave"
+      },
+      {
+        "start": 234.625,
+        "end": 237.25,
+        "action": "Walk"
+      },
+      {
+        "start": 237.25,
+        "end": 238.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 238.75,
+        "end": 244.125,
+        "action": "Typing"
+      },
+      {
+        "start": 244.125,
+        "end": 245.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 245.625,
+        "end": 263.375,
+        "action": "Walk"
+      },
+      {
+        "start": 263.375,
+        "end": 267.375,
+        "action": "Idle"
+      },
+      {
+        "start": 267.375,
+        "end": 268.25,
+        "action": "Walk"
+      },
+      {
+        "start": 268.25,
+        "end": 272.25,
+        "action": "WashHands"
+      },
+      {
+        "start": 272.25,
+        "end": 290.5,
+        "action": "Walk"
+      },
+      {
+        "start": 290.5,
+        "end": 292.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 292.0,
+        "end": 295.0,
+        "action": "Typing"
+      },
+      {
+        "start": 295.0,
+        "end": 301.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 301.5,
+        "end": 304.25,
+        "action": "Typing"
+      },
+      {
+        "start": 304.25,
+        "end": 305.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 305.75,
+        "end": 324.375,
+        "action": "Walk"
+      },
+      {
+        "start": 324.375,
+        "end": 328.375,
+        "action": "Idle"
+      },
+      {
+        "start": 328.375,
+        "end": 329.0,
+        "action": "Walk"
+      },
+      {
+        "start": 329.0,
+        "end": 333.0,
+        "action": "WashHands"
+      },
+      {
+        "start": 333.0,
+        "end": 352.125,
+        "action": "Walk"
+      },
+      {
+        "start": 352.125,
+        "end": 353.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 353.625,
+        "end": 354.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 354.875,
+        "end": 367.0,
+        "action": "Typing"
+      },
+      {
+        "start": 367.0,
+        "end": 371.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 371.875,
+        "end": 373.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 373.375,
+        "end": 376.0,
+        "action": "Walk"
+      },
+      {
+        "start": 376.0,
+        "end": 379.5,
+        "action": "Read"
+      },
+      {
+        "start": 379.5,
+        "end": 382.125,
+        "action": "Walk"
+      },
+      {
+        "start": 382.125,
+        "end": 383.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 383.625,
+        "end": 392.5,
+        "action": "Typing"
+      },
+      {
+        "start": 392.5,
+        "end": 394.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 394.0,
+        "end": 396.625,
+        "action": "Walk"
+      },
+      {
+        "start": 396.625,
+        "end": 402.75,
+        "action": "Think"
+      },
+      {
+        "start": 402.75,
+        "end": 405.375,
+        "action": "Walk"
+      },
+      {
+        "start": 405.375,
+        "end": 406.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 406.875,
+        "end": 411.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 411.0,
+        "end": 425.5,
+        "action": "Typing"
+      },
+      {
+        "start": 425.5,
+        "end": 427.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 427.0,
+        "end": 444.75,
+        "action": "Walk"
+      },
+      {
+        "start": 444.75,
+        "end": 448.75,
+        "action": "Idle"
+      },
+      {
+        "start": 448.75,
+        "end": 449.625,
+        "action": "Walk"
+      },
+      {
+        "start": 449.625,
+        "end": 453.625,
+        "action": "WashHands"
+      },
+      {
+        "start": 453.625,
+        "end": 471.875,
+        "action": "Walk"
+      },
+      {
+        "start": 471.875,
+        "end": 473.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 473.375,
+        "end": 475.0,
+        "action": "Typing"
+      },
+      {
+        "start": 475.0,
+        "end": 480.625,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 480.625,
+        "end": 491.875,
+        "action": "Typing"
+      },
+      {
+        "start": 491.875,
+        "end": 493.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 493.375,
+        "end": 512.0,
+        "action": "Walk"
+      },
+      {
+        "start": 512.0,
+        "end": 516.0,
+        "action": "Idle"
+      },
+      {
+        "start": 516.0,
+        "end": 516.875,
+        "action": "Walk"
+      },
+      {
+        "start": 516.875,
+        "end": 520.875,
+        "action": "WashHands"
+      },
+      {
+        "start": 520.875,
+        "end": 540.25,
+        "action": "Walk"
+      },
+      {
+        "start": 540.25,
+        "end": 541.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 541.75,
+        "end": 547.0,
+        "action": "Typing"
+      },
+      {
+        "start": 547.0,
+        "end": 552.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 552.5,
+        "end": 565.0,
+        "action": "Typing"
+      },
+      {
+        "start": 565.0,
+        "end": 572.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 572.25,
+        "end": 601.0,
+        "action": "Typing"
+      },
+      {
+        "start": 601.0,
+        "end": 608.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 608.25,
+        "end": 637.0,
+        "action": "Typing"
+      },
+      {
+        "start": 637.0,
+        "end": 642.875,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 642.875,
+        "end": 655.0,
+        "action": "Typing"
+      },
+      {
+        "start": 655.0,
+        "end": 663.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 663.75,
+        "end": 673.0,
+        "action": "Typing"
+      },
+      {
+        "start": 673.0,
+        "end": 681.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 681.75,
+        "end": 691.0,
+        "action": "Typing"
+      },
+      {
+        "start": 691.0,
+        "end": 696.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 696.0,
+        "end": 709.0,
+        "action": "Typing"
+      },
+      {
+        "start": 709.0,
+        "end": 713.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 713.75,
+        "end": 763.0,
+        "action": "Typing"
+      },
+      {
+        "start": 763.0,
+        "end": 770.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 770.25,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Sport": [
+      {
+        "start": 0.0,
+        "end": 20.0,
+        "action": "Typing"
+      },
+      {
+        "start": 20.0,
+        "end": 21.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 21.5,
+        "end": 50.625,
+        "action": "Walk"
+      },
+      {
+        "start": 50.625,
+        "end": 52.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 52.125,
+        "end": 78.125,
+        "action": "Eat"
+      },
+      {
+        "start": 78.125,
+        "end": 79.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 79.625,
+        "end": 108.75,
+        "action": "Walk"
+      },
+      {
+        "start": 108.75,
+        "end": 110.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 110.25,
+        "end": 115.0,
+        "action": "Typing"
+      },
+      {
+        "start": 115.0,
+        "end": 122.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 122.75,
+        "end": 133.0,
+        "action": "Typing"
+      },
+      {
+        "start": 133.0,
+        "end": 138.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 138.125,
+        "end": 151.0,
+        "action": "Typing"
+      },
+      {
+        "start": 151.0,
+        "end": 156.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 156.5,
+        "end": 169.0,
+        "action": "Typing"
+      },
+      {
+        "start": 169.0,
+        "end": 177.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 177.5,
+        "end": 187.0,
+        "action": "Typing"
+      },
+      {
+        "start": 187.0,
+        "end": 192.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 192.875,
+        "end": 205.0,
+        "action": "Typing"
+      },
+      {
+        "start": 205.0,
+        "end": 211.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 211.25,
+        "end": 223.0,
+        "action": "Typing"
+      },
+      {
+        "start": 223.0,
+        "end": 227.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 227.75,
+        "end": 229.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 229.25,
+        "end": 229.625,
+        "action": "Walk"
+      },
+      {
+        "start": 229.625,
+        "end": 231.875,
+        "action": "Idle"
+      },
+      {
+        "start": 231.875,
+        "end": 234.375,
+        "action": "Listen"
+      },
+      {
+        "start": 234.375,
+        "end": 236.875,
+        "action": "Talk"
+      },
+      {
+        "start": 236.875,
+        "end": 239.75,
+        "action": "Idle"
+      },
+      {
+        "start": 239.75,
+        "end": 240.125,
+        "action": "Walk"
+      },
+      {
+        "start": 240.125,
+        "end": 241.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 241.625,
+        "end": 246.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 246.25,
+        "end": 259.25,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 259.25,
+        "end": 260.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 260.75,
+        "end": 263.25,
+        "action": "Celebrate"
+      },
+      {
+        "start": 263.25,
+        "end": 264.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 264.75,
+        "end": 267.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 267.0,
+        "end": 271.625,
+        "action": "Typing"
+      },
+      {
+        "start": 271.625,
+        "end": 273.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 273.125,
+        "end": 275.75,
+        "action": "Walk"
+      },
+      {
+        "start": 275.75,
+        "end": 281.125,
+        "action": "PhoneCall"
+      },
+      {
+        "start": 281.125,
+        "end": 283.75,
+        "action": "Walk"
+      },
+      {
+        "start": 283.75,
+        "end": 285.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 285.25,
+        "end": 295.0,
+        "action": "Typing"
+      },
+      {
+        "start": 295.0,
+        "end": 299.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 299.125,
+        "end": 300.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 300.625,
+        "end": 303.25,
+        "action": "Walk"
+      },
+      {
+        "start": 303.25,
+        "end": 308.5,
+        "action": "PhoneCall"
+      },
+      {
+        "start": 308.5,
+        "end": 311.125,
+        "action": "Walk"
+      },
+      {
+        "start": 311.125,
+        "end": 312.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 312.625,
+        "end": 324.5,
+        "action": "Typing"
+      },
+      {
+        "start": 324.5,
+        "end": 326.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 326.0,
+        "end": 339.0,
+        "action": "Walk"
+      },
+      {
+        "start": 339.0,
+        "end": 342.0,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 342.0,
+        "end": 347.0,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 347.0,
+        "end": 360.0,
+        "action": "Walk"
+      },
+      {
+        "start": 360.0,
+        "end": 361.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 361.5,
+        "end": 367.0,
+        "action": "Typing"
+      },
+      {
+        "start": 367.0,
+        "end": 372.375,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 372.375,
+        "end": 374.125,
+        "action": "Typing"
+      },
+      {
+        "start": 374.125,
+        "end": 375.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 375.625,
+        "end": 397.0,
+        "action": "Walk"
+      },
+      {
+        "start": 397.0,
+        "end": 401.0,
+        "action": "Idle"
+      },
+      {
+        "start": 401.0,
+        "end": 401.625,
+        "action": "Walk"
+      },
+      {
+        "start": 401.625,
+        "end": 405.625,
+        "action": "WashHands"
+      },
+      {
+        "start": 405.625,
+        "end": 427.5,
+        "action": "Walk"
+      },
+      {
+        "start": 427.5,
+        "end": 429.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 429.0,
+        "end": 429.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 429.125,
+        "end": 439.0,
+        "action": "Typing"
+      },
+      {
+        "start": 439.0,
+        "end": 440.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 440.375,
+        "end": 441.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 441.875,
+        "end": 444.5,
+        "action": "Walk"
+      },
+      {
+        "start": 444.5,
+        "end": 448.875,
+        "action": "Think"
+      },
+      {
+        "start": 448.875,
+        "end": 451.5,
+        "action": "Walk"
+      },
+      {
+        "start": 451.5,
+        "end": 453.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 453.0,
+        "end": 457.0,
+        "action": "Typing"
+      },
+      {
+        "start": 457.0,
+        "end": 461.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 461.25,
+        "end": 470.375,
+        "action": "Typing"
+      },
+      {
+        "start": 470.375,
+        "end": 471.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 471.875,
+        "end": 474.5,
+        "action": "Walk"
+      },
+      {
+        "start": 474.5,
+        "end": 477.875,
+        "action": "Read"
+      },
+      {
+        "start": 477.875,
+        "end": 480.5,
+        "action": "Walk"
+      },
+      {
+        "start": 480.5,
+        "end": 482.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 482.0,
+        "end": 496.75,
+        "action": "Typing"
+      },
+      {
+        "start": 496.75,
+        "end": 498.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 498.25,
+        "end": 500.875,
+        "action": "Walk"
+      },
+      {
+        "start": 500.875,
+        "end": 505.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 505.75,
+        "end": 508.375,
+        "action": "Walk"
+      },
+      {
+        "start": 508.375,
+        "end": 509.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 509.875,
+        "end": 529.0,
+        "action": "Typing"
+      },
+      {
+        "start": 529.0,
+        "end": 537.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 537.25,
+        "end": 547.0,
+        "action": "Typing"
+      },
+      {
+        "start": 547.0,
+        "end": 555.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 555.0,
+        "end": 565.0,
+        "action": "Typing"
+      },
+      {
+        "start": 565.0,
+        "end": 569.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 569.25,
+        "end": 583.0,
+        "action": "Typing"
+      },
+      {
+        "start": 583.0,
+        "end": 590.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 590.5,
+        "end": 601.0,
+        "action": "Typing"
+      },
+      {
+        "start": 601.0,
+        "end": 608.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 608.75,
+        "end": 655.0,
+        "action": "Typing"
+      },
+      {
+        "start": 655.0,
+        "end": 660.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 660.25,
+        "end": 673.0,
+        "action": "Typing"
+      },
+      {
+        "start": 673.0,
+        "end": 679.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 679.75,
+        "end": 691.0,
+        "action": "Typing"
+      },
+      {
+        "start": 691.0,
+        "end": 695.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 695.5,
+        "end": 727.0,
+        "action": "Typing"
+      },
+      {
+        "start": 727.0,
+        "end": 731.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 731.25,
+        "end": 745.0,
+        "action": "Typing"
+      },
+      {
+        "start": 745.0,
+        "end": 752.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 752.25,
+        "end": 763.0,
+        "action": "Typing"
+      },
+      {
+        "start": 763.0,
+        "end": 767.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 767.375,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Esports": [
+      {
+        "start": 0.0,
+        "end": 28.0,
+        "action": "Typing"
+      },
+      {
+        "start": 28.0,
+        "end": 29.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 29.5,
+        "end": 62.875,
+        "action": "Walk"
+      },
+      {
+        "start": 62.875,
+        "end": 65.875,
+        "action": "Headache"
+      },
+      {
+        "start": 65.875,
+        "end": 73.875,
+        "action": "Listen"
+      },
+      {
+        "start": 73.875,
+        "end": 76.875,
+        "action": "TakePill"
+      },
+      {
+        "start": 76.875,
+        "end": 79.875,
+        "action": "Celebrate"
+      },
+      {
+        "start": 79.875,
+        "end": 113.25,
+        "action": "Walk"
+      },
+      {
+        "start": 113.25,
+        "end": 114.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 114.75,
+        "end": 133.0,
+        "action": "Typing"
+      },
+      {
+        "start": 133.0,
+        "end": 139.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 139.625,
+        "end": 169.0,
+        "action": "Typing"
+      },
+      {
+        "start": 169.0,
+        "end": 175.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 175.0,
+        "end": 187.0,
+        "action": "Typing"
+      },
+      {
+        "start": 187.0,
+        "end": 191.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 191.25,
+        "end": 205.0,
+        "action": "Typing"
+      },
+      {
+        "start": 205.0,
+        "end": 213.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 213.875,
+        "end": 223.0,
+        "action": "Typing"
+      },
+      {
+        "start": 223.0,
+        "end": 230.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 230.75,
+        "end": 241.0,
+        "action": "Typing"
+      },
+      {
+        "start": 241.0,
+        "end": 249.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 249.0,
+        "end": 277.0,
+        "action": "Typing"
+      },
+      {
+        "start": 277.0,
+        "end": 284.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 284.875,
+        "end": 295.0,
+        "action": "Typing"
+      },
+      {
+        "start": 295.0,
+        "end": 299.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 299.625,
+        "end": 313.0,
+        "action": "Typing"
+      },
+      {
+        "start": 313.0,
+        "end": 319.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 319.75,
+        "end": 331.0,
+        "action": "Typing"
+      },
+      {
+        "start": 331.0,
+        "end": 339.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 339.125,
+        "end": 349.0,
+        "action": "Typing"
+      },
+      {
+        "start": 349.0,
+        "end": 357.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 357.875,
+        "end": 367.0,
+        "action": "Typing"
+      },
+      {
+        "start": 367.0,
+        "end": 374.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 374.125,
+        "end": 385.0,
+        "action": "Typing"
+      },
+      {
+        "start": 385.0,
+        "end": 389.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 389.375,
+        "end": 403.0,
+        "action": "Typing"
+      },
+      {
+        "start": 403.0,
+        "end": 407.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 407.125,
+        "end": 421.0,
+        "action": "Typing"
+      },
+      {
+        "start": 421.0,
+        "end": 425.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 425.25,
+        "end": 439.0,
+        "action": "Typing"
+      },
+      {
+        "start": 439.0,
+        "end": 441.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 441.875,
+        "end": 443.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 443.375,
+        "end": 444.125,
+        "action": "Walk"
+      },
+      {
+        "start": 444.125,
+        "end": 446.625,
+        "action": "Listen"
+      },
+      {
+        "start": 446.625,
+        "end": 449.125,
+        "action": "Talk"
+      },
+      {
+        "start": 449.125,
+        "end": 449.875,
+        "action": "Walk"
+      },
+      {
+        "start": 449.875,
+        "end": 451.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 451.375,
+        "end": 454.75,
+        "action": "Typing"
+      },
+      {
+        "start": 454.75,
+        "end": 464.5,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 464.5,
+        "end": 466.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 466.0,
+        "end": 468.5,
+        "action": "Celebrate"
+      },
+      {
+        "start": 468.5,
+        "end": 470.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 470.0,
+        "end": 475.0,
+        "action": "Typing"
+      },
+      {
+        "start": 475.0,
+        "end": 484.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 484.0,
+        "end": 484.625,
+        "action": "Typing"
+      },
+      {
+        "start": 484.625,
+        "end": 486.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 486.125,
+        "end": 489.125,
+        "action": "Walk"
+      },
+      {
+        "start": 489.125,
+        "end": 495.125,
+        "action": "Read"
+      },
+      {
+        "start": 495.125,
+        "end": 498.125,
+        "action": "Walk"
+      },
+      {
+        "start": 498.125,
+        "end": 499.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 499.625,
+        "end": 517.5,
+        "action": "Typing"
+      },
+      {
+        "start": 517.5,
+        "end": 519.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 519.0,
+        "end": 542.0,
+        "action": "Walk"
+      },
+      {
+        "start": 542.0,
+        "end": 546.0,
+        "action": "Idle"
+      },
+      {
+        "start": 546.0,
+        "end": 546.625,
+        "action": "Walk"
+      },
+      {
+        "start": 546.625,
+        "end": 550.625,
+        "action": "WashHands"
+      },
+      {
+        "start": 550.625,
+        "end": 574.125,
+        "action": "Walk"
+      },
+      {
+        "start": 574.125,
+        "end": 575.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 575.625,
+        "end": 583.0,
+        "action": "Typing"
+      },
+      {
+        "start": 583.0,
+        "end": 588.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 588.375,
+        "end": 589.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 589.875,
+        "end": 592.875,
+        "action": "Walk"
+      },
+      {
+        "start": 592.875,
+        "end": 598.125,
+        "action": "PhoneCall"
+      },
+      {
+        "start": 598.125,
+        "end": 601.125,
+        "action": "Walk"
+      },
+      {
+        "start": 601.125,
+        "end": 602.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 602.625,
+        "end": 606.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 606.75,
+        "end": 619.0,
+        "action": "Typing"
+      },
+      {
+        "start": 619.0,
+        "end": 619.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 619.875,
+        "end": 621.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 621.375,
+        "end": 644.375,
+        "action": "Walk"
+      },
+      {
+        "start": 644.375,
+        "end": 648.375,
+        "action": "Idle"
+      },
+      {
+        "start": 648.375,
+        "end": 649.0,
+        "action": "Walk"
+      },
+      {
+        "start": 649.0,
+        "end": 653.0,
+        "action": "WashHands"
+      },
+      {
+        "start": 653.0,
+        "end": 676.5,
+        "action": "Walk"
+      },
+      {
+        "start": 676.5,
+        "end": 678.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 678.0,
+        "end": 687.0,
+        "action": "Typing"
+      },
+      {
+        "start": 687.0,
+        "end": 688.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 688.5,
+        "end": 702.625,
+        "action": "Walk"
+      },
+      {
+        "start": 702.625,
+        "end": 705.625,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 705.625,
+        "end": 710.625,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 710.625,
+        "end": 724.75,
+        "action": "Walk"
+      },
+      {
+        "start": 724.75,
+        "end": 726.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 726.25,
+        "end": 727.0,
+        "action": "Typing"
+      },
+      {
+        "start": 727.0,
+        "end": 734.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 734.25,
+        "end": 745.0,
+        "action": "Typing"
+      },
+      {
+        "start": 745.0,
+        "end": 751.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 751.25,
+        "end": 763.0,
+        "action": "Typing"
+      },
+      {
+        "start": 763.0,
+        "end": 767.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 767.875,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Media": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "action": "Typing"
+      },
+      {
+        "start": 5.0,
+        "end": 6.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 6.5,
+        "end": 12.125,
+        "action": "Walk"
+      },
+      {
+        "start": 12.125,
+        "end": 15.125,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 15.125,
+        "end": 20.125,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 20.125,
+        "end": 25.75,
+        "action": "Walk"
+      },
+      {
+        "start": 25.75,
+        "end": 27.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 27.25,
+        "end": 43.0,
+        "action": "Typing"
+      },
+      {
+        "start": 43.0,
+        "end": 50.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 50.625,
+        "end": 61.0,
+        "action": "Typing"
+      },
+      {
+        "start": 61.0,
+        "end": 68.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 68.125,
+        "end": 97.0,
+        "action": "Typing"
+      },
+      {
+        "start": 97.0,
+        "end": 101.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 101.375,
+        "end": 115.0,
+        "action": "Typing"
+      },
+      {
+        "start": 115.0,
+        "end": 120.875,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 120.875,
+        "end": 133.0,
+        "action": "Typing"
+      },
+      {
+        "start": 133.0,
+        "end": 141.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 141.75,
+        "end": 151.0,
+        "action": "Typing"
+      },
+      {
+        "start": 151.0,
+        "end": 159.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 159.25,
+        "end": 187.0,
+        "action": "Typing"
+      },
+      {
+        "start": 187.0,
+        "end": 192.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 192.125,
+        "end": 223.0,
+        "action": "Typing"
+      },
+      {
+        "start": 223.0,
+        "end": 230.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 230.0,
+        "end": 241.0,
+        "action": "Typing"
+      },
+      {
+        "start": 241.0,
+        "end": 249.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 249.75,
+        "end": 277.0,
+        "action": "Typing"
+      },
+      {
+        "start": 277.0,
+        "end": 283.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 283.875,
+        "end": 295.0,
+        "action": "Typing"
+      },
+      {
+        "start": 295.0,
+        "end": 301.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 301.0,
+        "end": 331.0,
+        "action": "Typing"
+      },
+      {
+        "start": 331.0,
+        "end": 335.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 335.125,
+        "end": 349.0,
+        "action": "Typing"
+      },
+      {
+        "start": 349.0,
+        "end": 355.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 355.5,
+        "end": 369.625,
+        "action": "Typing"
+      },
+      {
+        "start": 369.625,
+        "end": 371.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 371.125,
+        "end": 371.875,
+        "action": "Walk"
+      },
+      {
+        "start": 371.875,
+        "end": 374.0,
+        "action": "Idle"
+      },
+      {
+        "start": 374.0,
+        "end": 376.5,
+        "action": "Listen"
+      },
+      {
+        "start": 376.5,
+        "end": 379.0,
+        "action": "Talk"
+      },
+      {
+        "start": 379.0,
+        "end": 381.125,
+        "action": "Idle"
+      },
+      {
+        "start": 381.125,
+        "end": 381.875,
+        "action": "Walk"
+      },
+      {
+        "start": 381.875,
+        "end": 383.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 383.375,
+        "end": 385.0,
+        "action": "Typing"
+      },
+      {
+        "start": 385.0,
+        "end": 386.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 386.25,
+        "end": 397.125,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 397.125,
+        "end": 398.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 398.625,
+        "end": 401.125,
+        "action": "Celebrate"
+      },
+      {
+        "start": 401.125,
+        "end": 402.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 402.625,
+        "end": 403.0,
+        "action": "Typing"
+      },
+      {
+        "start": 403.0,
+        "end": 410.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 410.5,
+        "end": 412.25,
+        "action": "Typing"
+      },
+      {
+        "start": 412.25,
+        "end": 413.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 413.75,
+        "end": 416.75,
+        "action": "Walk"
+      },
+      {
+        "start": 416.75,
+        "end": 420.5,
+        "action": "Read"
+      },
+      {
+        "start": 420.5,
+        "end": 423.5,
+        "action": "Walk"
+      },
+      {
+        "start": 423.5,
+        "end": 425.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 425.0,
+        "end": 430.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 430.0,
+        "end": 439.0,
+        "action": "Typing"
+      },
+      {
+        "start": 439.0,
+        "end": 439.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 439.25,
+        "end": 440.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 440.75,
+        "end": 458.25,
+        "action": "Walk"
+      },
+      {
+        "start": 458.25,
+        "end": 462.25,
+        "action": "Idle"
+      },
+      {
+        "start": 462.25,
+        "end": 463.125,
+        "action": "Walk"
+      },
+      {
+        "start": 463.125,
+        "end": 467.125,
+        "action": "WashHands"
+      },
+      {
+        "start": 467.125,
+        "end": 485.25,
+        "action": "Walk"
+      },
+      {
+        "start": 485.25,
+        "end": 486.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 486.75,
+        "end": 493.0,
+        "action": "Typing"
+      },
+      {
+        "start": 493.0,
+        "end": 497.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 497.875,
+        "end": 500.75,
+        "action": "Typing"
+      },
+      {
+        "start": 500.75,
+        "end": 502.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 502.25,
+        "end": 507.875,
+        "action": "Walk"
+      },
+      {
+        "start": 507.875,
+        "end": 510.875,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 510.875,
+        "end": 515.875,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 515.875,
+        "end": 521.5,
+        "action": "Walk"
+      },
+      {
+        "start": 521.5,
+        "end": 523.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 523.0,
+        "end": 540.25,
+        "action": "Typing"
+      },
+      {
+        "start": 540.25,
+        "end": 541.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 541.75,
+        "end": 556.625,
+        "action": "Walk"
+      },
+      {
+        "start": 556.625,
+        "end": 560.625,
+        "action": "Idle"
+      },
+      {
+        "start": 560.625,
+        "end": 561.25,
+        "action": "Walk"
+      },
+      {
+        "start": 561.25,
+        "end": 565.25,
+        "action": "WashHands"
+      },
+      {
+        "start": 565.25,
+        "end": 580.625,
+        "action": "Walk"
+      },
+      {
+        "start": 580.625,
+        "end": 582.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 582.125,
+        "end": 583.0,
+        "action": "Typing"
+      },
+      {
+        "start": 583.0,
+        "end": 590.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 590.5,
+        "end": 594.375,
+        "action": "Typing"
+      },
+      {
+        "start": 594.375,
+        "end": 595.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 595.875,
+        "end": 613.375,
+        "action": "Walk"
+      },
+      {
+        "start": 613.375,
+        "end": 617.375,
+        "action": "Idle"
+      },
+      {
+        "start": 617.375,
+        "end": 618.25,
+        "action": "Walk"
+      },
+      {
+        "start": 618.25,
+        "end": 622.25,
+        "action": "WashHands"
+      },
+      {
+        "start": 622.25,
+        "end": 640.375,
+        "action": "Walk"
+      },
+      {
+        "start": 640.375,
+        "end": 641.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 641.875,
+        "end": 645.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 645.0,
+        "end": 660.125,
+        "action": "Typing"
+      },
+      {
+        "start": 660.125,
+        "end": 661.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 661.625,
+        "end": 664.625,
+        "action": "Walk"
+      },
+      {
+        "start": 664.625,
+        "end": 669.125,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 669.125,
+        "end": 672.125,
+        "action": "Walk"
+      },
+      {
+        "start": 672.125,
+        "end": 673.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 673.625,
+        "end": 678.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 678.75,
+        "end": 683.875,
+        "action": "Typing"
+      },
+      {
+        "start": 683.875,
+        "end": 685.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 685.375,
+        "end": 702.875,
+        "action": "Walk"
+      },
+      {
+        "start": 702.875,
+        "end": 706.875,
+        "action": "Idle"
+      },
+      {
+        "start": 706.875,
+        "end": 707.75,
+        "action": "Walk"
+      },
+      {
+        "start": 707.75,
+        "end": 711.75,
+        "action": "WashHands"
+      },
+      {
+        "start": 711.75,
+        "end": 729.875,
+        "action": "Walk"
+      },
+      {
+        "start": 729.875,
+        "end": 731.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 731.375,
+        "end": 745.0,
+        "action": "Typing"
+      },
+      {
+        "start": 745.0,
+        "end": 754.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 754.0,
+        "end": 763.0,
+        "action": "Typing"
+      },
+      {
+        "start": 763.0,
+        "end": 769.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 769.625,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Science": [
+      {
+        "start": 0.0,
+        "end": 22.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 22.5,
+        "end": 24.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 24.0,
+        "end": 49.0,
+        "action": "Walk"
+      },
+      {
+        "start": 49.0,
+        "end": 50.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 50.5,
+        "end": 52.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 52.125,
+        "end": 78.125,
+        "action": "Eat"
+      },
+      {
+        "start": 78.125,
+        "end": 80.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 80.0,
+        "end": 81.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 81.5,
+        "end": 106.5,
+        "action": "Walk"
+      },
+      {
+        "start": 106.5,
+        "end": 108.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 108.0,
+        "end": 112.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 112.125,
+        "end": 113.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 113.625,
+        "end": 114.5,
+        "action": "Walk"
+      },
+      {
+        "start": 114.5,
+        "end": 116.0,
+        "action": "Idle"
+      },
+      {
+        "start": 116.0,
+        "end": 118.5,
+        "action": "Listen"
+      },
+      {
+        "start": 118.5,
+        "end": 121.0,
+        "action": "Talk"
+      },
+      {
+        "start": 121.0,
+        "end": 123.875,
+        "action": "Idle"
+      },
+      {
+        "start": 123.875,
+        "end": 124.75,
+        "action": "Walk"
+      },
+      {
+        "start": 124.75,
+        "end": 126.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 126.25,
+        "end": 131.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 131.25,
+        "end": 140.625,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 140.625,
+        "end": 142.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 142.125,
+        "end": 144.625,
+        "action": "Celebrate"
+      },
+      {
+        "start": 144.625,
+        "end": 146.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 146.125,
+        "end": 162.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 162.5,
+        "end": 164.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 164.0,
+        "end": 167.0,
+        "action": "Walk"
+      },
+      {
+        "start": 167.0,
+        "end": 172.0,
+        "action": "Think"
+      },
+      {
+        "start": 172.0,
+        "end": 175.0,
+        "action": "Walk"
+      },
+      {
+        "start": 175.0,
+        "end": 176.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 176.5,
+        "end": 190.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 190.25,
+        "end": 191.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 191.75,
+        "end": 200.25,
+        "action": "Walk"
+      },
+      {
+        "start": 200.25,
+        "end": 204.25,
+        "action": "Idle"
+      },
+      {
+        "start": 204.25,
+        "end": 204.875,
+        "action": "Walk"
+      },
+      {
+        "start": 204.875,
+        "end": 208.875,
+        "action": "WashHands"
+      },
+      {
+        "start": 208.875,
+        "end": 217.875,
+        "action": "Walk"
+      },
+      {
+        "start": 217.875,
+        "end": 219.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 219.375,
+        "end": 223.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 223.0,
+        "end": 231.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 231.25,
+        "end": 231.625,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 231.625,
+        "end": 233.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 233.125,
+        "end": 241.625,
+        "action": "Walk"
+      },
+      {
+        "start": 241.625,
+        "end": 245.625,
+        "action": "Idle"
+      },
+      {
+        "start": 245.625,
+        "end": 246.25,
+        "action": "Walk"
+      },
+      {
+        "start": 246.25,
+        "end": 250.25,
+        "action": "WashHands"
+      },
+      {
+        "start": 250.25,
+        "end": 259.25,
+        "action": "Walk"
+      },
+      {
+        "start": 259.25,
+        "end": 260.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 260.75,
+        "end": 263.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 263.625,
+        "end": 275.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 275.5,
+        "end": 277.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 277.0,
+        "end": 285.5,
+        "action": "Walk"
+      },
+      {
+        "start": 285.5,
+        "end": 289.5,
+        "action": "Idle"
+      },
+      {
+        "start": 289.5,
+        "end": 290.125,
+        "action": "Walk"
+      },
+      {
+        "start": 290.125,
+        "end": 294.125,
+        "action": "WashHands"
+      },
+      {
+        "start": 294.125,
+        "end": 303.125,
+        "action": "Walk"
+      },
+      {
+        "start": 303.125,
+        "end": 304.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 304.625,
+        "end": 322.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 322.5,
+        "end": 324.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 324.0,
+        "end": 335.75,
+        "action": "Walk"
+      },
+      {
+        "start": 335.75,
+        "end": 339.75,
+        "action": "Idle"
+      },
+      {
+        "start": 339.75,
+        "end": 340.625,
+        "action": "Walk"
+      },
+      {
+        "start": 340.625,
+        "end": 344.625,
+        "action": "WashHands"
+      },
+      {
+        "start": 344.625,
+        "end": 356.875,
+        "action": "Walk"
+      },
+      {
+        "start": 356.875,
+        "end": 358.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 358.375,
+        "end": 367.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 367.0,
+        "end": 375.125,
+        "action": "Typing"
+      },
+      {
+        "start": 375.125,
+        "end": 376.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 376.0,
+        "end": 377.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 377.5,
+        "end": 380.5,
+        "action": "Walk"
+      },
+      {
+        "start": 380.5,
+        "end": 383.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 383.75,
+        "end": 386.75,
+        "action": "Walk"
+      },
+      {
+        "start": 386.75,
+        "end": 388.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 388.25,
+        "end": 389.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 389.375,
+        "end": 403.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 403.0,
+        "end": 408.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 408.125,
+        "end": 409.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 409.625,
+        "end": 418.125,
+        "action": "Walk"
+      },
+      {
+        "start": 418.125,
+        "end": 422.125,
+        "action": "Idle"
+      },
+      {
+        "start": 422.125,
+        "end": 422.75,
+        "action": "Walk"
+      },
+      {
+        "start": 422.75,
+        "end": 426.75,
+        "action": "WashHands"
+      },
+      {
+        "start": 426.75,
+        "end": 435.75,
+        "action": "Walk"
+      },
+      {
+        "start": 435.75,
+        "end": 437.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 437.25,
+        "end": 439.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 439.0,
+        "end": 445.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 445.5,
+        "end": 457.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 457.0,
+        "end": 464.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 464.25,
+        "end": 475.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 475.0,
+        "end": 481.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 481.375,
+        "end": 493.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 493.0,
+        "end": 498.5,
+        "action": "Typing"
+      },
+      {
+        "start": 498.5,
+        "end": 529.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 529.0,
+        "end": 535.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 535.25,
+        "end": 547.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 547.0,
+        "end": 553.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 553.375,
+        "end": 565.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 565.0,
+        "end": 572.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 572.0,
+        "end": 583.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 583.0,
+        "end": 591.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 591.25,
+        "end": 601.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 601.0,
+        "end": 608.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 608.625,
+        "end": 637.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 637.0,
+        "end": 644.75,
+        "action": "Typing"
+      },
+      {
+        "start": 644.75,
+        "end": 655.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 655.0,
+        "end": 660.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 660.625,
+        "end": 673.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 673.0,
+        "end": 677.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 677.625,
+        "end": 691.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 691.0,
+        "end": 696.25,
+        "action": "Typing"
+      },
+      {
+        "start": 696.25,
+        "end": 709.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 709.0,
+        "end": 713.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 713.25,
+        "end": 727.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 727.0,
+        "end": 735.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 735.375,
+        "end": 763.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 763.0,
+        "end": 771.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 771.125,
+        "end": 780.0,
+        "action": "ReadSeated"
+      }
+    ],
+    "TeamLeaders": [
+      {
+        "start": 0.0,
+        "end": 10.875,
+        "action": "Typing"
+      },
+      {
+        "start": 10.875,
+        "end": 12.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 12.375,
+        "end": 20.125,
+        "action": "Walk"
+      },
+      {
+        "start": 20.125,
+        "end": 24.125,
+        "action": "Listen"
+      },
+      {
+        "start": 24.125,
+        "end": 28.125,
+        "action": "Talk"
+      },
+      {
+        "start": 28.125,
+        "end": 32.125,
+        "action": "Listen"
+      },
+      {
+        "start": 32.125,
+        "end": 39.875,
+        "action": "Walk"
+      },
+      {
+        "start": 39.875,
+        "end": 41.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 41.375,
+        "end": 43.0,
+        "action": "Typing"
+      },
+      {
+        "start": 43.0,
+        "end": 49.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 49.5,
+        "end": 61.0,
+        "action": "Typing"
+      },
+      {
+        "start": 61.0,
+        "end": 67.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 67.5,
+        "end": 97.0,
+        "action": "Typing"
+      },
+      {
+        "start": 97.0,
+        "end": 105.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 105.75,
+        "end": 115.0,
+        "action": "Typing"
+      },
+      {
+        "start": 115.0,
+        "end": 123.875,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 123.875,
+        "end": 151.0,
+        "action": "Typing"
+      },
+      {
+        "start": 151.0,
+        "end": 155.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 155.25,
+        "end": 169.0,
+        "action": "Typing"
+      },
+      {
+        "start": 169.0,
+        "end": 176.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 176.0,
+        "end": 205.0,
+        "action": "Typing"
+      },
+      {
+        "start": 205.0,
+        "end": 213.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 213.25,
+        "end": 223.0,
+        "action": "Typing"
+      },
+      {
+        "start": 223.0,
+        "end": 227.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 227.625,
+        "end": 241.0,
+        "action": "Typing"
+      },
+      {
+        "start": 241.0,
+        "end": 248.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 248.625,
+        "end": 259.0,
+        "action": "Typing"
+      },
+      {
+        "start": 259.0,
+        "end": 264.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 264.875,
+        "end": 277.0,
+        "action": "Typing"
+      },
+      {
+        "start": 277.0,
+        "end": 281.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 281.25,
+        "end": 295.0,
+        "action": "Typing"
+      },
+      {
+        "start": 295.0,
+        "end": 300.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 300.875,
+        "end": 313.0,
+        "action": "Typing"
+      },
+      {
+        "start": 313.0,
+        "end": 317.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 317.375,
+        "end": 331.0,
+        "action": "Typing"
+      },
+      {
+        "start": 331.0,
+        "end": 338.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 338.875,
+        "end": 385.0,
+        "action": "Typing"
+      },
+      {
+        "start": 385.0,
+        "end": 391.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 391.0,
+        "end": 403.0,
+        "action": "Typing"
+      },
+      {
+        "start": 403.0,
+        "end": 409.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 409.75,
+        "end": 421.0,
+        "action": "Typing"
+      },
+      {
+        "start": 421.0,
+        "end": 428.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 428.75,
+        "end": 439.0,
+        "action": "Typing"
+      },
+      {
+        "start": 439.0,
+        "end": 446.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 446.0,
+        "end": 475.0,
+        "action": "Typing"
+      },
+      {
+        "start": 475.0,
+        "end": 479.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 479.25,
+        "end": 493.0,
+        "action": "Typing"
+      },
+      {
+        "start": 493.0,
+        "end": 500.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 500.25,
+        "end": 501.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 501.75,
+        "end": 502.375,
+        "action": "Walk"
+      },
+      {
+        "start": 502.375,
+        "end": 504.875,
+        "action": "Idle"
+      },
+      {
+        "start": 504.875,
+        "end": 507.375,
+        "action": "Listen"
+      },
+      {
+        "start": 507.375,
+        "end": 509.875,
+        "action": "Talk"
+      },
+      {
+        "start": 509.875,
+        "end": 512.125,
+        "action": "Idle"
+      },
+      {
+        "start": 512.125,
+        "end": 512.75,
+        "action": "Walk"
+      },
+      {
+        "start": 512.75,
+        "end": 514.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 514.25,
+        "end": 515.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 515.75,
+        "end": 517.75,
+        "action": "Typing"
+      },
+      {
+        "start": 517.75,
+        "end": 527.875,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 527.875,
+        "end": 529.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 529.375,
+        "end": 531.875,
+        "action": "Celebrate"
+      },
+      {
+        "start": 531.875,
+        "end": 533.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 533.375,
+        "end": 534.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 534.625,
+        "end": 547.0,
+        "action": "Typing"
+      },
+      {
+        "start": 547.0,
+        "end": 547.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 547.75,
+        "end": 549.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 549.25,
+        "end": 551.875,
+        "action": "Walk"
+      },
+      {
+        "start": 551.875,
+        "end": 557.625,
+        "action": "Think"
+      },
+      {
+        "start": 557.625,
+        "end": 560.25,
+        "action": "Walk"
+      },
+      {
+        "start": 560.25,
+        "end": 561.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 561.75,
+        "end": 565.0,
+        "action": "Typing"
+      },
+      {
+        "start": 565.0,
+        "end": 572.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 572.0,
+        "end": 576.5,
+        "action": "Typing"
+      },
+      {
+        "start": 576.5,
+        "end": 578.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 578.0,
+        "end": 590.0,
+        "action": "Walk"
+      },
+      {
+        "start": 590.0,
+        "end": 593.0,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 593.0,
+        "end": 598.0,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 598.0,
+        "end": 610.0,
+        "action": "Walk"
+      },
+      {
+        "start": 610.0,
+        "end": 611.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 611.5,
+        "end": 620.75,
+        "action": "Typing"
+      },
+      {
+        "start": 620.75,
+        "end": 622.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 622.25,
+        "end": 624.875,
+        "action": "Walk"
+      },
+      {
+        "start": 624.875,
+        "end": 628.625,
+        "action": "Think"
+      },
+      {
+        "start": 628.625,
+        "end": 631.25,
+        "action": "Walk"
+      },
+      {
+        "start": 631.25,
+        "end": 632.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 632.75,
+        "end": 637.0,
+        "action": "Typing"
+      },
+      {
+        "start": 637.0,
+        "end": 645.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 645.875,
+        "end": 647.25,
+        "action": "Typing"
+      },
+      {
+        "start": 647.25,
+        "end": 648.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 648.75,
+        "end": 651.375,
+        "action": "Walk"
+      },
+      {
+        "start": 651.375,
+        "end": 656.25,
+        "action": "Think"
+      },
+      {
+        "start": 656.25,
+        "end": 658.875,
+        "action": "Walk"
+      },
+      {
+        "start": 658.875,
+        "end": 660.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 660.375,
+        "end": 666.375,
+        "action": "Typing"
+      },
+      {
+        "start": 666.375,
+        "end": 667.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 667.875,
+        "end": 679.875,
+        "action": "Walk"
+      },
+      {
+        "start": 679.875,
+        "end": 682.875,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 682.875,
+        "end": 687.875,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 687.875,
+        "end": 699.875,
+        "action": "Walk"
+      },
+      {
+        "start": 699.875,
+        "end": 701.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 701.375,
+        "end": 709.0,
+        "action": "Typing"
+      },
+      {
+        "start": 709.0,
+        "end": 712.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 712.125,
+        "end": 713.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 713.625,
+        "end": 725.625,
+        "action": "Walk"
+      },
+      {
+        "start": 725.625,
+        "end": 728.625,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 728.625,
+        "end": 733.625,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 733.625,
+        "end": 745.625,
+        "action": "Walk"
+      },
+      {
+        "start": 745.625,
+        "end": 747.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 747.125,
+        "end": 749.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 749.75,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Art": [
+      {
+        "start": 0.0,
+        "end": 20.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 20.625,
+        "end": 22.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 22.125,
+        "end": 44.25,
+        "action": "Walk"
+      },
+      {
+        "start": 44.25,
+        "end": 45.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 45.75,
+        "end": 52.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 52.125,
+        "end": 78.125,
+        "action": "Eat"
+      },
+      {
+        "start": 78.125,
+        "end": 83.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 83.125,
+        "end": 84.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 84.625,
+        "end": 106.75,
+        "action": "Walk"
+      },
+      {
+        "start": 106.75,
+        "end": 108.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 108.25,
+        "end": 115.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 115.0,
+        "end": 122.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 122.5,
+        "end": 133.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 133.0,
+        "end": 139.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 139.75,
+        "end": 169.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 169.0,
+        "end": 177.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 177.75,
+        "end": 223.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 223.0,
+        "end": 230.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 230.0,
+        "end": 259.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 259.0,
+        "end": 265.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 265.75,
+        "end": 295.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 295.0,
+        "end": 302.875,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 302.875,
+        "end": 311.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 311.5,
+        "end": 313.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 313.0,
+        "end": 314.0,
+        "action": "Walk"
+      },
+      {
+        "start": 314.0,
+        "end": 315.875,
+        "action": "Idle"
+      },
+      {
+        "start": 315.875,
+        "end": 318.375,
+        "action": "Listen"
+      },
+      {
+        "start": 318.375,
+        "end": 320.875,
+        "action": "Talk"
+      },
+      {
+        "start": 320.875,
+        "end": 323.25,
+        "action": "Idle"
+      },
+      {
+        "start": 323.25,
+        "end": 324.25,
+        "action": "Walk"
+      },
+      {
+        "start": 324.25,
+        "end": 325.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 325.75,
+        "end": 329.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 329.375,
+        "end": 339.625,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 339.625,
+        "end": 341.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 341.125,
+        "end": 343.625,
+        "action": "Celebrate"
+      },
+      {
+        "start": 343.625,
+        "end": 345.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 345.125,
+        "end": 357.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 357.25,
+        "end": 358.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 358.75,
+        "end": 361.625,
+        "action": "Walk"
+      },
+      {
+        "start": 361.625,
+        "end": 368.0,
+        "action": "Read"
+      },
+      {
+        "start": 368.0,
+        "end": 370.875,
+        "action": "Walk"
+      },
+      {
+        "start": 370.875,
+        "end": 372.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 372.375,
+        "end": 372.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 372.5,
+        "end": 382.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 382.875,
+        "end": 384.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 384.375,
+        "end": 402.75,
+        "action": "Walk"
+      },
+      {
+        "start": 402.75,
+        "end": 405.75,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 405.75,
+        "end": 410.75,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 410.75,
+        "end": 429.125,
+        "action": "Walk"
+      },
+      {
+        "start": 429.125,
+        "end": 430.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 430.625,
+        "end": 439.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 439.0,
+        "end": 445.875,
+        "action": "Typing"
+      },
+      {
+        "start": 445.875,
+        "end": 447.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 447.375,
+        "end": 450.25,
+        "action": "Walk"
+      },
+      {
+        "start": 450.25,
+        "end": 456.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 456.75,
+        "end": 459.625,
+        "action": "Walk"
+      },
+      {
+        "start": 459.625,
+        "end": 461.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 461.125,
+        "end": 462.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 462.75,
+        "end": 475.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 475.0,
+        "end": 482.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 482.25,
+        "end": 497.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 497.5,
+        "end": 499.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 499.0,
+        "end": 517.375,
+        "action": "Walk"
+      },
+      {
+        "start": 517.375,
+        "end": 520.375,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 520.375,
+        "end": 525.375,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 525.375,
+        "end": 543.75,
+        "action": "Walk"
+      },
+      {
+        "start": 543.75,
+        "end": 545.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 545.25,
+        "end": 547.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 547.0,
+        "end": 552.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 552.25,
+        "end": 555.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 555.5,
+        "end": 557.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 557.0,
+        "end": 559.875,
+        "action": "Walk"
+      },
+      {
+        "start": 559.875,
+        "end": 565.375,
+        "action": "Think"
+      },
+      {
+        "start": 565.375,
+        "end": 568.25,
+        "action": "Walk"
+      },
+      {
+        "start": 568.25,
+        "end": 569.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 569.75,
+        "end": 572.25,
+        "action": "Typing"
+      },
+      {
+        "start": 572.25,
+        "end": 584.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 584.875,
+        "end": 586.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 586.375,
+        "end": 589.25,
+        "action": "Walk"
+      },
+      {
+        "start": 589.25,
+        "end": 593.5,
+        "action": "Wave"
+      },
+      {
+        "start": 593.5,
+        "end": 596.375,
+        "action": "Walk"
+      },
+      {
+        "start": 596.375,
+        "end": 597.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 597.875,
+        "end": 601.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 601.0,
+        "end": 608.625,
+        "action": "Typing"
+      },
+      {
+        "start": 608.625,
+        "end": 619.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 619.0,
+        "end": 620.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 620.5,
+        "end": 622.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 622.0,
+        "end": 640.375,
+        "action": "Walk"
+      },
+      {
+        "start": 640.375,
+        "end": 643.375,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 643.375,
+        "end": 648.375,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 648.375,
+        "end": 666.75,
+        "action": "Walk"
+      },
+      {
+        "start": 666.75,
+        "end": 668.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 668.25,
+        "end": 673.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 673.0,
+        "end": 679.375,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 679.375,
+        "end": 709.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 709.0,
+        "end": 714.625,
+        "action": "Typing"
+      },
+      {
+        "start": 714.625,
+        "end": 727.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 727.0,
+        "end": 735.5,
+        "action": "Typing"
+      },
+      {
+        "start": 735.5,
+        "end": 745.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 745.0,
+        "end": 752.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 752.25,
+        "end": 763.0,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 763.0,
+        "end": 769.625,
+        "action": "Typing"
+      },
+      {
+        "start": 769.625,
+        "end": 780.0,
+        "action": "WriteSeated"
+      }
+    ],
+    "Security": [
+      {
+        "start": 0.0,
+        "end": 9.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 9.0,
+        "end": 10.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 10.5,
+        "end": 12.875,
+        "action": "Walk"
+      },
+      {
+        "start": 12.875,
+        "end": 16.625,
+        "action": "Read"
+      },
+      {
+        "start": 16.625,
+        "end": 19.0,
+        "action": "Walk"
+      },
+      {
+        "start": 19.0,
+        "end": 20.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 20.5,
+        "end": 61.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 61.0,
+        "end": 69.625,
+        "action": "Typing"
+      },
+      {
+        "start": 69.625,
+        "end": 79.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 79.0,
+        "end": 88.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 88.0,
+        "end": 115.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 115.0,
+        "end": 123.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 123.625,
+        "end": 133.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 133.0,
+        "end": 141.375,
+        "action": "Typing"
+      },
+      {
+        "start": 141.375,
+        "end": 151.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 151.0,
+        "end": 156.5,
+        "action": "Typing"
+      },
+      {
+        "start": 156.5,
+        "end": 169.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 169.0,
+        "end": 177.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 177.625,
+        "end": 187.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 187.0,
+        "end": 192.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 192.375,
+        "end": 223.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 223.0,
+        "end": 231.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 231.25,
+        "end": 241.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 241.0,
+        "end": 246.375,
+        "action": "Typing"
+      },
+      {
+        "start": 246.375,
+        "end": 259.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 259.0,
+        "end": 264.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 264.625,
+        "end": 295.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 295.0,
+        "end": 299.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 299.125,
+        "end": 331.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 331.0,
+        "end": 335.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 335.875,
+        "end": 349.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 349.0,
+        "end": 357.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 357.125,
+        "end": 367.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 367.0,
+        "end": 371.375,
+        "action": "Typing"
+      },
+      {
+        "start": 371.375,
+        "end": 421.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 421.0,
+        "end": 425.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 425.0,
+        "end": 439.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 439.0,
+        "end": 444.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 444.125,
+        "end": 457.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 457.0,
+        "end": 465.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 465.75,
+        "end": 475.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 475.0,
+        "end": 481.875,
+        "action": "Typing"
+      },
+      {
+        "start": 481.875,
+        "end": 493.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 493.0,
+        "end": 498.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 498.25,
+        "end": 511.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 511.0,
+        "end": 518.5,
+        "action": "Typing"
+      },
+      {
+        "start": 518.5,
+        "end": 529.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 529.0,
+        "end": 536.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 536.375,
+        "end": 542.375,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 542.375,
+        "end": 543.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 543.875,
+        "end": 545.125,
+        "action": "Walk"
+      },
+      {
+        "start": 545.125,
+        "end": 548.5,
+        "action": "Idle"
+      },
+      {
+        "start": 548.5,
+        "end": 551.0,
+        "action": "Listen"
+      },
+      {
+        "start": 551.0,
+        "end": 553.5,
+        "action": "Talk"
+      },
+      {
+        "start": 553.5,
+        "end": 556.25,
+        "action": "Idle"
+      },
+      {
+        "start": 556.25,
+        "end": 557.5,
+        "action": "Walk"
+      },
+      {
+        "start": 557.5,
+        "end": 559.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 559.0,
+        "end": 562.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 562.25,
+        "end": 572.375,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 572.375,
+        "end": 573.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 573.875,
+        "end": 576.375,
+        "action": "Celebrate"
+      },
+      {
+        "start": 576.375,
+        "end": 577.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 577.875,
+        "end": 583.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 583.0,
+        "end": 590.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 590.125,
+        "end": 591.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 591.625,
+        "end": 594.0,
+        "action": "Walk"
+      },
+      {
+        "start": 594.0,
+        "end": 600.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 600.5,
+        "end": 602.875,
+        "action": "Walk"
+      },
+      {
+        "start": 602.875,
+        "end": 604.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 604.375,
+        "end": 614.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 614.25,
+        "end": 615.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 615.75,
+        "end": 632.125,
+        "action": "Walk"
+      },
+      {
+        "start": 632.125,
+        "end": 636.125,
+        "action": "Idle"
+      },
+      {
+        "start": 636.125,
+        "end": 637.0,
+        "action": "Walk"
+      },
+      {
+        "start": 637.0,
+        "end": 641.0,
+        "action": "WashHands"
+      },
+      {
+        "start": 641.0,
+        "end": 658.125,
+        "action": "Walk"
+      },
+      {
+        "start": 658.125,
+        "end": 659.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 659.625,
+        "end": 662.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 662.75,
+        "end": 671.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 671.125,
+        "end": 672.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 672.625,
+        "end": 675.0,
+        "action": "Walk"
+      },
+      {
+        "start": 675.0,
+        "end": 681.0,
+        "action": "Think"
+      },
+      {
+        "start": 681.0,
+        "end": 683.375,
+        "action": "Walk"
+      },
+      {
+        "start": 683.375,
+        "end": 684.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 684.875,
+        "end": 708.875,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 708.875,
+        "end": 710.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 710.375,
+        "end": 734.75,
+        "action": "Walk"
+      },
+      {
+        "start": 734.75,
+        "end": 737.75,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 737.75,
+        "end": 742.75,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 742.75,
+        "end": 767.125,
+        "action": "Walk"
+      },
+      {
+        "start": 767.125,
+        "end": 768.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 768.625,
+        "end": 780.0,
+        "action": "ReadSeated"
+      }
+    ],
+    "Ecology": [
+      {
+        "start": 0.0,
+        "end": 4.0,
+        "action": "Typing"
+      },
+      {
+        "start": 4.0,
+        "end": 5.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 5.5,
+        "end": 27.125,
+        "action": "Walk"
+      },
+      {
+        "start": 27.125,
+        "end": 31.125,
+        "action": "Idle"
+      },
+      {
+        "start": 31.125,
+        "end": 31.75,
+        "action": "Walk"
+      },
+      {
+        "start": 31.75,
+        "end": 35.75,
+        "action": "WashHands"
+      },
+      {
+        "start": 35.75,
+        "end": 57.875,
+        "action": "Walk"
+      },
+      {
+        "start": 57.875,
+        "end": 59.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 59.375,
+        "end": 61.0,
+        "action": "Typing"
+      },
+      {
+        "start": 61.0,
+        "end": 65.625,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 65.625,
+        "end": 79.0,
+        "action": "Typing"
+      },
+      {
+        "start": 79.0,
+        "end": 86.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 86.625,
+        "end": 97.0,
+        "action": "Typing"
+      },
+      {
+        "start": 97.0,
+        "end": 101.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 101.5,
+        "end": 115.0,
+        "action": "Typing"
+      },
+      {
+        "start": 115.0,
+        "end": 123.0,
+        "action": "SitIdle"
+      },
+      {
+        "start": 123.0,
+        "end": 133.0,
+        "action": "Typing"
+      },
+      {
+        "start": 133.0,
+        "end": 137.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 137.625,
+        "end": 169.0,
+        "action": "Typing"
+      },
+      {
+        "start": 169.0,
+        "end": 175.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 175.75,
+        "end": 187.0,
+        "action": "Typing"
+      },
+      {
+        "start": 187.0,
+        "end": 194.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 194.625,
+        "end": 241.0,
+        "action": "Typing"
+      },
+      {
+        "start": 241.0,
+        "end": 245.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 245.25,
+        "end": 269.5,
+        "action": "Typing"
+      },
+      {
+        "start": 269.5,
+        "end": 271.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 271.0,
+        "end": 272.875,
+        "action": "Walk"
+      },
+      {
+        "start": 272.875,
+        "end": 276.125,
+        "action": "Idle"
+      },
+      {
+        "start": 276.125,
+        "end": 278.625,
+        "action": "Listen"
+      },
+      {
+        "start": 278.625,
+        "end": 281.125,
+        "action": "Talk"
+      },
+      {
+        "start": 281.125,
+        "end": 283.875,
+        "action": "Idle"
+      },
+      {
+        "start": 283.875,
+        "end": 285.75,
+        "action": "Walk"
+      },
+      {
+        "start": 285.75,
+        "end": 287.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 287.25,
+        "end": 290.375,
+        "action": "Typing"
+      },
+      {
+        "start": 290.375,
+        "end": 300.125,
+        "action": "TaskTyping"
+      },
+      {
+        "start": 300.125,
+        "end": 301.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 301.625,
+        "end": 304.125,
+        "action": "Celebrate"
+      },
+      {
+        "start": 304.125,
+        "end": 305.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 305.625,
+        "end": 313.0,
+        "action": "Typing"
+      },
+      {
+        "start": 313.0,
+        "end": 317.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 317.125,
+        "end": 319.0,
+        "action": "Typing"
+      },
+      {
+        "start": 319.0,
+        "end": 320.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 320.5,
+        "end": 324.25,
+        "action": "Walk"
+      },
+      {
+        "start": 324.25,
+        "end": 329.625,
+        "action": "PhoneCall"
+      },
+      {
+        "start": 329.625,
+        "end": 333.375,
+        "action": "Walk"
+      },
+      {
+        "start": 333.375,
+        "end": 334.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 334.875,
+        "end": 335.875,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 335.875,
+        "end": 344.125,
+        "action": "Typing"
+      },
+      {
+        "start": 344.125,
+        "end": 345.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 345.625,
+        "end": 349.375,
+        "action": "Walk"
+      },
+      {
+        "start": 349.375,
+        "end": 355.875,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 355.875,
+        "end": 359.625,
+        "action": "Walk"
+      },
+      {
+        "start": 359.625,
+        "end": 361.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 361.125,
+        "end": 367.0,
+        "action": "Typing"
+      },
+      {
+        "start": 367.0,
+        "end": 371.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 371.625,
+        "end": 373.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 373.125,
+        "end": 391.625,
+        "action": "Walk"
+      },
+      {
+        "start": 391.625,
+        "end": 395.625,
+        "action": "Idle"
+      },
+      {
+        "start": 395.625,
+        "end": 396.5,
+        "action": "Walk"
+      },
+      {
+        "start": 396.5,
+        "end": 400.5,
+        "action": "WashHands"
+      },
+      {
+        "start": 400.5,
+        "end": 419.625,
+        "action": "Walk"
+      },
+      {
+        "start": 419.625,
+        "end": 421.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 421.125,
+        "end": 428.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 428.25,
+        "end": 429.625,
+        "action": "Typing"
+      },
+      {
+        "start": 429.625,
+        "end": 431.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 431.125,
+        "end": 434.875,
+        "action": "Walk"
+      },
+      {
+        "start": 434.875,
+        "end": 441.875,
+        "action": "PhoneCall"
+      },
+      {
+        "start": 441.875,
+        "end": 445.625,
+        "action": "Walk"
+      },
+      {
+        "start": 445.625,
+        "end": 447.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 447.125,
+        "end": 457.0,
+        "action": "Typing"
+      },
+      {
+        "start": 457.0,
+        "end": 459.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 459.5,
+        "end": 461.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 461.0,
+        "end": 487.5,
+        "action": "Walk"
+      },
+      {
+        "start": 487.5,
+        "end": 490.5,
+        "action": "BuyDrink"
+      },
+      {
+        "start": 490.5,
+        "end": 495.5,
+        "action": "DrinkCoffee"
+      },
+      {
+        "start": 495.5,
+        "end": 522.0,
+        "action": "Walk"
+      },
+      {
+        "start": 522.0,
+        "end": 523.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 523.5,
+        "end": 529.0,
+        "action": "Typing"
+      },
+      {
+        "start": 529.0,
+        "end": 535.625,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 535.625,
+        "end": 547.0,
+        "action": "Typing"
+      },
+      {
+        "start": 547.0,
+        "end": 548.25,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 548.25,
+        "end": 549.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 549.75,
+        "end": 571.375,
+        "action": "Walk"
+      },
+      {
+        "start": 571.375,
+        "end": 575.375,
+        "action": "Idle"
+      },
+      {
+        "start": 575.375,
+        "end": 576.0,
+        "action": "Walk"
+      },
+      {
+        "start": 576.0,
+        "end": 580.0,
+        "action": "WashHands"
+      },
+      {
+        "start": 580.0,
+        "end": 602.125,
+        "action": "Walk"
+      },
+      {
+        "start": 602.125,
+        "end": 603.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 603.625,
+        "end": 605.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 605.125,
+        "end": 629.75,
+        "action": "Typing"
+      },
+      {
+        "start": 629.75,
+        "end": 631.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 631.25,
+        "end": 649.75,
+        "action": "Walk"
+      },
+      {
+        "start": 649.75,
+        "end": 653.75,
+        "action": "Idle"
+      },
+      {
+        "start": 653.75,
+        "end": 654.625,
+        "action": "Walk"
+      },
+      {
+        "start": 654.625,
+        "end": 658.625,
+        "action": "WashHands"
+      },
+      {
+        "start": 658.625,
+        "end": 677.75,
+        "action": "Walk"
+      },
+      {
+        "start": 677.75,
+        "end": 679.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 679.25,
+        "end": 709.0,
+        "action": "Typing"
+      },
+      {
+        "start": 709.0,
+        "end": 715.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 715.0,
+        "end": 745.0,
+        "action": "Typing"
+      },
+      {
+        "start": 745.0,
+        "end": 749.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 749.75,
+        "end": 763.0,
+        "action": "Typing"
+      },
+      {
+        "start": 763.0,
+        "end": 768.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 768.125,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Doctor": [
+      {
+        "start": 0.0,
+        "end": 25.0,
+        "action": "Typing"
+      },
+      {
+        "start": 25.0,
+        "end": 31.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 31.875,
+        "end": 43.0,
+        "action": "Typing"
+      },
+      {
+        "start": 43.0,
+        "end": 48.125,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 48.125,
+        "end": 57.875,
+        "action": "Typing"
+      },
+      {
+        "start": 57.875,
+        "end": 59.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 59.375,
+        "end": 60.375,
+        "action": "Walk"
+      },
+      {
+        "start": 60.375,
+        "end": 62.875,
+        "action": "Idle"
+      },
+      {
+        "start": 62.875,
+        "end": 65.875,
+        "action": "Talk"
+      },
+      {
+        "start": 65.875,
+        "end": 70.875,
+        "action": "Examine"
+      },
+      {
+        "start": 70.875,
+        "end": 73.875,
+        "action": "GivePill"
+      },
+      {
+        "start": 73.875,
+        "end": 76.875,
+        "action": "Listen"
+      },
+      {
+        "start": 76.875,
+        "end": 79.875,
+        "action": "Wave"
+      },
+      {
+        "start": 79.875,
+        "end": 82.25,
+        "action": "Idle"
+      },
+      {
+        "start": 82.25,
+        "end": 83.25,
+        "action": "Walk"
+      },
+      {
+        "start": 83.25,
+        "end": 84.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 84.75,
+        "end": 85.125,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 85.125,
+        "end": 97.0,
+        "action": "Typing"
+      },
+      {
+        "start": 97.0,
+        "end": 101.25,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 101.25,
+        "end": 115.0,
+        "action": "Typing"
+      },
+      {
+        "start": 115.0,
+        "end": 122.125,
+        "action": "SitIdle"
+      },
+      {
+        "start": 122.125,
+        "end": 130.0,
+        "action": "Typing"
+      },
+      {
+        "start": 130.0,
+        "end": 131.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 131.5,
+        "end": 135.625,
+        "action": "Walk"
+      },
+      {
+        "start": 135.625,
+        "end": 141.25,
+        "action": "Wave"
+      },
+      {
+        "start": 141.25,
+        "end": 145.375,
+        "action": "Walk"
+      },
+      {
+        "start": 145.375,
+        "end": 146.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 146.875,
+        "end": 151.0,
+        "action": "Typing"
+      },
+      {
+        "start": 151.0,
+        "end": 159.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 159.875,
+        "end": 163.0,
+        "action": "Typing"
+      },
+      {
+        "start": 163.0,
+        "end": 164.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 164.5,
+        "end": 168.625,
+        "action": "Walk"
+      },
+      {
+        "start": 168.625,
+        "end": 171.875,
+        "action": "PhoneCall"
+      },
+      {
+        "start": 171.875,
+        "end": 176.0,
+        "action": "Walk"
+      },
+      {
+        "start": 176.0,
+        "end": 177.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 177.5,
+        "end": 187.0,
+        "action": "Typing"
+      },
+      {
+        "start": 187.0,
+        "end": 194.5,
+        "action": "SitIdle"
+      },
+      {
+        "start": 194.5,
+        "end": 203.0,
+        "action": "Typing"
+      },
+      {
+        "start": 203.0,
+        "end": 204.5,
+        "action": "StandUp"
+      },
+      {
+        "start": 204.5,
+        "end": 208.625,
+        "action": "Walk"
+      },
+      {
+        "start": 208.625,
+        "end": 213.375,
+        "action": "Read"
+      },
+      {
+        "start": 213.375,
+        "end": 217.5,
+        "action": "Walk"
+      },
+      {
+        "start": 217.5,
+        "end": 219.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 219.0,
+        "end": 223.0,
+        "action": "Typing"
+      },
+      {
+        "start": 223.0,
+        "end": 227.875,
+        "action": "SitIdle"
+      },
+      {
+        "start": 227.875,
+        "end": 240.75,
+        "action": "Typing"
+      },
+      {
+        "start": 240.75,
+        "end": 242.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 242.25,
+        "end": 246.375,
+        "action": "Walk"
+      },
+      {
+        "start": 246.375,
+        "end": 253.125,
+        "action": "Think"
+      },
+      {
+        "start": 253.125,
+        "end": 257.25,
+        "action": "Walk"
+      },
+      {
+        "start": 257.25,
+        "end": 258.75,
+        "action": "SitDown"
+      },
+      {
+        "start": 258.75,
+        "end": 259.0,
+        "action": "Typing"
+      },
+      {
+        "start": 259.0,
+        "end": 264.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 264.5,
+        "end": 286.5,
+        "action": "Typing"
+      },
+      {
+        "start": 286.5,
+        "end": 288.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 288.0,
+        "end": 292.125,
+        "action": "Walk"
+      },
+      {
+        "start": 292.125,
+        "end": 296.375,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 296.375,
+        "end": 300.5,
+        "action": "Walk"
+      },
+      {
+        "start": 300.5,
+        "end": 302.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 302.0,
+        "end": 313.0,
+        "action": "Typing"
+      },
+      {
+        "start": 313.0,
+        "end": 319.75,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 319.75,
+        "end": 329.25,
+        "action": "Typing"
+      },
+      {
+        "start": 329.25,
+        "end": 330.75,
+        "action": "StandUp"
+      },
+      {
+        "start": 330.75,
+        "end": 334.875,
+        "action": "Walk"
+      },
+      {
+        "start": 334.875,
+        "end": 339.625,
+        "action": "Read"
+      },
+      {
+        "start": 339.625,
+        "end": 343.75,
+        "action": "Walk"
+      },
+      {
+        "start": 343.75,
+        "end": 345.25,
+        "action": "SitDown"
+      },
+      {
+        "start": 345.25,
+        "end": 367.0,
+        "action": "Typing"
+      },
+      {
+        "start": 367.0,
+        "end": 375.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 375.625,
+        "end": 385.0,
+        "action": "Typing"
+      },
+      {
+        "start": 385.0,
+        "end": 389.5,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 389.5,
+        "end": 403.0,
+        "action": "Typing"
+      },
+      {
+        "start": 403.0,
+        "end": 407.25,
+        "action": "SitIdle"
+      },
+      {
+        "start": 407.25,
+        "end": 439.0,
+        "action": "Typing"
+      },
+      {
+        "start": 439.0,
+        "end": 447.375,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 447.375,
+        "end": 457.0,
+        "action": "Typing"
+      },
+      {
+        "start": 457.0,
+        "end": 465.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 465.0,
+        "end": 475.0,
+        "action": "Typing"
+      },
+      {
+        "start": 475.0,
+        "end": 481.375,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 481.375,
+        "end": 511.0,
+        "action": "Typing"
+      },
+      {
+        "start": 511.0,
+        "end": 516.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 516.0,
+        "end": 547.0,
+        "action": "Typing"
+      },
+      {
+        "start": 547.0,
+        "end": 554.75,
+        "action": "SitIdle"
+      },
+      {
+        "start": 554.75,
+        "end": 565.0,
+        "action": "Typing"
+      },
+      {
+        "start": 565.0,
+        "end": 573.625,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 573.625,
+        "end": 583.0,
+        "action": "Typing"
+      },
+      {
+        "start": 583.0,
+        "end": 589.0,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 589.0,
+        "end": 601.0,
+        "action": "Typing"
+      },
+      {
+        "start": 601.0,
+        "end": 607.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 607.75,
+        "end": 619.0,
+        "action": "Typing"
+      },
+      {
+        "start": 619.0,
+        "end": 624.875,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 624.875,
+        "end": 637.0,
+        "action": "Typing"
+      },
+      {
+        "start": 637.0,
+        "end": 642.5,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 642.5,
+        "end": 655.0,
+        "action": "Typing"
+      },
+      {
+        "start": 655.0,
+        "end": 661.625,
+        "action": "SitIdle"
+      },
+      {
+        "start": 661.625,
+        "end": 673.0,
+        "action": "Typing"
+      },
+      {
+        "start": 673.0,
+        "end": 679.375,
+        "action": "SitIdle"
+      },
+      {
+        "start": 679.375,
+        "end": 691.0,
+        "action": "Typing"
+      },
+      {
+        "start": 691.0,
+        "end": 698.75,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 698.75,
+        "end": 709.0,
+        "action": "Typing"
+      },
+      {
+        "start": 709.0,
+        "end": 717.625,
+        "action": "WriteSeated"
+      },
+      {
+        "start": 717.625,
+        "end": 745.0,
+        "action": "Typing"
+      },
+      {
+        "start": 745.0,
+        "end": 751.875,
+        "action": "ReadSeated"
+      },
+      {
+        "start": 751.875,
+        "end": 780.0,
+        "action": "Typing"
+      }
+    ],
+    "Guard": [
+      {
+        "start": 0.0,
+        "end": 14.5,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 14.5,
+        "end": 16.0,
+        "action": "StandUp"
+      },
+      {
+        "start": 16.0,
+        "end": 19.25,
+        "action": "Walk"
+      },
+      {
+        "start": 19.25,
+        "end": 20.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 20.75,
+        "end": 30.125,
+        "action": "Walk"
+      },
+      {
+        "start": 30.125,
+        "end": 31.625,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 31.625,
+        "end": 45.0,
+        "action": "Walk"
+      },
+      {
+        "start": 45.0,
+        "end": 46.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 46.5,
+        "end": 59.125,
+        "action": "Walk"
+      },
+      {
+        "start": 59.125,
+        "end": 60.625,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 60.625,
+        "end": 72.625,
+        "action": "Walk"
+      },
+      {
+        "start": 72.625,
+        "end": 74.125,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 74.125,
+        "end": 83.875,
+        "action": "Walk"
+      },
+      {
+        "start": 83.875,
+        "end": 85.375,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 85.375,
+        "end": 104.0,
+        "action": "Walk"
+      },
+      {
+        "start": 104.0,
+        "end": 105.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 105.5,
+        "end": 113.75,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 113.75,
+        "end": 115.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 115.25,
+        "end": 117.125,
+        "action": "Walk"
+      },
+      {
+        "start": 117.125,
+        "end": 121.0,
+        "action": "PhoneCall"
+      },
+      {
+        "start": 121.0,
+        "end": 122.875,
+        "action": "Walk"
+      },
+      {
+        "start": 122.875,
+        "end": 124.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 124.375,
+        "end": 145.625,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 145.625,
+        "end": 147.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 147.125,
+        "end": 150.375,
+        "action": "Walk"
+      },
+      {
+        "start": 150.375,
+        "end": 151.875,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 151.875,
+        "end": 161.25,
+        "action": "Walk"
+      },
+      {
+        "start": 161.25,
+        "end": 162.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 162.75,
+        "end": 176.125,
+        "action": "Walk"
+      },
+      {
+        "start": 176.125,
+        "end": 177.625,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 177.625,
+        "end": 190.25,
+        "action": "Walk"
+      },
+      {
+        "start": 190.25,
+        "end": 191.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 191.75,
+        "end": 203.75,
+        "action": "Walk"
+      },
+      {
+        "start": 203.75,
+        "end": 205.25,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 205.25,
+        "end": 215.0,
+        "action": "Walk"
+      },
+      {
+        "start": 215.0,
+        "end": 216.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 216.5,
+        "end": 235.5,
+        "action": "Walk"
+      },
+      {
+        "start": 235.5,
+        "end": 237.0,
+        "action": "SitDown"
+      },
+      {
+        "start": 237.0,
+        "end": 257.125,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 257.125,
+        "end": 258.625,
+        "action": "StandUp"
+      },
+      {
+        "start": 258.625,
+        "end": 261.875,
+        "action": "Walk"
+      },
+      {
+        "start": 261.875,
+        "end": 263.375,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 263.375,
+        "end": 272.75,
+        "action": "Walk"
+      },
+      {
+        "start": 272.75,
+        "end": 274.25,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 274.25,
+        "end": 287.625,
+        "action": "Walk"
+      },
+      {
+        "start": 287.625,
+        "end": 289.125,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 289.125,
+        "end": 301.75,
+        "action": "Walk"
+      },
+      {
+        "start": 301.75,
+        "end": 303.25,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 303.25,
+        "end": 315.25,
+        "action": "Walk"
+      },
+      {
+        "start": 315.25,
+        "end": 316.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 316.75,
+        "end": 326.5,
+        "action": "Walk"
+      },
+      {
+        "start": 326.5,
+        "end": 328.0,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 328.0,
+        "end": 346.625,
+        "action": "Walk"
+      },
+      {
+        "start": 346.625,
+        "end": 348.125,
+        "action": "SitDown"
+      },
+      {
+        "start": 348.125,
+        "end": 373.625,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 373.625,
+        "end": 375.125,
+        "action": "StandUp"
+      },
+      {
+        "start": 375.125,
+        "end": 378.375,
+        "action": "Walk"
+      },
+      {
+        "start": 378.375,
+        "end": 379.875,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 379.875,
+        "end": 389.25,
+        "action": "Walk"
+      },
+      {
+        "start": 389.25,
+        "end": 390.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 390.75,
+        "end": 404.125,
+        "action": "Walk"
+      },
+      {
+        "start": 404.125,
+        "end": 405.625,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 405.625,
+        "end": 418.25,
+        "action": "Walk"
+      },
+      {
+        "start": 418.25,
+        "end": 419.75,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 419.75,
+        "end": 431.75,
+        "action": "Walk"
+      },
+      {
+        "start": 431.75,
+        "end": 433.25,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 433.25,
+        "end": 443.0,
+        "action": "Walk"
+      },
+      {
+        "start": 443.0,
+        "end": 444.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 444.5,
+        "end": 463.125,
+        "action": "Walk"
+      },
+      {
+        "start": 463.125,
+        "end": 464.625,
+        "action": "SitDown"
+      },
+      {
+        "start": 464.625,
+        "end": 493.375,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 493.375,
+        "end": 494.875,
+        "action": "StandUp"
+      },
+      {
+        "start": 494.875,
+        "end": 498.125,
+        "action": "Walk"
+      },
+      {
+        "start": 498.125,
+        "end": 499.625,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 499.625,
+        "end": 509.0,
+        "action": "Walk"
+      },
+      {
+        "start": 509.0,
+        "end": 510.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 510.5,
+        "end": 523.875,
+        "action": "Walk"
+      },
+      {
+        "start": 523.875,
+        "end": 525.375,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 525.375,
+        "end": 538.0,
+        "action": "Walk"
+      },
+      {
+        "start": 538.0,
+        "end": 539.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 539.5,
+        "end": 551.5,
+        "action": "Walk"
+      },
+      {
+        "start": 551.5,
+        "end": 553.0,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 553.0,
+        "end": 562.75,
+        "action": "Walk"
+      },
+      {
+        "start": 562.75,
+        "end": 564.25,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 564.25,
+        "end": 582.875,
+        "action": "Walk"
+      },
+      {
+        "start": 582.875,
+        "end": 584.375,
+        "action": "SitDown"
+      },
+      {
+        "start": 584.375,
+        "end": 610.75,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 610.75,
+        "end": 612.25,
+        "action": "StandUp"
+      },
+      {
+        "start": 612.25,
+        "end": 615.5,
+        "action": "Walk"
+      },
+      {
+        "start": 615.5,
+        "end": 617.0,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 617.0,
+        "end": 626.375,
+        "action": "Walk"
+      },
+      {
+        "start": 626.375,
+        "end": 627.875,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 627.875,
+        "end": 651.0,
+        "action": "Walk"
+      },
+      {
+        "start": 651.0,
+        "end": 652.5,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 652.5,
+        "end": 665.125,
+        "action": "Walk"
+      },
+      {
+        "start": 665.125,
+        "end": 666.625,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 666.625,
+        "end": 678.625,
+        "action": "Walk"
+      },
+      {
+        "start": 678.625,
+        "end": 680.125,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 680.125,
+        "end": 689.875,
+        "action": "Walk"
+      },
+      {
+        "start": 689.875,
+        "end": 691.375,
+        "action": "FreeGesture"
+      },
+      {
+        "start": 691.375,
+        "end": 710.0,
+        "action": "Walk"
+      },
+      {
+        "start": 710.0,
+        "end": 711.5,
+        "action": "SitDown"
+      },
+      {
+        "start": 711.5,
+        "end": 733.875,
+        "action": "WatchCameras"
+      },
+      {
+        "start": 733.875,
+        "end": 735.375,
+        "action": "StandUp"
+      },
+      {
+        "start": 735.375,
+        "end": 737.25,
+        "action": "Walk"
+      },
+      {
+        "start": 737.25,
+        "end": 741.5,
+        "action": "Wave"
+      },
+      {
+        "start": 741.5,
+        "end": 743.375,
+        "action": "Walk"
+      },
+      {
+        "start": 743.375,
+        "end": 744.875,
+        "action": "SitDown"
+      },
+      {
+        "start": 744.875,
+        "end": 780.0,
+        "action": "WatchCameras"
+      }
+    ]
+  },
+  "seed": 42,
+  "mode": "parallel reservation simulation"
+}
